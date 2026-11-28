@@ -32,13 +32,13 @@ export default function OpportunityDetail() {
   const queryClient = useQueryClient();
 
   const local = getLocalOpportunity(id);
-  const opp = { data: local, isLoading: false };
+  const app = { data: local, isLoading: false };
   const countries = { data: localCountries };
-  const related = { data: localOpportunities.filter((item) => item.field === local?.field) };
+  const related = { data: localOpportunities.filter((item) => item.id !== local?.id) };
 
   const createApp = useCreateApplication();
 
-  if (opp.isLoading || !opp.data) {
+  if (app.isLoading || !app.data) {
     return (
       <div className="container mx-auto px-4 py-12 max-w-6xl overflow-x-clip">
         <Card className="h-96 animate-pulse bg-muted" />
@@ -46,10 +46,11 @@ export default function OpportunityDetail() {
     );
   }
 
-  const o = opp.data;
-  const flag = countries.data?.find((c) => c.code === o.countryCode)?.flag;
-  const title = lang === "ar" ? o.titleAr : o.title;
-  const country = lang === "ar" ? o.countryNameAr : o.countryName;
+  const o: any = app.data;
+  const flag = countries.data?.find((c: any) => c.code === o.countryCode)?.flag;
+  const title = lang === "ar" ? o.titleAr || o.title : o.title;
+  const originalTitle = o.title;
+  const country = lang === "ar" ? o.countryNameAr || o.countryName || o.countryCode : o.countryName || o.countryCode;
   const days = o.deadline
     ? Math.ceil((new Date(o.deadline).getTime() - Date.now()) / (1000 * 60 * 60 * 24))
     : null;
@@ -58,10 +59,12 @@ export default function OpportunityDetail() {
 
   useEffect(() => {
     document.title = `${title} | Global Scholar Guide`;
-    const description = document.querySelector('meta[name="description"]') ?? document.createElement("meta");
+    const description =
+      document.querySelector('meta[name="description"]') || document.createElement("meta");
     description.setAttribute("name", "description");
-    description.setAttribute("content", o.overview[lang].slice(0, 155));
+    description.setAttribute("content", (o.overview?.[lang] || "").slice(0, 155));
     document.head.appendChild(description);
+
     const scriptId = "opportunity-schema";
     document.getElementById(scriptId)?.remove();
     const script = document.createElement("script");
@@ -71,14 +74,20 @@ export default function OpportunityDetail() {
       "@context": "https://schema.org",
       "@type": "Article",
       headline: title,
-      description: o.overview[lang],
+      description: o.overview?.[lang] || "",
       inLanguage: lang,
       dateModified: new Date().toISOString().slice(0, 10),
-      publisher: { "@type": "Organization", name: "Global Scholar Guide", url: "https://globalscholarguide.online" },
+      publisher: {
+        "@type": "Organization",
+        name: "Global Scholar Guide",
+        url: "https://globalscholarguide.online",
+      },
       mainEntityOfPage: `https://globalscholarguide.online/opportunities/${o.id}`,
     });
     document.head.appendChild(script);
-    return () => document.getElementById(scriptId)?.remove();
+    return () => {
+      document.getElementById(scriptId)?.remove();
+    };
   }, [lang, o, title]);
 
   const onTrack = () => {
@@ -95,7 +104,8 @@ export default function OpportunityDetail() {
           queryClient.invalidateQueries({ queryKey: getListApplicationsQueryKey({ userId }) });
           toast({
             title: lang === "ar" ? "تمت إضافة الطلب" : "Application tracked",
-            description: lang === "ar" ? "ستجدها في صفحة الطلبات" : "Find it on your tracker page.",
+            description:
+              lang === "ar" ? "ستجدها في صفحة الطلبات" : "Find it on your tracker page.",
           });
         },
         onError: () => {
@@ -104,7 +114,7 @@ export default function OpportunityDetail() {
             variant: "destructive",
           });
         },
-      },
+      }
     );
   };
 
@@ -124,24 +134,103 @@ export default function OpportunityDetail() {
     }
   };
 
+  const degreeText =
+    lang === "ar" && Array.isArray(o.degreeLevelAr)
+      ? o.degreeLevelAr.join(" • ")
+      : Array.isArray(o.degreeLevel)
+        ? o.degreeLevel.join(" • ")
+        : o.degreeLevel;
+
+  const fundingText =
+    lang === "ar" && o.fundingAr ? o.fundingAr : o.funding;
+
+  const fieldText =
+    lang === "ar" && Array.isArray(o.fieldAr)
+      ? o.fieldAr.join(" • ")
+      : Array.isArray(o.field)
+        ? o.field.join(" • ")
+        : o.field;
+
+  const amountText =
+    lang === "ar" ? o.amountAr || o.amount : o.amount;
+
+  const durationText =
+    lang === "ar" ? o.durationAr || o.duration : o.duration;
+
+  const categoryText =
+    typeof o.category === "object" && o.category !== null
+      ? o.category[lang] || o.category.en || o.category.ar
+      : lang === "ar"
+        ? o.categoryAr || o.categoryEn || ""
+        : o.categoryEn || o.categoryAr || "";
+
+  const eligibilityItems: string[] = Array.isArray(o.eligibilityCriteria?.[lang])
+    ? o.eligibilityCriteria[lang]
+    : Array.isArray(o.eligibilityAr) && lang === "ar"
+      ? o.eligibilityAr
+      : Array.isArray(o.eligibilityEn)
+        ? o.eligibilityEn
+        : [];
+
+  const benefitsItems: string[] = Array.isArray(o.financialBenefits?.[lang])
+    ? o.financialBenefits[lang]
+    : Array.isArray(o.benefitsAr) && lang === "ar"
+      ? o.benefitsAr
+      : Array.isArray(o.benefitsEn)
+        ? o.benefitsEn
+        : [];
+
+  const documentItems: string[] = Array.isArray(o.requiredDocuments?.[lang])
+    ? o.requiredDocuments[lang]
+    : Array.isArray(o.documentsAr) && lang === "ar"
+      ? o.documentsAr
+      : Array.isArray(o.documentsEn)
+        ? o.documentsEn
+        : [];
+
+  const stepItems: string[] = Array.isArray(o.applicationSteps?.[lang])
+    ? o.applicationSteps[lang]
+    : Array.isArray(o.stepsAr) && lang === "ar"
+      ? o.stepsAr
+      : Array.isArray(o.stepsEn)
+        ? o.stepsEn
+        : [];
+
+  const overviewText =
+    o.overview?.[lang] || (lang === "ar" ? o.overviewAr : o.overviewEn) || "";
+
   return (
-    <div className="container mx-auto px-4 py-8 max-w-6xl min-w-0 max-w-full overflow-x-clip">
+    <div className="container mx-auto px-4 py-8 max-w-6xl min-w-0 overflow-x-clip">
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 min-w-0 max-w-full">
         <div className="lg:col-span-2 space-y-6 min-w-0 max-w-full">
-          <Card className="p-6 md:p-8 min-w-0 max-w-full overflow-hidden">
+          <Card className="p-6 md:p-8 max-w-full overflow-hidden">
             <div className="flex items-start gap-4 mb-4 min-w-0">
-              <span className="text-6xl leading-none shrink-0">{flag ?? "🌍"}</span>
+              <span className="text-4xl leading-none shrink-0">{flag ?? "🌍"}</span>
               <div className="flex-1 min-w-0">
                 <div className="flex flex-wrap items-center gap-2 text-sm text-muted-foreground mb-1 min-w-0">
                   <MapPin className="h-3 w-3 shrink-0" />
                   <span className="break-words">{country}</span>
                   <span>•</span>
-                  <span className="break-words min-w-0">{o.organization}</span>
+                  <span className="break-words min-w-0">
+                    {lang === "ar" ? o.organizationAr || o.organization : o.organization}
+                  </span>
                 </div>
-                <h1 className="text-2xl md:text-3xl font-extrabold leading-tight break-words min-w-0">
-                  {title}
-                </h1>
+
+                <div className="min-w-0">
+                  <h1 className="text-2xl md:text-3xl font-extrabold leading-tight break-words min-w-0">
+                    {title}
+                  </h1>
+                  {lang === "ar" && originalTitle && (
+                    <p
+                      dir="ltr"
+                      className="text-sm md:text-base text-muted-foreground font-medium mt-1 break-words text-start"
+                    >
+                      {originalTitle}
+                    </p>
+                  )}
+                </div>
               </div>
+
               {o.featured && (
                 <Badge className="bg-accent text-accent-foreground gap-1 shrink-0 whitespace-nowrap">
                   <Sparkles className="h-3 w-3 shrink-0" />
@@ -151,51 +240,76 @@ export default function OpportunityDetail() {
             </div>
 
             <div className="flex flex-wrap gap-2 mb-6 min-w-0 max-w-full">
-              <Badge
-                variant="outline"
-                className="max-w-full min-w-0 h-auto py-1 px-2.5 whitespace-normal break-words text-start items-start leading-snug"
-              >
-                <GraduationCap className="h-3 w-3 mr-1 ml-1 shrink-0 mt-0.5" />
-                <span className="break-words min-w-0 flex-1">{o.degreeLevel}</span>
-              </Badge>
-              <Badge
-                variant="secondary"
-                className="max-w-full min-w-0 h-auto py-1 px-2.5 whitespace-normal break-words text-start leading-snug shrink-0"
-              >
-                <span className="break-words">{o.category[lang]}</span>
-              </Badge>
-              <Badge
-                variant="outline"
-                className="max-w-full min-w-0 h-auto py-1 px-2.5 whitespace-normal break-words text-start items-start leading-snug"
-              >
-                <span className="break-words min-w-0 flex-1">{o.funding}</span>
-              </Badge>
-              <Badge
-                variant="outline"
-                className="max-w-full min-w-0 h-auto py-1 px-2.5 whitespace-normal break-words text-start items-start leading-snug"
-              >
-                <span className="break-words min-w-0 flex-1">{o.field}</span>
-              </Badge>
-              {o.amount && (
+              {degreeText && (
                 <Badge
                   variant="outline"
                   className="max-w-full min-w-0 h-auto py-1 px-2.5 whitespace-normal break-words text-start items-start leading-snug"
                 >
-                  <span className="break-words min-w-0 flex-1">{o.amount}</span>
+                  <GraduationCap className="h-3 w-3 mr-1 ml-1 shrink-0 mt-0.5" />
+                  <span dir="auto" className="break-words min-w-0 flex-1">
+                    {degreeText}
+                  </span>
                 </Badge>
               )}
-              {o.duration && (
+
+              {categoryText && (
+                <Badge
+                  variant="secondary"
+                  className="max-w-full min-w-0 h-auto py-1 px-2.5 whitespace-normal break-words text-start leading-snug shrink-0"
+                >
+                  <span dir="auto" className="break-words">
+                    {categoryText}
+                  </span>
+                </Badge>
+              )}
+
+              {fundingText && (
                 <Badge
                   variant="outline"
                   className="max-w-full min-w-0 h-auto py-1 px-2.5 whitespace-normal break-words text-start items-start leading-snug"
                 >
-                  <span className="break-words min-w-0 flex-1">{o.duration}</span>
+                  <span dir="auto" className="break-words min-w-0 flex-1">
+                    {fundingText}
+                  </span>
+                </Badge>
+              )}
+
+              {fieldText && (
+                <Badge
+                  variant="outline"
+                  className="max-w-full min-w-0 h-auto py-1 px-2.5 whitespace-normal break-words text-start items-start leading-snug"
+                >
+                  <span dir="auto" className="break-words min-w-0 flex-1">
+                    {fieldText}
+                  </span>
+                </Badge>
+              )}
+
+              {amountText && (
+                <Badge
+                  variant="outline"
+                  className="max-w-full min-w-0 h-auto py-1 px-2.5 whitespace-normal break-words text-start items-start leading-snug"
+                >
+                  <span dir="auto" className="break-words min-w-0 flex-1">
+                    {amountText}
+                  </span>
+                </Badge>
+              )}
+
+              {durationText && (
+                <Badge
+                  variant="outline"
+                  className="max-w-full min-w-0 h-auto py-1 px-2.5 whitespace-normal break-words text-start items-start leading-snug"
+                >
+                  <span dir="auto" className="break-words min-w-0 flex-1">
+                    {durationText}
+                  </span>
                 </Badge>
               )}
             </div>
 
             <p className="text-base leading-relaxed text-muted-foreground break-words min-w-0">
-              {o.overview[lang]}
+              {overviewText}
             </p>
           </Card>
 
@@ -205,8 +319,8 @@ export default function OpportunityDetail() {
               <span className="break-words">{t("eligibility")}</span>
             </h2>
             <ul className="space-y-2 text-muted-foreground min-w-0">
-              {o.eligibilityCriteria[lang].map((item) => (
-                <li key={item} className="flex gap-2 min-w-0">
+              {eligibilityItems.map((item: string, idx: number) => (
+                <li key={idx} className="flex items-start gap-2 min-w-0">
                   <CheckCircle2 className="h-5 w-5 text-primary shrink-0 mt-0.5" />
                   <span className="break-words min-w-0 flex-1">{item}</span>
                 </li>
@@ -219,7 +333,7 @@ export default function OpportunityDetail() {
               {lang === "ar" ? "التمويل والمزايا المقدمة" : "Financial Benefits"}
             </h2>
             <ul className="space-y-2 text-muted-foreground min-w-0">
-              {o.financialBenefits[lang].map((b, i) => (
+              {benefitsItems.map((b: string, i: number) => (
                 <li key={i} className="flex items-start gap-2 min-w-0">
                   <CheckCircle2 className="h-5 w-5 text-primary shrink-0 mt-0.5" />
                   <span className="break-words min-w-0 flex-1">{b}</span>
@@ -233,7 +347,7 @@ export default function OpportunityDetail() {
               {lang === "ar" ? "المستندات المطلوبة" : "Required Documents"}
             </h2>
             <ul className="space-y-2 text-muted-foreground min-w-0">
-              {o.requiredDocuments[lang].map((r, i) => (
+              {documentItems.map((r: string, i: number) => (
                 <li key={i} className="flex items-start gap-2 min-w-0">
                   <span className="bg-secondary/15 text-secondary rounded-full w-6 h-6 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">
                     {i + 1}
@@ -247,27 +361,27 @@ export default function OpportunityDetail() {
           <AdSlot slot="detail_inpage" size="inline" />
 
           <Card className="p-6 bg-gradient-to-br from-primary/10 to-secondary/10 border-primary/30 min-w-0 max-w-full overflow-hidden">
-            <div className="flex items-center gap-3 mb-2 min-w-0">
+            <div className="flex items-center gap-2 mb-3 min-w-0">
               <Sparkles className="h-5 w-5 text-primary shrink-0" />
               <h3 className="font-bold break-words">
                 {lang === "ar" ? "كيف تتقدم على هذه الفرصة" : "How to apply"}
               </h3>
             </div>
             <ol className="space-y-2 text-sm text-muted-foreground min-w-0">
-              {o.applicationSteps[lang].map((step, i) => (
-                <li key={step} className="flex gap-2 min-w-0">
+              {stepItems.map((step: string, i: number) => (
+                <li key={i} className="flex items-start gap-2 min-w-0">
                   <span className="bg-primary/15 text-primary rounded-full w-6 h-6 flex items-center justify-center shrink-0 text-xs font-bold mt-0.5">
                     {i + 1}
                   </span>
                   <span className="break-words min-w-0 flex-1">{step}</span>
                 </li>
               ))}
-              <p className="text-xs text-muted-foreground break-words">
-                {lang === "ar"
-                  ? "💡 نصيحة: تأكد من قراءة شروط الأهلية والمستندات المطلوبة قبل التقديم."
-                  : "💡 Tip: review eligibility and required documents carefully before applying."}
-              </p>
             </ol>
+            <p className="text-xs text-muted-foreground break-words mt-4">
+              {lang === "ar"
+                ? "نصيحة: تأكد من قراءة شروط الأهلية والمستندات المطلوبة قبل التقديم."
+                : "Tip: review eligibility and required documents carefully before applying."}
+            </p>
           </Card>
         </div>
 
@@ -279,13 +393,20 @@ export default function OpportunityDetail() {
               {o.deadline && days !== null ? (
                 <>
                   <div className="text-2xl font-extrabold break-words">
-                    {new Date(o.deadline).toLocaleDateString(lang === "ar" ? "ar-EG" : "en-US", {
-                      day: "numeric",
-                      month: "long",
-                      year: "numeric",
-                    })}
+                    {new Date(o.deadline).toLocaleDateString(
+                      lang === "ar" ? "ar-EG" : "en-US",
+                      {
+                        day: "numeric",
+                        month: "long",
+                        year: "numeric",
+                      }
+                    )}
                   </div>
-                  <div className={`text-sm mt-1 ${days < 30 ? "text-destructive" : "text-primary"}`}>
+                  <div
+                    className={`text-sm mt-1 ${
+                      days < 30 ? "text-destructive" : "text-primary"
+                    }`}
+                  >
                     <Calendar className="h-3 w-3 inline mr-1 ml-1" />
                     {days > 0
                       ? lang === "ar"
@@ -312,15 +433,26 @@ export default function OpportunityDetail() {
 
             <div className="space-y-2 min-w-0">
               {o.programUrl && (
-                <Button asChild variant="outline" className="w-full gap-2 h-auto py-2 whitespace-normal break-words">
+                <Button
+                  asChild
+                  variant="outline"
+                  className="w-full gap-2 h-auto py-2 whitespace-normal break-words"
+                >
                   <a href={o.programUrl} target="_blank" rel="noopener noreferrer">
-                    <span className="break-words">{lang === "ar" ? "صفحة البرنامج الرسمية" : "Official programme page"}</span>
+                    <span className="break-words">
+                      {lang === "ar" ? "صفحة البرنامج الرسمية" : "Official programme page"}
+                    </span>
                     <ArrowUpRight className="h-4 w-4 shrink-0" />
                   </a>
                 </Button>
               )}
+
               {applyHref ? (
-                <Button asChild className="w-full gap-2 h-auto py-2 whitespace-normal break-words" size="lg">
+                <Button
+                  asChild
+                  className="w-full gap-2 h-auto py-2 whitespace-normal break-words"
+                  size="lg"
+                >
                   <a href={applyHref} target="_blank" rel="noopener noreferrer">
                     <span className="break-words">{t("apply_now")}</span>
                     <ArrowUpRight className="h-4 w-4 shrink-0" />
@@ -329,15 +461,25 @@ export default function OpportunityDetail() {
               ) : (
                 <p className="text-xs text-muted-foreground text-center break-words">
                   {lang === "ar"
-                    ? "رابط التقديم الرسمي غير متاح حالياً."
+                    ? "رابط التقديم الرسمي غير متاح حاليًا."
                     : "The official application link is currently unavailable."}
                 </p>
               )}
-              <Button onClick={onTrack} variant="outline" className="w-full gap-2 h-auto py-2 whitespace-normal break-words">
+
+              <Button
+                onClick={onTrack}
+                variant="outline"
+                className="w-full gap-1 h-auto py-2 whitespace-normal break-words"
+              >
                 <BookmarkPlus className="h-4 w-4 shrink-0" />
                 <span className="break-words">{t("track_application")}</span>
               </Button>
-              <Button onClick={onShare} variant="ghost" className="w-full gap-2 h-auto py-2 whitespace-normal break-words">
+
+              <Button
+                onClick={onShare}
+                variant="ghost"
+                className="w-full gap-1 h-auto py-2 whitespace-normal break-words"
+              >
                 <Share2 className="h-4 w-4 shrink-0" />
                 <span className="break-words">{t("share")}</span>
               </Button>
@@ -350,14 +492,14 @@ export default function OpportunityDetail() {
       <section className="mt-12 min-w-0 max-w-full">
         <h2 className="text-2xl font-bold mb-4 break-words">{t("related_opportunities")}</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 min-w-0">
-          {related.data
-            ?.filter((r) => r.id !== o.id)
+          {(related.data || [])
+            .filter((r: any) => r.id !== o.id)
             .slice(0, 4)
-            .map((r) => (
+            .map((r: any) => (
               <OpportunityCard
                 key={r.id}
                 opp={r}
-                flag={countries.data?.find((c) => c.code === r.countryCode)?.flag}
+                flag={countries.data?.find((c: any) => c.code === r.countryCode)?.flag}
               />
             ))}
         </div>
@@ -369,7 +511,5 @@ export default function OpportunityDetail() {
       </section>
     </div>
   );
-}
-
-      
-        
+      }
+                    
