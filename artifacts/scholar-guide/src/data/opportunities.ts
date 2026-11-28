@@ -94,99 +94,494 @@ const rollingDeadline =
   "لا يوجد موعد نهائي سنوي ثابت؛ يمكن بدء الإجراء عندما تستوفي الشروط وتكون الجهة مستعدة لاستقبال الطلب.";
 
 const specs: Spec[] = [
-    {
+      // 1. DAAD EPOS Scholarship
+  {
     id: 1,
-    slug: "daad-epos-germany-scholarship",
-    title: "DAAD EPOS Development-Related Postgraduate Courses in Germany",
-    titleAr: "منحة DAAD EPOS للدراسات العليا المرتبطة بالتنمية في ألمانيا",
+    slug: "daad-epos-scholarship-germany",
+    title: "DAAD EPOS Scholarship",
+    titleAr: "منحة DAAD EPOS للدراسات العليا في ألمانيا",
     type: "scholarship",
-    categoryEn: "Scholarship",
-    categoryAr: "منحة دراسية",
+    categoryEn: "Fully Funded Scholarship",
+    categoryAr: "منحة ممولة بالكامل",
     countryCode: "DE",
     organization: "German Academic Exchange Service (DAAD)",
-    degreeLevel: "Master's (selected doctoral opportunities subject to specific programme rules)",
-    field: "Development-Related Studies (Engineering, Economics, Public Health, Agriculture, Environmental Sciences and related fields)",
-    funding: "Scholarship support including monthly stipend, insurance and travel allowance subject to official programme conditions",
-    amount: "€992/month for Master's graduates; doctoral/research funding and allowances depend on the applicable DAAD programme rules",
-    duration: "12 to 42 months depending on the selected programme",
+    degreeLevel: ["Master", "PhD"],
+    field: [
+      "Development-related fields",
+      "Engineering",
+      "Economics",
+      "Environmental Sciences",
+      "Public Policy"
+    ],
+    funding: "fully-funded",
+    amount: "€992 per month for eligible Master's students; other benefits depend on the program",
+    duration: "Depends on the selected postgraduate program",
     deadline: null,
-    deadlineType: "call",
+    deadlineType: "program-specific",
     programUrl: "https://www.daad.de/en/information-services-for-higher-education-institutions/further-information-on-daad-programmes/epos/",
     applicationUrl: "https://www.daad.de/en/information-services-for-higher-education-institutions/further-information-on-daad-programmes/epos/",
     featured: true,
-    overviewAr: "تُعد منحة DAAD EPOS من أبرز برامج الدعم الألمانية الموجهة للخريجين من الدول النامية الراغبين في دراسة برامج دراسات عليا مرتبطة بالتنمية المستدامة في ألمانيا. يركز البرنامج بصورة أساسية على برامج الماجستير والدورات العليا المعتمدة ضمن القائمة الرسمية، مع وجود مسارات بحثية أو دكتوراه تخضع لشروط محددة. يشترط البرنامج عادةً خبرة مهنية ذات صلة بعد التخرج، ويختلف موعد التقديم والمستندات المطلوبة وفق الجامعة والبرنامج المختار. يتم التقديم مباشرة إلى الجامعة المستضيفة وليس من خلال بوابة موحدة لجميع البرامج.",
-    overviewEn: "DAAD EPOS is a German scholarship programme supporting graduates from developing countries who wish to pursue development-related postgraduate studies in Germany. It primarily covers selected Master's courses listed in the official EPOS catalogue, while doctoral or research opportunities are subject to specific programme conditions. Applicants generally need relevant professional experience after graduation. Application deadlines, admission requirements and submission procedures vary by host university and selected course.",
+    status: "unverified",
+    lastVerifiedAt: "2026-11-28",
+
+    overviewAr:
+      "منحة DAAD EPOS تقدمها الهيئة الألمانية للتبادل الأكاديمي لدعم الخريجين والمهنيين من الدول النامية الراغبين في دراسة برامج دراسات عليا مرتبطة بالتنمية في ألمانيا. يتم التقديم مباشرة إلى الجامعة المستضيفة وليس عبر بوابة موحدة، وتختلف المواعيد والمستندات المطلوبة من برنامج لآخر. تشمل المنحة دعمًا ماليًا ومزايا أخرى وفقًا لشروط البرنامج والجامعة.",
+
+    overviewEn:
+      "The DAAD EPOS Scholarship supports graduates and young professionals from developing countries who wish to pursue selected development-related postgraduate programs in Germany. Applications are submitted directly to the host university rather than through a single portal, and deadlines and required documents vary by course. Funding and benefits depend on the eligible course and its specific conditions.",
+
     eligibilityAr: [
-      "الحصول على درجة جامعية مناسبة للبرنامج المختار، وعادةً ما تكون درجة البكالوريوس من برنامج جامعي مدته أربع سنوات وفق متطلبات الدورة.",
-      "امتلاك خبرة مهنية ذات صلة لا تقل غالباً عن سنتين بعد التخرج، وفق شروط البرنامج المحدد.",
-      "امتلاك سجل أكاديمي جيد جداً أو أداء أكاديمي أعلى من المتوسط، مع اختلاف معايير التقييم بين البرامج.",
+      "أن يكون المتقدم من دولة مؤهلة ضمن قائمة البرنامج.",
+      "الحصول على درجة جامعية مناسبة للتخصص المطلوب.",
+      "امتلاك خبرة مهنية ذات صلة، وغالبًا ما تكون سنتين على الأقل بعد التخرج.",
       "ألا يكون قد مر أكثر من ست سنوات على آخر مؤهل جامعي وفق شروط DAAD المطبقة.",
-      "إثبات إتقان لغة الدراسة المطلوبة، سواء الإنجليزية أو الألمانية، وفق متطلبات الجامعة.",
-      "أن يكون المتقدم من إحدى الدول المؤهلة ضمن قائمة البرنامج الرسمية.",
-      "توضيح كيفية ارتباط الدراسة بالخبرة المهنية والأهداف التنموية في بلد المتقدم أو منطقته."
+      "استيفاء متطلبات اللغة الخاصة بالبرنامج والجامعة.",
+      "التقديم على أحد برامج الدراسات العليا المؤهلة ضمن قائمة EPOS.",
+      "استيفاء الشروط الإضافية التي تحددها الجامعة المختارة."
     ],
+
     eligibilityEn: [
-      "Hold an appropriate university degree, generally a Bachelor's degree from a four-year university programme where required by the selected course.",
-      "Possess relevant professional experience, commonly at least two years after graduation, depending on the programme.",
-      "Demonstrate above-average academic performance according to the selected course requirements.",
+      "Be a citizen of an eligible developing country.",
+      "Hold a relevant university degree.",
+      "Have relevant professional experience, usually at least two years after graduation.",
       "Meet DAAD degree-recency requirements, generally no more than six years since the last university degree.",
-      "Provide proof of English or German proficiency according to the host university's requirements.",
-      "Be a citizen of an eligible country listed under the official programme requirements.",
-      "Demonstrate a clear connection between the selected studies, professional experience and development objectives."
+      "Meet the language requirements of the selected course.",
+      "Apply to an eligible postgraduate program listed under EPOS.",
+      "Meet the additional requirements set by the selected university."
     ],
+
     benefitsAr: [
-      "راتب شهري للطلاب المقبولين في برامج الماجستير بقيمة 992 يورو وفق معدلات المنحة المطبقة.",
-      "تمويل الدكتوراه أو المسارات البحثية وفق فئة التمويل والشروط المحددة في البرنامج المعني.",
-      "تأمين صحي وتأمين ضد الحوادث والمسؤولية الشخصية وفق شروط المنحة.",
-      "بدل سفر للمستفيدين المؤهلين وفق قواعد DAAD.",
-      "إمكانية الحصول على بدلات إضافية للسكن أو أفراد الأسرة في حالات محددة.",
-      "إمكانية توفير دعم أو تدريب لغوي قبل الدراسة إذا نصت عليه شروط المنحة."
+      "مخصص شهري للمعيشة، ويبلغ €992 شهريًا لطلاب الماجستير المؤهلين وفق المعدلات المنشورة.",
+      "تغطية التأمين الصحي والتأمين ضد الحوادث والمسؤولية الشخصية وفق شروط المنحة.",
+      "بدل سفر وفق شروط البرنامج.",
+      "دعم إضافي محتمل لبعض البرامج أو الحالات، مثل بدلات السكن أو الأسرة.",
+      "الدراسة في إحدى الجامعات الألمانية المشاركة."
     ],
+
     benefitsEn: [
-      "Monthly scholarship stipend of €992 for eligible Master's scholarship holders under the applicable DAAD rate.",
-      "Doctoral or research funding according to the specific funding category and programme rules.",
-      "Health, accident and personal liability insurance subject to scholarship conditions.",
-      "Travel allowance for eligible scholarship recipients under DAAD regulations.",
-      "Possible additional rent or family allowances in qualifying circumstances.",
-      "Preparatory language support where provided under the applicable scholarship conditions."
+      "Monthly stipend of €992 for eligible Master's students under the published rate.",
+      "Health, accident and personal liability insurance according to scholarship conditions.",
+      "Travel allowance subject to the program rules.",
+      "Possible additional allowances for eligible cases, such as rent or family allowances.",
+      "Opportunity to study at a participating German university."
     ],
+
     documentsAr: [
-      "نموذج الطلب وقائمة التحقق الخاصة بالجامعة وبرنامج DAAD.",
-      "سيرة ذاتية حديثة ومفصلة باللغة المطلوبة، مع توضيح الخبرة المهنية.",
-      "خطاب دوافع يشرح أسباب اختيار البرنامج وأهداف المتقدم المهنية والتنموية.",
-      "شهادة البكالوريوس وكشف الدرجات الأكاديمي.",
-      "شهادات خبرة رسمية تثبت مدة وطبيعة العمل بعد التخرج.",
-      "خطابات توصية أكاديمية أو مهنية حسب متطلبات البرنامج.",
-      "شهادة إثبات اللغة الإنجليزية أو الألمانية وفق متطلبات الجامعة.",
-      "أي مستندات إضافية تطلبها الجامعة المستضيفة."
+      "السيرة الذاتية بصيغة Europass أو الصيغة المطلوبة.",
+      "خطاب الدافع.",
+      "الشهادات الجامعية وكشوف الدرجات.",
+      "شهادات الخبرة المهنية الرسمية.",
+      "شهادة اللغة المطلوبة (الإنجليزية أو الألمانية).",
+      "خطابات التوصية إذا طلبها البرنامج.",
+      "أي مستندات إضافية تطلبها الجامعة."
     ],
+
     documentsEn: [
-      "Completed application form and checklist required by the host university and DAAD programme.",
-      "Updated CV detailing academic background and professional experience.",
-      "Letter of motivation explaining programme selection and professional development goals.",
-      "Bachelor's degree certificate and academic transcripts.",
-      "Official employment certificates proving relevant post-graduation experience.",
-      "Academic or professional recommendation letters where required.",
-      "English or German language certificate according to the selected course requirements.",
-      "Any additional documents requested by the host university."
+      "CV in Europass format or the format requested by the course.",
+      "Motivation letter.",
+      "University certificates and transcripts.",
+      "Official proof of professional experience.",
+      "Required language certificate (English or German).",
+      "Recommendation letters if requested.",
+      "Any additional documents required by the university."
     ],
+
     stepsAr: [
-      "افتح القائمة الرسمية لدورات DAAD EPOS واختر برنامجاً يتناسب مع مؤهلك وخبرتك.",
-      "راجع صفحة الجامعة المستضيفة وتأكد من شروط القبول واللغة والموعد النهائي.",
-      "جهز المستندات الأكاديمية والمهنية المطلوبة وفق تعليمات البرنامج.",
-      "اكتب خطاب دوافع مخصصاً للبرنامج الذي اخترته.",
-      "أرسل الطلب مباشرة إلى الجامعة بالطريقة المحددة قبل الموعد النهائي.",
-      "تابع البريد الإلكتروني لمعرفة نتيجة التقييم أو طلب إجراء مقابلة."
+      "راجع قائمة برامج DAAD EPOS المؤهلة.",
+      "اختر البرنامج والجامعة المناسبين لمؤهلاتك.",
+      "اقرأ شروط البرنامج والموعد النهائي الخاص به.",
+      "جهز المستندات المطلوبة واكتب خطاب دافع مخصصًا للبرنامج.",
+      "قدم طلبك مباشرة إلى الجامعة أو الجهة المحددة في إعلان البرنامج.",
+      "تابع بريدك الإلكتروني ونتيجة التقديم."
     ],
+
     stepsEn: [
-      "Visit the official DAAD EPOS course catalogue and select a suitable programme.",
-      "Review the host university's admission requirements, language criteria and deadline.",
-      "Prepare the required academic and professional documents.",
-      "Write a programme-specific motivation letter.",
-      "Submit the application directly to the host university before its deadline.",
-      "Monitor your email for selection updates or interview invitations."
+      "Review the list of eligible DAAD EPOS courses.",
+      "Choose a suitable program and university.",
+      "Check the course-specific eligibility criteria and deadline.",
+      "Prepare all required documents and a programme-specific motivation letter.",
+      "Apply directly to the university or the designated application office.",
+      "Monitor your email and application status."
+    ],
+
+    officialSources: [
+      "https://www.daad.de/en/information-services-for-higher-education-institutions/further-information-on-daad-programmes/epos/",
+      "https://www.daad.de/en/"
     ]
   },
+
+  // 2. Germany Opportunity Card
+  {
+    id: 2,
+    slug: "germany-opportunity-card-chancenkarte",
+    title: "Germany Opportunity Card (Chancenkarte)",
+    titleAr: "بطاقة الفرص الألمانية (فرصة كارد)",
+    type: "immigration",
+    categoryEn: "Job Search Visa",
+    categoryAr: "تأشيرة البحث عن عمل",
+    countryCode: "DE",
+    organization: "German Federal Government",
+    degreeLevel: "Not Applicable",
+    field: [
+      "All Qualified Professions",
+      "IT",
+      "Engineering",
+      "Healthcare",
+      "Business"
+    ],
+    funding: "self-funded",
+    amount: "Proof of funds: at least €1,091 per month of stay (€13,092 for 12 months) in a blocked account, as of 2026; other accepted methods exist. The amount may change, so check the official page.",
+    duration: "Up to 1 year",
+    deadline: null,
+    deadlineType: "rolling",
+    programUrl: "https://www.make-it-in-germany.com/en/visa-residence/types/job-search-opportunity-card",
+    applicationUrl: "https://digital.diplo.de/",
+    featured: true,
+    status: "unverified",
+    lastVerifiedAt: "2026-11-28",
+
+    overviewAr:
+      "بطاقة الفرص الألمانية هي مسار هجرة يتيح للأشخاص المؤهلين من خارج الاتحاد الأوروبي دخول ألمانيا للبحث عن عمل دون الحاجة إلى عقد عمل مسبق. يمكن التأهل من خلال امتلاك مؤهل معترف به بالكامل في ألمانيا أو من خلال نظام النقاط الذي يعتمد على المؤهلات والخبرة واللغة والعوامل الأخرى. يجب إثبات القدرة المالية على تغطية نفقات المعيشة طوال فترة الإقامة.",
+
+    overviewEn:
+      "Germany's Opportunity Card (Chancenkarte) allows eligible non-EU applicants to enter Germany to search for employment without a job offer at the time of application. Applicants may qualify through a fully recognized qualification or through a points-based system based on education, experience, language skills and other criteria. Applicants must also demonstrate sufficient financial resources for their stay.",
+
+    eligibilityAr: [
+      "امتلاك مؤهل مهني أو جامعي مناسب.",
+      "استيفاء شروط الاعتراف بالمؤهل أو شروط نظام النقاط.",
+      "في مسار النقاط، يجب الحصول على 6 نقاط على الأقل.",
+      "في مسار النقاط، يلزم إثبات مستوى A1 في الألمانية أو B2 في الإنجليزية على الأقل.",
+      "إثبات القدرة على تغطية تكاليف المعيشة: 1,091 يورو شهريًا على الأقل (13,092 يورو لمدة 12 شهرًا) في حساب مغلق وفق معيار 2026، أو خطاب التزام (Verpflichtungserklärung)، أو عقد عمل بدوام جزئي حتى 20 ساعة أسبوعيًا بصافي دخل لا يقل عن 1,091 يورو شهريًا. المبلغ قابل للتغيير.",
+      "استيفاء متطلبات التأشيرة والمستندات التي تحددها السفارة الألمانية المختصة."
+    ],
+
+    eligibilityEn: [
+      "Hold a suitable university degree or vocational qualification.",
+      "Meet the qualification recognition requirements or the points-based route criteria.",
+      "For the points-based route, obtain at least 6 points.",
+      "For the points-based route, demonstrate at least A1 German or B2 English.",
+      "Provide proof of living costs: at least €1,091 per month (€13,092 for 12 months) in a blocked account as of 2026, or a formal declaration of commitment, or a part-time job contract (up to 20 hours per week) with net pay of at least €1,091 per month. The amount may change.",
+      "Meet the applicable visa and documentation requirements set by the competent German mission."
+    ],
+
+    benefitsAr: [
+      "دخول ألمانيا للبحث عن عمل مؤهل.",
+      "إمكانية الإقامة لمدة تصل إلى سنة وفق شروط البطاقة.",
+      "السماح بالعمل بدوام جزئي حتى 20 ساعة أسبوعيًا.",
+      "إمكانية القيام بفترات عمل تجريبي تصل إلى أسبوعين لدى صاحب العمل.",
+      "فرصة الانتقال إلى تصريح إقامة مناسب بعد الحصول على وظيفة مستوفية للشروط."
+    ],
+
+    benefitsEn: [
+      "Enter Germany to search for qualified employment.",
+      "Stay for up to one year subject to the applicable conditions.",
+      "Work part-time for up to 20 hours per week.",
+      "Undertake trial employment for up to two weeks per employer.",
+      "Potentially switch to an appropriate residence permit after securing qualifying employment."
+    ],
+
+    documentsAr: [
+      "جواز سفر ساري.",
+      "الشهادة الجامعية أو المهنية.",
+      "إثبات الاعتراف بالمؤهل إذا كان مطلوبًا.",
+      "السيرة الذاتية.",
+      "إثبات الخبرة المهنية إن وجدت.",
+      "شهادة اللغة المطلوبة حسب مسار التقديم.",
+      "إثبات القدرة المالية، مثل حساب مغلق أو وسيلة أخرى مقبولة رسميًا.",
+      "التأمين الصحي.",
+      "المستندات الإضافية التي تطلبها السفارة."
+    ],
+
+    documentsEn: [
+      "Valid passport.",
+      "University degree or vocational qualification.",
+      "Proof of qualification recognition if required.",
+      "CV.",
+      "Proof of professional experience, if applicable.",
+      "Required language certificate depending on the route.",
+      "Proof of sufficient financial resources, such as a blocked account or another officially accepted method.",
+      "Health insurance.",
+      "Additional documents requested by the German mission."
+    ],
+
+    stepsAr: [
+      "حدد ما إذا كنت مؤهلًا من خلال الاعتراف بالمؤهل أو نظام النقاط.",
+      "تحقق من استيفاء متطلبات اللغة والمؤهل.",
+      "جهز إثبات القدرة المالية والتأمين الصحي والمستندات المطلوبة.",
+      "احجز موعد التقديم لدى الجهة الألمانية المختصة.",
+      "قدم طلب التأشيرة وانتظر القرار.",
+      "بعد الوصول إلى ألمانيا، سجل إقامتك وابدأ البحث عن وظيفة مناسبة."
+    ],
+
+    stepsEn: [
+      "Determine whether you qualify through recognized qualifications or the points-based route.",
+      "Check the education and language requirements.",
+      "Prepare proof of financial resources, health insurance and supporting documents.",
+      "Book an appointment with the competent German mission.",
+      "Submit your visa application and wait for a decision.",
+      "After arriving in Germany, register your residence and start your job search."
+    ],
+
+    officialSources: [
+      "https://www.make-it-in-germany.com/en/visa-residence/types/job-search-opportunity-card",
+      "https://digital.diplo.de/"
+    ]
+  },
+      // 3. UK Chevening Scholarship
+  {
+    id: 3,
+    slug: "uk-chevening-scholarship",
+    title: "Chevening Scholarship",
+    titleAr: "منحة تشيفنينج البريطانية",
+    type: "scholarship",
+    categoryEn: "Fully Funded Master's Scholarship",
+    categoryAr: "منحة ماجستير ممولة بالكامل",
+    countryCode: "GB",
+    organization: "UK Foreign, Commonwealth & Development Office",
+    degreeLevel: ["Master"],
+    field: [
+      "All Eligible Fields",
+      "Business",
+      "Technology",
+      "Politics",
+      "Development",
+      "International Relations"
+    ],
+    funding: "fully-funded",
+    amount: "Full tuition fees for eligible courses, living allowance, travel and other eligible allowances according to the award terms.",
+    duration: "Usually 1 year",
+    deadline: null,
+    deadlineType: "call",
+    programUrl: "https://www.chevening.org/",
+    applicationUrl: "https://www.chevening.org/apply/",
+    featured: true,
+    status: "closed",
+    lastVerifiedAt: "2026-11-28",
+
+    overviewAr:
+      "منحة تشيفنينج برنامج منح حكومي بريطاني يستهدف القادة والمهنيين من مختلف دول العالم لدراسة درجة الماجستير في المملكة المتحدة لمدة عام واحد عادةً. تغطي المنحة الرسوم الدراسية والمخصصات المعيشية والسفر وفقًا لشروط الجائزة. يلتزم الحاصل على المنحة بالعودة إلى بلده لمدة عامين على الأقل بعد انتهاء الدراسة. مواعيد التقديم تتغير من دورة لأخرى، لذلك راجع صفحة بلدك الرسمية لمعرفة حالة الدورة الحالية.",
+
+    overviewEn:
+      "Chevening is the UK Government's international scholarship program for emerging leaders and professionals. It supports eligible applicants to pursue a one-year Master's degree in the United Kingdom, with tuition, living and travel support subject to the award terms. Scholars must return to their home country for at least two years after the award. Application dates change each cycle, so check the official country page for the current cycle status.",
+
+    eligibilityAr: [
+      "أن تكون مواطنًا من دولة مؤهلة للمنحة.",
+      "الالتزام بالعودة إلى بلد الجنسية لمدة لا تقل عن سنتين بعد انتهاء المنحة.",
+      "امتلاك مؤهل جامعي يسمح بالالتحاق ببرنامج ماجستير بريطاني.",
+      "امتلاك خبرة عملية لا تقل عن 2,800 ساعة، وهي تعادل عادةً سنتين من العمل.",
+      "إظهار مهارات القيادة والتأثير وبناء العلاقات المهنية.",
+      "اختيار ثلاثة برامج ماجستير مؤهلة والتقديم إليها بشكل منفصل لدى الجامعات.",
+      "الحصول على عرض قبول غير مشروط من جامعة واحدة على الأقل قبل الموعد النهائي المحدد.",
+      "استيفاء شروط الأهلية الإضافية الخاصة بالمنحة."
+    ],
+
+    eligibilityEn: [
+      "Be a citizen of an eligible Chevening country or territory.",
+      "Commit to returning to your country of citizenship for at least two years after the award.",
+      "Hold an undergraduate qualification that meets the requirements for a UK Master's program.",
+      "Have at least 2,800 hours of work experience, generally equivalent to two years.",
+      "Demonstrate leadership, influencing skills and professional networking ability.",
+      "Select three eligible Master's courses and apply to the universities separately.",
+      "Receive at least one unconditional offer by the specified deadline.",
+      "Meet all additional Chevening eligibility requirements."
+    ],
+
+    benefitsAr: [
+      "تغطية الرسوم الدراسية للبرنامج المؤهل وفق شروط المنحة.",
+      "مخصص شهري لتكاليف المعيشة.",
+      "تذاكر السفر من وإلى المملكة المتحدة.",
+      "بدلات إضافية مؤهلة وفق شروط الجائزة.",
+      "فرصة الدراسة في جامعة بريطانية.",
+      "الانضمام إلى شبكة خريجي تشيفنينج الدولية."
+    ],
+
+    benefitsEn: [
+      "Tuition fee coverage for the eligible course under the award terms.",
+      "Monthly living allowance.",
+      "Travel costs to and from the United Kingdom.",
+      "Additional eligible allowances according to the award conditions.",
+      "Opportunity to study at a UK university.",
+      "Access to the international Chevening alumni network."
+    ],
+
+    documentsAr: [
+      "جواز سفر أو بطاقة هوية سارية.",
+      "بيانات المؤهلات والشهادات الجامعية وكشف الدرجات.",
+      "بيانات ثلاثة برامج ماجستير مختارة.",
+      "تفاصيل الخبرة العملية التي تثبت 2,800 ساعة.",
+      "خطابات التوصية المطلوبة.",
+      "عرض قبول غير مشروط من جامعة مؤهلة قبل الموعد النهائي.",
+      "مستندات إضافية حسب تعليمات التقديم."
+    ],
+
+    documentsEn: [
+      "Valid passport or national ID.",
+      "Academic qualifications, certificates and transcripts.",
+      "Details of three selected Master's courses.",
+      "Work experience information showing the required 2,800 hours.",
+      "Required references.",
+      "An unconditional offer from an eligible university by the deadline.",
+      "Any additional documents requested during the application process."
+    ],
+
+    stepsAr: [
+      "تحقق من أن جنسيتك مؤهلة للتقديم من صفحة دولتك الرسمية.",
+      "راجع شروط الخبرة العملية والمؤهل الجامعي.",
+      "اختر ثلاثة برامج ماجستير مؤهلة في المملكة المتحدة.",
+      "قدم طلب المنحة عبر الموقع الرسمي خلال فترة التقديم.",
+      "تقدم بشكل منفصل إلى الجامعات المختارة وتابع طلبات القبول.",
+      "استكمل المقابلة إذا تم اختيارك للقائمة النهائية.",
+      "قدم عرض القبول غير المشروط قبل الموعد النهائي.",
+      "استكمل إجراءات المنحة والتأشيرة."
+    ],
+
+    stepsEn: [
+      "Check that your nationality is eligible on the official country page.",
+      "Review the work experience and academic requirements.",
+      "Choose three eligible Master's courses in the UK.",
+      "Submit your scholarship application during the application window.",
+      "Apply separately to your selected universities and follow admission decisions.",
+      "Attend an interview if shortlisted.",
+      "Provide an unconditional university offer before the deadline.",
+      "Complete the scholarship and visa procedures."
+    ],
+
+    officialSources: [
+      "https://www.chevening.org/",
+      "https://www.chevening.org/apply/",
+      "https://www.chevening.org/scholarships/who-can-apply/",
+      "https://www.chevening.org/scholarships/application-timeline/"
+    ]
+  },
+
+  // 4. UK Skilled Worker Visa
+  {
+    id: 4,
+    slug: "uk-skilled-worker-visa",
+    title: "UK Skilled Worker Visa",
+    titleAr: "تأشيرة العامل الماهر في المملكة المتحدة",
+    type: "immigration",
+    categoryEn: "Work Visa",
+    categoryAr: "تأشيرة عمل",
+    countryCode: "GB",
+    organization: "UK Home Office",
+    degreeLevel: "Not Applicable",
+    field: [
+      "Eligible Skilled Occupations",
+      "Healthcare",
+      "IT",
+      "Engineering",
+      "Business",
+      "Education"
+    ],
+    funding: "self-funded",
+    amount: "Usually at least £41,700 per year or the occupation-specific going rate, whichever is higher; exceptions and salary discounts may apply.",
+    duration: "Up to 5 years per grant, subject to the Certificate of Sponsorship and visa conditions.",
+    deadline: null,
+    deadlineType: "rolling",
+    programUrl: "https://www.gov.uk/skilled-worker-visa",
+    applicationUrl: "https://www.gov.uk/skilled-worker-visa/apply-from-outside-the-uk",
+    featured: true,
+    status: "open",
+    lastVerifiedAt: "2026-11-28",
+
+    overviewAr:
+      "تأشيرة Skilled Worker هي مسار هجرة للعمل في المملكة المتحدة للأشخاص الذين حصلوا على عرض عمل من صاحب عمل معتمد لدى وزارة الداخلية البريطانية. يجب أن تكون الوظيفة مؤهلة وأن يستوفي الراتب وشروط اللغة وبقية المتطلبات قواعد التأشيرة. تختلف حدود الرواتب حسب رمز المهنة، وتوجد استثناءات وتخفيضات لفئات معينة، لذلك راجع الصفحة الرسمية قبل التقديم.",
+
+    overviewEn:
+      "The UK Skilled Worker visa allows eligible foreign nationals to work in the United Kingdom after receiving a qualifying job offer from an approved UK sponsor. The role, salary, English language ability and other requirements must meet the applicable immigration rules. Salary thresholds depend on the occupation code, and exceptions or discounts apply to some categories, so check the official page before applying.",
+
+    eligibilityAr: [
+      "الحصول على عرض عمل من صاحب عمل بريطاني معتمد.",
+      "أن تكون الوظيفة ضمن المهن المؤهلة للتأشيرة.",
+      "الحصول على شهادة رعاية Certificate of Sponsorship من صاحب العمل.",
+      "استيفاء الحد الأدنى للراتب (عادةً 41,700 جنيه إسترليني سنويًا) أو المعدل الخاص بالمهنة، أيهما أعلى، مع مراعاة الاستثناءات.",
+      "إثبات إجادة اللغة الإنجليزية بالمستوى المطلوب، وعادة B2 للطلبات الأولى الخاضعة للقواعد السارية من 8 يناير 2026، مع مراعاة الاستثناءات الانتقالية.",
+      "إثبات القدرة المالية الشخصية (عادةً 1,270 جنيهًا إسترلينيًا)، إلا إذا كان المتقدم معفى أو تعهد صاحب العمل بتغطية نفقاته في شهادة الرعاية."
+    ],
+
+    eligibilityEn: [
+      "Have a job offer from an approved UK sponsor.",
+      "The job must be on the list of eligible occupations.",
+      "Receive a Certificate of Sponsorship from the employer.",
+      "Meet the applicable minimum salary (usually £41,700 per year) or occupation-specific going rate, whichever is higher, subject to exceptions.",
+      "Meet the English language requirement, generally B2 for first applications subject to the rules effective from 8 January 2026, subject to transitional exceptions.",
+      "Show personal maintenance funds (usually £1,270) unless exempt or the sponsor certifies maintenance on the Certificate of Sponsorship."
+    ],
+
+    benefitsAr: [
+      "العمل بشكل قانوني لدى صاحب العمل الراعي.",
+      "الإقامة في المملكة المتحدة طوال مدة التأشيرة.",
+      "إمكانية تمديد التأشيرة عند استمرار استيفاء الشروط.",
+      "إمكانية تغيير صاحب العمل أو الوظيفة بعد استكمال الإجراءات المطلوبة.",
+      "إمكانية التقدم للإقامة الدائمة عادةً بعد خمس سنوات، وفق القواعد السارية وقت التقديم، فهي قابلة للتغيير.",
+      "إمكانية اصطحاب أفراد الأسرة المؤهلين وفق القواعد المعمول بها."
+    ],
+
+    benefitsEn: [
+      "Work legally for your sponsoring employer.",
+      "Live in the UK for the duration of your visa.",
+      "Extend your visa if you continue to meet the requirements.",
+      "Change employer or job after completing the required procedures.",
+      "Potentially apply for settlement, generally after five years, under the rules in force at the time of application, which may change.",
+      "Bring eligible dependants subject to the applicable rules."
+    ],
+
+    documentsAr: [
+      "جواز سفر ساري.",
+      "رقم شهادة الرعاية Certificate of Sponsorship.",
+      "المسمى الوظيفي ورمز المهنة والراتب السنوي.",
+      "إثبات إجادة اللغة الإنجليزية.",
+      "إثبات القدرة المالية إذا كان مطلوبًا: عادةً 1,270 جنيهًا إسترلينيًا متاحة لمدة 28 يومًا متتالية، على أن يقع اليوم الـ28 خلال 31 يومًا من تاريخ التقديم. لا يُطلب ذلك لمن أقام في بريطانيا بتأشيرة سارية 12 شهرًا على الأقل، أو إذا تعهد صاحب العمل بالتغطية.",
+      "نتيجة اختبار السل إذا كان مطلوبًا حسب بلد الإقامة.",
+      "شهادة السجل الجنائي لوظائف محددة، مثل التعليم والرعاية الصحية والعلاج والخدمات الاجتماعية.",
+      "أي مستندات إضافية تطلبها وزارة الداخلية."
+    ],
+
+    documentsEn: [
+      "Valid passport.",
+      "Certificate of Sponsorship reference number.",
+      "Job title, occupation code and annual salary.",
+      "Proof of English language ability.",
+      "Proof of financial maintenance if required: usually £1,270 held for 28 consecutive days, with day 28 falling within 31 days of the application. Not required if you have held a valid UK visa for at least 12 months, or if the employer covers your costs.",
+      "TB test results if required based on your country of residence.",
+      "Criminal record certificate for certain jobs, such as education, healthcare, therapy and social services.",
+      "Any additional documents required by the Home Office."
+    ],
+
+    stepsAr: [
+      "ابحث عن وظيفة مؤهلة لدى صاحب عمل بريطاني معتمد.",
+      "احصل على عرض عمل رسمي.",
+      "تأكد من أن صاحب العمل أصدر شهادة الرعاية.",
+      "تحقق من الراتب ورمز المهنة وشروط اللغة.",
+      "جهز المستندات المطلوبة.",
+      "قدم طلب التأشيرة عبر الموقع الرسمي.",
+      "ادفع رسوم التأشيرة (عادةً 819 جنيهًا لمدة حتى 3 سنوات، أو 1,618 جنيهًا لأكثر من 3 سنوات عند التقديم من خارج بريطانيا) ورسوم الرعاية الصحية (حوالي 1,035 جنيهًا سنويًا). الرسوم أقل لبعض الوظائف المدرجة في قائمة الرواتب للهجرة.",
+      "انتظر القرار قبل السفر إلى المملكة المتحدة."
+    ],
+
+    stepsEn: [
+      "Find an eligible job with an approved UK sponsor.",
+      "Receive a formal job offer.",
+      "Make sure your employer issues a Certificate of Sponsorship.",
+      "Check the salary, occupation code and English language requirements.",
+      "Prepare the required documents.",
+      "Apply for the visa through the official website.",
+      "Pay the applicable visa fee (usually £819 for up to 3 years or £1,618 for more than 3 years when applying from outside the UK) and the Immigration Health Surcharge (about £1,035 per year). Fees are lower for some jobs on the immigration salary list.",
+      "Wait for the decision before travelling to the UK."
+    ],
+
+    officialSources: [
+      "https://www.gov.uk/skilled-worker-visa",
+      "https://www.gov.uk/skilled-worker-visa/your-job",
+      "https://www.gov.uk/skilled-worker-visa/knowledge-of-english",
+      "https://www.gov.uk/skilled-worker-visa/how-much-it-costs",
+      "https://www.gov.uk/skilled-worker-visa/documents-you-must-provide",
+      "https://www.gov.uk/skilled-worker-visa/apply-from-outside-the-uk"
+    ]
+  }
+];
+    
   
     
       
