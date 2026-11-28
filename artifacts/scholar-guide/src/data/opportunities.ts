@@ -579,7 +579,312 @@ const specs: Spec[] = [
       "https://www.gov.uk/skilled-worker-visa/documents-you-must-provide",
       "https://www.gov.uk/skilled-worker-visa/apply-from-outside-the-uk"
     ]
+  },
+    // 5. France Excellence Eiffel Scholarship Program
+  {
+    id: 5,
+    slug: "eiffel-excellence-scholarship-france",
+    title: "France Excellence Eiffel Scholarship Program",
+    titleAr: "منحة إيفل للتميز من الحكومة الفرنسية (France Excellence Eiffel Scholarship Program)",
+    type: "scholarship",
+    categoryEn: "Government Excellence Scholarship",
+    categoryAr: "منحة حكومية للتميز الأكاديمي",
+    countryCode: "FR",
+    organization: "French Ministry for Europe and Foreign Affairs / Campus France",
+    organizationAr: "وزارة أوروبا والشؤون الخارجية الفرنسية / كامبوس فرانس",
+    degreeLevel: ["Master", "PhD"],
+    degreeLevelAr: ["ماجستير", "دكتوراه"],
+    field: [
+      "Biology & Health",
+      "Ecological Transition",
+      "Mathematics & Digital Sciences",
+      "Engineering Sciences",
+      "History, French Language & Civilization",
+      "Law & Political Science",
+      "Economics & Management"
+    ],
+    fieldAr: [
+      "علم الأحياء والصحة",
+      "التحول البيئي",
+      "الرياضيات والعلوم الرقمية",
+      "العلوم الهندسية",
+      "التاريخ واللغة والحضارة الفرنسية",
+      "القانون والعلوم السياسية",
+      "الاقتصاد والإدارة"
+    ],
+    funding: "partially-funded",
+    fundingAr: "مخصص شهري ومزايا سفر وتأمين؛ الرسوم الدراسية ليست مغطاة مباشرة من المنحة",
+    amount: "Master's: €1,200 per month. Doctoral: €2,000 per month (rates effective from January 2026). Additional benefits include international and domestic travel support, health insurance and cultural activities. The Eiffel scholarship does not directly pay tuition fees. French government scholarship recipients may be exempt from certain tuition charges for national diplomas at eligible public institutions under applicable regulations.",
+    amountAr: "الماجستير: 1,200 يورو شهريًا. الدكتوراه: 2,000 يورو شهريًا (وفق المعدلات السارية منذ يناير 2026). تشمل المزايا الإضافية دعم السفر الدولي والداخلي والتأمين الصحي والأنشطة الثقافية. لا تدفع منحة إيفل الرسوم الدراسية مباشرة، لكن قد يستفيد الحاصلون على المنحة من الإعفاء من بعض الرسوم في المؤسسات الحكومية المؤهلة التي تقدم شهادات وطنية، وفق اللوائح المعمول بها.",
+    duration: "Master's: up to 12 months for M2, 24 months for M1 and 36 months for eligible engineering programs. Doctoral mobility: 12, 18 or 36 months depending on the candidate's academic situation and program rules.",
+    durationAr: "الماجستير: حتى 12 شهرًا للالتحاق بالسنة الثانية M2، و24 شهرًا للسنة الأولى M1، و36 شهرًا لبعض برامج الهندسة المؤهلة. الدكتوراه: 12 أو 18 أو 36 شهرًا حسب وضع الطالب الأكاديمي وشروط البرنامج.",
+    // No single student deadline: each university sets its own internal deadline.
+    deadline: null,
+    // Last date for French institutions to submit nominations to Campus France (UI label: "آخر موعد للمؤسسات الفرنسية").
+    institutionalDeadline: "2027-01-06",
+    deadlineType: "call",
+    programUrl: "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
+    applicationUrl: "https://www.campusfrance.org/en/actu/call-for-france-excellence-eiffel-applications-2027",
+    applicationNoteEn: "Students do not apply directly for this scholarship. Applications are submitted only by French higher education institutions. Contact the university you want to study at, ask whether it will nominate you for Eiffel, and find out its internal deadline and nomination procedure, which are earlier than the 6 January 2027 institutional deadline.",
+    applicationNoteAr: "لا يتقدم الطالب مباشرة لهذه المنحة. التقديم يتم فقط عن طريق مؤسسات التعليم العالي الفرنسية. تواصل مع الجامعة التي تريد الدراسة بها، واسألها هل سترشحك لمنحة إيفل، وتعرّف على موعدها الداخلي وإجراءات الترشيح لديها، وهو أبكر من موعد 6 يناير 2027 الخاص بالمؤسسات.",
+    featured: true,
+    status: "open",
+    lastVerifiedAt: "2026-11-28",
+
+    overviewAr:
+      "منحة France Excellence Eiffel هي برنامج حكومي فرنسي أطلقته وزارة أوروبا والشؤون الخارجية بهدف استقطاب الطلاب الدوليين المتفوقين للدراسة في مؤسسات التعليم العالي الفرنسية. تستهدف المنحة مرحلتي الماجستير والدكتوراه في تخصصات محددة تشمل الهندسة والعلوم الرقمية والاقتصاد والقانون والعلوم السياسية والصحة. يحصل الطالب المقبول على مخصص شهري ومزايا إضافية تشمل السفر والتأمين الصحي والأنشطة الثقافية. لا يتقدم الطالب مباشرة إلى Campus France؛ بل يجب أن تتولى مؤسسة تعليمية فرنسية مؤهلة ترشيحه وإرسال ملفه. دورة 2027 مفتوحة، وآخر موعد لاستلام Campus France ملفات المؤسسات هو 6 يناير 2027 (وهو موعد المؤسسات وليس الطلاب)، وتحدد كل جامعة موعدًا داخليًا أسبق للطلاب، لذلك تواصل مع الجامعة مبكرًا.",
+
+    overviewEn:
+      "The France Excellence Eiffel Scholarship is a French government program established by the Ministry for Europe and Foreign Affairs to attract outstanding international students to French higher education institutions. It supports Master's and Doctoral studies in selected fields including engineering, digital sciences, economics, law, political science and health. Awardees receive a monthly allowance and additional benefits such as travel support, health insurance and cultural activities. Students cannot apply directly to Campus France: an eligible French higher education institution must nominate the candidate and submit the application. The 2027 call is open, with the institutional submission deadline set for 6 January 2027. This deadline applies to institutions, not students: each university sets an earlier internal deadline, so contact the university early.",
+
+    eligibilityAr: [
+      "أن يكون المتقدم من غير حاملي الجنسية الفرنسية، مع مراعاة القواعد الخاصة بحاملي الجنسية المزدوجة.",
+      "ألا يتجاوز عمر المتقدم 29 عامًا لمسار الماجستير و35 عامًا لمسار الدكتوراه وفق شروط دورة 2027.",
+      "الحصول على ترشيح رسمي من مؤسسة تعليم عالٍ فرنسية مؤهلة.",
+      "التقدم إلى برنامج دراسي يقع ضمن التخصصات ذات الأولوية المحددة في دعوة التقديم.",
+      "استيفاء الشروط الأكاديمية واللغوية وشروط القبول التي تحددها المؤسسة الفرنسية.",
+      "الالتزام بقواعد البرنامج المتعلقة بالتقديم السابق أو الدراسة في فرنسا، حسب المرحلة والمسار.",
+      "لا يحق للطالب إرسال طلب المنحة مباشرة إلى Campus France؛ يجب أن تتولى المؤسسة الفرنسية تقديمه."
+    ],
+
+    eligibilityEn: [
+      "Applicants must not hold French nationality, subject to the published rules for dual nationals.",
+      "Applicants must be no older than 29 for Master's studies and 35 for Doctoral studies under the 2027 call rules.",
+      "Candidates must be officially nominated by an eligible French higher education institution.",
+      "The proposed study program must fall within the scholarship's designated priority fields.",
+      "Applicants must meet the academic, language and admission requirements of the French host institution.",
+      "Candidates must comply with the program's rules concerning previous applications or studies in France, where applicable.",
+      "Students cannot submit the scholarship application directly to Campus France; the French institution must submit the nomination."
+    ],
+
+    benefitsAr: [
+      "مخصص شهري قدره 1,200 يورو لطلاب الماجستير.",
+      "مخصص شهري قدره 2,000 يورو لطلاب الدكتوراه.",
+      "دعم تذاكر السفر الدولي وفق قواعد البرنامج.",
+      "دعم التنقل الداخلي داخل فرنسا وفق الشروط.",
+      "تغطية التأمين الصحي والمزايا الطبية المحددة في البرنامج.",
+      "المشاركة في الأنشطة والفعاليات الثقافية.",
+      "المساعدة في البحث عن سكن وفق خدمات البرنامج.",
+      "قد يستفيد الطالب من إعفاءات رسوم التسجيل في المؤسسات الحكومية المؤهلة، لكن المنحة لا تدفع الرسوم الدراسية مباشرة."
+    ],
+
+    benefitsEn: [
+      "Monthly allowance of €1,200 for Master's recipients.",
+      "Monthly allowance of €2,000 for Doctoral recipients.",
+      "International travel support under program rules.",
+      "Domestic travel support within France subject to applicable conditions.",
+      "Health insurance and specified medical benefits.",
+      "Access to cultural activities and events.",
+      "Assistance with finding accommodation.",
+      "Possible registration fee exemptions at eligible public institutions; however, the scholarship itself does not directly pay tuition fees."
+    ],
+
+    documentsAr: [
+      "جواز سفر ساري أو وثيقة هوية رسمية.",
+      "الشهادات الدراسية وكشوف الدرجات لجميع المراحل السابقة.",
+      "سيرة ذاتية حديثة توضح المسار الأكاديمي والمهني.",
+      "خطاب الدافع وأسباب اختيار الدراسة في فرنسا.",
+      "خطة الدراسة أو المشروع البحثي حسب المرحلة الدراسية.",
+      "إثبات مستوى اللغة المطلوبة من الجامعة والبرنامج.",
+      "خطابات التوصية أو المستندات الإضافية التي تطلبها المؤسسة الفرنسية.",
+      "ملف الترشيح الرسمي الذي تعده المؤسسة الفرنسية وتقدمه إلى Campus France."
+    ],
+
+    documentsEn: [
+      "Valid passport or official identity document.",
+      "Academic diplomas and transcripts for previous studies.",
+      "Updated CV outlining academic and professional experience.",
+      "Motivation letter explaining the reasons for choosing the program in France.",
+      "Study plan or research proposal, depending on the degree level.",
+      "Proof of language proficiency required by the host institution and program.",
+      "Reference letters or additional supporting documents requested by the French institution.",
+      "Official nomination dossier prepared and submitted by the French host institution."
+    ],
+
+    stepsAr: [
+      "راجع التخصصات المؤهلة وشروط دورة 2027 على موقع Campus France الرسمي.",
+      "ابحث عن جامعة فرنسية تقدم برنامج الماجستير أو الدكتوراه المناسب لتخصصك.",
+      "تواصل مع مكتب العلاقات الدولية أو مكتب المنح في الجامعة واسأل عن إمكانية ترشيحك لمنحة إيفل.",
+      "تحقق من الموعد الداخلي للجامعة؛ فهو أسبق من موعد 6 يناير 2027 الذي تحدده Campus France للمؤسسات.",
+      "جهز الشهادات وكشوف الدرجات والسيرة الذاتية وخطاب الدافع والمستندات المطلوبة.",
+      "قدّم ملفك إلى الجامعة الفرنسية، وليس إلى Campus France مباشرة.",
+      "تتولى الجامعة مراجعة الطلب وترشيح المرشحين المختارين وإرسال الملفات رسميًا.",
+      "تابع إعلان نتائج دورة 2027 المتوقع خلال أسبوع 12 أبريل 2027.",
+      "بعد الحصول على المنحة، استكمل إجراءات القبول والسفر والتأشيرة."
+    ],
+
+    stepsEn: [
+      "Review the eligible fields and 2027 call regulations on the official Campus France website.",
+      "Find a French university offering a suitable Master's or Doctoral program.",
+      "Contact the university's international relations or scholarship office to ask about Eiffel nomination.",
+      "Confirm the university's internal deadline, which is earlier than the 6 January 2027 Campus France deadline for institutions.",
+      "Prepare academic records, transcripts, CV, motivation letter and supporting documents.",
+      "Submit your application to the French institution, not directly to Campus France.",
+      "The institution reviews candidates, selects nominees and submits the official applications.",
+      "Follow the 2027 selection results, expected during the week of 12 April 2027.",
+      "If selected, complete university admission, travel and visa procedures."
+    ],
+
+    officialSources: [
+      "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
+      "https://www.campusfrance.org/en/actu/call-for-france-excellence-eiffel-applications-2027",
+      "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-implementation"
+    ]
+  },
+        // 6. Swedish Institute Scholarships for Global Professionals (SISGP)
+  {
+    id: 6,
+    slug: "swedish-institute-scholarships-global-professionals-sweden",
+    title: "Swedish Institute Scholarships for Global Professionals (SISGP)",
+    titleAr: "منحة المعهد السويدي للمهنيين والقادة الدوليين (Swedish Institute Scholarships for Global Professionals - SISGP)",
+    type: "scholarship",
+    categoryEn: "Government Scholarship",
+    categoryAr: "منحة حكومية",
+    countryCode: "SE",
+    organization: "Swedish Institute (SI)",
+    organizationAr: "المعهد السويدي (Swedish Institute)",
+    degreeLevel: ["Master"],
+    degreeLevelAr: ["ماجستير"],
+    field: [
+      "Engineering",
+      "Computer Science & IT",
+      "Business & Economics",
+      "Public Health",
+      "Governance & Social Sciences",
+      "Environment & Sustainable Development",
+      "Humanities & Law"
+    ],
+    fieldAr: [
+      "الهندسة",
+      "علوم الحاسب وتكنولوجيا المعلومات",
+      "إدارة الأعمال والاقتصاد",
+      "الصحة العامة",
+      "الحوكمة والعلوم الاجتماعية",
+      "البيئة والتنمية المستدامة",
+      "العلوم الإنسانية والقانون"
+    ],
+    funding: "fully-funded",
+    fundingAr: "تمويل الرسوم الدراسية ومخصص شهري ودعم سفر",
+    amount: "Full tuition fees paid directly to the Swedish university, SEK 12,000 monthly living allowance and a one-time travel grant of SEK 15,000 for eligible recipients. The scholarship does not include health insurance, the University Admissions application fee or financial support for family members.",
+    amountAr: "تغطية كاملة للرسوم الدراسية تُدفع مباشرة إلى الجامعة السويدية، ومخصص معيشي قدره 12,000 كرونة سويدية شهريًا، ومنحة سفر تُصرف مرة واحدة بقيمة 15,000 كرونة سويدية للمستفيدين المؤهلين. لا تشمل المنحة التأمين الصحي أو رسوم التقديم عبر University Admissions أو نفقات أفراد الأسرة.",
+    duration: "The full duration of the awarded eligible Master's program, usually 1 or 2 academic years. The scholarship cannot be extended beyond the awarded study period.",
+    durationAr: "طوال مدة برنامج الماجستير المؤهل الذي يحصل الطالب على المنحة لدراسته، وعادةً سنة أو سنتان دراسيتان. لا يمكن تمديد المنحة بعد مدة الدراسة المعتمدة.",
+    // Step 1 (required first): university application via University Admissions
+    prerequisiteDeadline: "2027-01-15",
+    // Step 2: scholarship application itself (window opens 2027-02-08)
+    deadline: "2027-02-24",
+    deadlineType: "call",
+    programUrl: "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+    applicationUrl: "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+    featured: true,
+    status: "open",
+    lastVerifiedAt: "2026-11-28",
+
+    overviewAr:
+      "منحة Swedish Institute Scholarships for Global Professionals هي منحة حكومية يقدمها المعهد السويدي للمهنيين وأصحاب الخبرات والقدرات القيادية من الدول المؤهلة، ومن بينها مصر، لدراسة برامج ماجستير بدوام كامل في الجامعات السويدية. تشمل المنحة تغطية الرسوم الدراسية بالكامل ومخصصًا شهريًا قدره 12,000 كرونة سويدية ومنحة سفر لمرة واحدة بقيمة 15,000 كرونة سويدية للمستفيدين المؤهلين. لا تشمل المنحة التأمين الصحي أو رسوم التقديم الجامعي أو تكاليف أفراد الأسرة. يشترط التقديم أولًا على برامج ماجستير مؤهلة من خلال University Admissions قبل 15 يناير 2027 (وهو التقديم المفتوح حاليًا وبدونه لا يمكنك التقديم على المنحة)، ثم التقديم على المنحة نفسها من 8 إلى 24 فبراير 2027. يحتاج المتقدمون من مصر إلى إثبات 3,000 ساعة من الخبرة العملية، بالإضافة إلى خبرة قيادية موثقة. يجب أن يكون لدى المتقدم هدف واضح لاستخدام دراسته وخبرته في المساهمة في التنمية ببلده أو منطقته.",
+
+    overviewEn:
+      "The Swedish Institute Scholarships for Global Professionals is a Swedish government scholarship for experienced professionals and emerging leaders from eligible countries, including Egypt, who wish to pursue full-time Master's studies at Swedish universities. The award covers full tuition fees, provides a monthly living allowance of SEK 12,000 and a one-time travel grant of SEK 15,000 for eligible recipients. It does not cover health insurance, the University Admissions application fee or family expenses. Applicants must first apply for eligible Master's programs through University Admissions by 15 January 2027 (open now, and a mandatory first step), then submit a separate SI scholarship application between 8 and 24 February 2027. Applicants from Egypt must demonstrate 3,000 hours of work experience and documented leadership experience. Candidates should explain how their studies and professional experience will contribute to development in their home country or region.",
+
+    eligibilityAr: [
+      "أن يكون المتقدم مواطنًا في إحدى الدول المؤهلة للمنحة، ومصر من الدول المدرجة في قائمة دورة 2027/2028.",
+      "التقدم إلى برنامج ماجستير مؤهل بدوام كامل باللغة الإنجليزية في جامعة سويدية مشاركة.",
+      "استيفاء شروط القبول الأكاديمي واللغوي الخاصة بالجامعة وبرنامج الماجستير.",
+      "بالنسبة للمتقدمين من مصر ومعظم الدول المؤهلة: إثبات ما لا يقل عن 3,000 ساعة من الخبرة العملية وفق قواعد المعهد السويدي، ويمكن احتساب الخبرة لدى ما يصل إلى ثلاثة أصحاب عمل.",
+      "امتلاك خبرة قيادية موثقة من العمل أو ريادة الأعمال أو المشاركة في المجتمع المدني.",
+      "إظهار القدرة على الاستفادة من الدراسة في المساهمة في التنمية ببلد المتقدم أو منطقته.",
+      "ألا يكون المتقدم من الفئات المستبعدة وفق قواعد المعهد السويدي، مثل بعض حالات الإقامة أو الدراسة السابقة في السويد أو الحصول السابق على منحة SI للدراسة في السويد.",
+      "استيفاء متطلبات التقديم الجامعي قبل 15 يناير 2027 وتقديم طلب المنحة خلال الفترة المحددة."
+    ],
+
+    eligibilityEn: [
+      "Be a citizen of an eligible country; Egypt is included in the 2027/2028 eligible country list.",
+      "Apply for an eligible full-time English-taught Master's program at a participating Swedish university.",
+      "Meet the academic and English-language admission requirements of the selected university and program.",
+      "For applicants from Egypt and most eligible countries: demonstrate at least 3,000 hours of work experience under SI rules. Experience may be documented from up to three employers.",
+      "Demonstrate leadership experience through employment, entrepreneurship or civil society engagement.",
+      "Show the potential to use the studies to contribute to development in the applicant's home country or region.",
+      "Not fall under SI's exclusion rules, which include certain cases involving previous studies or residence in Sweden and previous SI scholarships for studies in Sweden.",
+      "Complete the university application by 15 January 2027 and submit the scholarship application within the designated period."
+    ],
+
+    benefitsAr: [
+      "تغطية كاملة للرسوم الدراسية للبرنامج المقبول فيه الطالب، وتُدفع مباشرة إلى الجامعة السويدية.",
+      "مخصص معيشي شهري قدره 12,000 كرونة سويدية طوال مدة المنحة.",
+      "منحة سفر لمرة واحدة قدرها 15,000 كرونة سويدية للمستفيدين المؤهلين، مع مراعاة الاستثناءات المحددة في القواعد.",
+      "الانضمام إلى شبكة المعهد السويدي للمهنيين الدوليين خلال الدراسة.",
+      "فرصة الانضمام إلى شبكة خريجي السويد بعد انتهاء الدراسة.",
+      "لا تشمل المنحة التأمين الصحي أو رسوم التقديم الجامعي أو نفقات أفراد الأسرة.",
+      "لا يوجد تمويل إضافي مستقل للسكن؛ ويُستخدم المخصص الشهري لتغطية نفقات المعيشة بما فيها السكن."
+    ],
+
+    benefitsEn: [
+      "Full tuition fees for the awarded program, paid directly to the Swedish university.",
+      "Monthly living allowance of SEK 12,000 throughout the scholarship period.",
+      "One-time travel grant of SEK 15,000 for eligible recipients, subject to the stated exceptions.",
+      "Membership in the Swedish Institute Network for Global Professionals during studies.",
+      "Opportunity to join the Sweden Alumni Network after graduation.",
+      "Health insurance, the university application fee and family expenses are not covered.",
+      "There is no separate accommodation payment; housing costs must be managed from the monthly living allowance."
+    ],
+
+    documentsAr: [
+      "جواز سفر ساري أو بطاقة هوية رسمية توضح الاسم والجنسية والصورة الشخصية.",
+      "إثبات التقديم على برامج الماجستير المؤهلة من خلال University Admissions ورقم الطلب الشخصي.",
+      "السيرة الذاتية باستخدام نموذج المعهد السويدي الخاص بدورة 2027/2028، مع الالتزام بالحد الأقصى للصفحات.",
+      "نماذج إثبات الخبرة العملية والقيادية الرسمية الصادرة عن المعهد السويدي.",
+      "إثبات ما لا يقل عن 3,000 ساعة خبرة عملية للمتقدمين من مصر، وفق شروط احتساب الخبرة.",
+      "خطابا توصية من شخصين مختلفين وفق النماذج الرسمية، على أن يتضمن أحدهما توصية مرتبطة بالخبرة العملية.",
+      "خطاب الدافع أو الإجابات الخاصة بأسباب التقديم وأهداف الدراسة داخل بوابة المنحة.",
+      "ترجمة المستندات غير الإنجليزية وفق قواعد المعهد السويدي.",
+      "استخدام النماذج الرسمية الخاصة بدورة 2027/2028؛ لأن النماذج القديمة أو غير المعتمدة قد تؤدي إلى استبعاد الطلب."
+    ],
+
+    documentsEn: [
+      "Valid passport or national ID clearly showing the applicant's name, citizenship and photograph.",
+      "Proof of application to eligible Master's programs through University Admissions and the personal application number.",
+      "CV using the Swedish Institute's official 2027/2028 template and page limits.",
+      "Official SI forms documenting work experience and leadership experience.",
+      "Proof of at least 3,000 work hours for applicants from Egypt, calculated according to SI requirements.",
+      "Two reference letters from different referees using the official templates; one must be based on work experience.",
+      "Motivation statement and application responses explaining the applicant's goals and reasons for studying in Sweden.",
+      "Translations of documents not in English according to SI requirements.",
+      "Use the official 2027/2028 application templates; outdated or unapproved formats may result in disqualification."
+    ],
+
+    stepsAr: [
+      "تحقق من أن جنسيتك ضمن قائمة الدول المؤهلة لدورة 2027/2028، وأن برنامج الماجستير موجود في قائمة البرامج المؤهلة للمنحة.",
+      "ابحث عن برامج الماجستير المناسبة لك باللغة الإنجليزية عبر موقع University Admissions.",
+      "قدّم طلب القبول الجامعي في الفترة المحددة، والتي تنتهي في 15 يناير 2027، ويمكنك اختيار ما يصل إلى أربعة برامج مؤهلة وفق قواعد القبول.",
+      "احتفظ برقم الطلب الشخصي الذي تحصل عليه من University Admissions؛ لأنك ستحتاج إليه عند التقديم للمنحة.",
+      "جهز السيرة الذاتية باستخدام نموذج SI الرسمي، وأثبت ساعات الخبرة العملية والخبرة القيادية.",
+      "احصل على خطابَي توصية من شخصين مختلفين، واستكمل جميع النماذج والمستندات المطلوبة.",
+      "قدّم طلب المنحة منفصلًا عبر بوابة المعهد السويدي خلال الفترة من 8 إلى 24 فبراير 2027.",
+      "تأكد من إدخال رقم الطلب الجامعي بشكل صحيح، ومن رفع المستندات بالنماذج الرسمية وباللغة المطلوبة.",
+      "تابع نتائج القبول الجامعي في 2027، ثم إعلان نتائج المنحة المتوقع في 22 أبريل 2027.",
+      "إذا حصلت على المنحة، استكمل إجراءات القبول والإقامة الدراسية والتأمين الصحي قبل السفر."
+    ],
+
+    stepsEn: [
+      "Confirm that your citizenship is on the 2027/2028 eligible country list and that your Master's program is on the SI eligible program list.",
+      "Search for suitable English-taught Master's programs through University Admissions.",
+      "Submit your university application by 15 January 2027. You may select up to four eligible programs under the admission rules.",
+      "Save your personal University Admissions application number; it is required for the scholarship application.",
+      "Prepare your CV using the official SI template and document your work and leadership experience.",
+      "Obtain two reference letters from different referees and complete all required forms.",
+      "Submit a separate scholarship application through the Swedish Institute portal between 8 and 24 February 2027.",
+      "Check that your university application number is correct and that all documents use the official templates and required language.",
+      "Follow the 2027 university admission results and the scholarship results expected on 22 April 2027.",
+      "If awarded the scholarship, complete university admission, residence permit and health insurance arrangements before travelling."
+    ],
+
+    officialSources: [
+      "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+      "https://www.universityadmissions.se/",
+      "https://studyinsweden.se/"
+    ]
   }
+  
 ];
     
   
