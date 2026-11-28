@@ -1745,7 +1745,7 @@ const specs: Spec[] = [
   },
   */
   
-];
+
 
 const countryByCode = new Map(countries.map((country) => [country.code, country]));
 
