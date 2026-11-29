@@ -883,7 +883,319 @@ const specs: Spec[] = [
       "https://www.universityadmissions.se/",
       "https://studyinsweden.se/"
     ]
-  }
+  },
+    // 7. NL Scholarship (Netherlands)
+  {
+    id: 7,
+    slug: "nl-scholarship-netherlands",
+    title: "NL Scholarship",
+    titleAr: "منحة هولندا الدراسية (NL Scholarship)",
+    type: "scholarship",
+    categoryEn: "Government and University Scholarship",
+    categoryAr: "منحة حكومية وجامعية",
+    countryCode: "NL",
+    organization: "Dutch Ministry of Education, Culture and Science / Participating Dutch Universities",
+    organizationAr: "وزارة التعليم والثقافة والعلوم الهولندية والجامعات الهولندية المشاركة",
+
+    degreeLevel: ["Bachelor", "Master"],
+    degreeLevelAr: ["بكالوريوس", "ماجستير"],
+
+    field: [
+      "Engineering & Technology",
+      "Computer Science & Data",
+      "Business & Economics",
+      "Social Sciences & Humanities",
+      "Life Sciences & Health",
+      "Arts & Design"
+    ],
+    fieldAr: [
+      "الهندسة والتكنولوجيا",
+      "علوم الحاسب والبيانات",
+      "إدارة الأعمال والاقتصاد",
+      "العلوم الاجتماعية والإنسانية",
+      "علوم الحياة والصحة",
+      "الفنون والتصميم"
+    ],
+
+    funding: "partially-funded",
+    fundingAr: "منحة مالية جزئية للسنة الدراسية الأولى",
+
+    amount: "€5,000 one-time grant awarded during the first year of study. It is not a full-tuition scholarship and does not cover all study or living expenses.",
+    amountAr: "منحة مالية بقيمة 5,000 يورو تُمنح مرة واحدة خلال السنة الدراسية الأولى. لا تُعد تمويلًا كاملًا ولا تغطي جميع الرسوم الدراسية أو تكاليف المعيشة.",
+
+    duration: "One-time grant during the first year of study",
+    durationAr: "منحة تُصرف مرة واحدة خلال السنة الدراسية الأولى",
+
+    deadline: null,
+    deadlineType: "institutional",
+
+    programUrl: "https://www.studyinnl.org/finances/nl-scholarship",
+    applicationUrl: "https://www.studyinnl.org/finances/nl-scholarship",
+
+    applicationNoteEn: "The 2027-2028 application period is open. The scholarship is offered only through participating Dutch universities, and the list of participating institutions changes every year. Each institution sets its own deadlines, eligible programs and selection criteria. Check your chosen university's website for its specific procedure and closing date.",
+    applicationNoteAr: "فترة التقديم للعام الدراسي 2027-2028 مفتوحة. تُقدَّم المنحة فقط من خلال الجامعات الهولندية المشاركة، وتتغير قائمة الجامعات المشاركة كل عام. تحدد كل جامعة مواعيدها وبرامجها المؤهلة وشروط الاختيار الخاصة بها. راجع موقع الجامعة التي تختارها لمعرفة الإجراءات وموعد الإغلاق.",
+
+    featured: true,
+    status: "open",
+    lastVerifiedAt: "2026-11-28",
+
+    overviewAr:
+      "منحة NL Scholarship، المعروفة سابقًا باسم Holland Scholarship، هي منحة مالية مقدمة للطلاب الدوليين من خارج المنطقة الاقتصادية الأوروبية (EEA) الراغبين في دراسة البكالوريوس أو الماجستير في هولندا. يتم تمويل البرنامج من وزارة التعليم والثقافة والعلوم الهولندية بالتعاون مع عدد من الجامعات الهولندية المشاركة. تبلغ قيمة المنحة 5,000 يورو تُمنح خلال السنة الأولى فقط، ولا تغطي كامل الرسوم الدراسية أو تكاليف المعيشة. دورة 2027-2028 مفتوحة، وتختلف المواعيد النهائية وشروط التقديم حسب الجامعة والبرنامج الدراسي.",
+
+    overviewEn:
+      "The NL Scholarship, formerly known as the Holland Scholarship, is a financial grant for international students from outside the European Economic Area (EEA) who wish to pursue Bachelor's or Master's studies in the Netherlands. It is funded by the Dutch Ministry of Education, Culture and Science together with several participating Dutch universities. The grant amounts to €5,000 and is awarded during the first year only. It does not cover full tuition or all living expenses. The 2027-2028 application period is open, while deadlines and specific requirements vary by institution and study program.",
+
+    eligibilityAr: [
+      "أن يكون المتقدم من خارج المنطقة الاقتصادية الأوروبية (EEA).",
+      "التقدم إلى برنامج بكالوريوس أو ماجستير بدوام كامل في إحدى المؤسسات الهولندية المشاركة.",
+      "استيفاء شروط القبول الأكاديمي واللغوي الخاصة بالجامعة والبرنامج المختار.",
+      "ألا يكون المتقدم حاصلًا على شهادة من مؤسسة تعليمية داخل هولندا.",
+      "استيفاء معايير الاختيار الإضافية التي تحددها الجامعة المشاركة.",
+      "تقديم الطلب خلال الموعد النهائي الذي تحدده المؤسسة التعليمية."
+    ],
+
+    eligibilityEn: [
+      "Applicants must be nationals of a country outside the European Economic Area (EEA).",
+      "Apply for a full-time Bachelor's or Master's program at a participating Dutch higher education institution.",
+      "Meet the academic and language admission requirements of the selected university and program.",
+      "Applicants must not have obtained a degree from an educational institution in the Netherlands.",
+      "Meet any additional selection criteria established by the participating institution.",
+      "Submit the application before the deadline set by the chosen institution."
+    ],
+
+    benefitsAr: [
+      "منحة مالية بقيمة 5,000 يورو خلال السنة الدراسية الأولى.",
+      "مساهمة مالية للمساعدة في تكاليف الدراسة والمعيشة.",
+      "فرصة الدراسة في إحدى المؤسسات التعليمية الهولندية المشاركة.",
+      "إمكانية الاختيار من برامج بكالوريوس وماجستير مختلفة حسب الجامعة."
+    ],
+
+    benefitsEn: [
+      "A €5,000 financial grant during the first year of study.",
+      "A financial contribution to help with study and living costs.",
+      "The opportunity to study at a participating Dutch higher education institution.",
+      "Access to eligible Bachelor's and Master's programs depending on the institution."
+    ],
+
+    documentsAr: [
+      "جواز سفر ساري المفعول.",
+      "الشهادات الدراسية وكشوف الدرجات السابقة.",
+      "إثبات إجادة اللغة الإنجليزية وفق متطلبات الجامعة والبرنامج.",
+      "خطاب الدافع إذا طلبته الجامعة.",
+      "السيرة الذاتية إذا طلبتها المؤسسة التعليمية.",
+      "خطابات التوصية أو أي مستندات إضافية تحددها الجامعة."
+    ],
+
+    documentsEn: [
+      "Valid passport.",
+      "Previous academic certificates and transcripts.",
+      "Proof of English language proficiency according to the university's requirements.",
+      "Motivation letter, if required by the institution.",
+      "CV, if requested by the university.",
+      "Recommendation letters or any additional documents required by the institution."
+    ],
+
+    stepsAr: [
+      "افتح الموقع الرسمي لمنحة NL Scholarship وراجع شروط دورة 2027-2028.",
+      "راجع قائمة الجامعات الهولندية المشاركة في الدورة الحالية، فهي تتغير كل عام.",
+      "اختر برنامج بكالوريوس أو ماجستير مناسبًا لك.",
+      "افتح موقع الجامعة لمعرفة البرامج المؤهلة وموعد التقديم الداخلي.",
+      "جهز الشهادات وكشوف الدرجات وإثبات اللغة والمستندات المطلوبة.",
+      "قدّم طلب القبول والمنحة وفق إجراءات الجامعة المختارة.",
+      "تابع رسائل الجامعة لمعرفة نتيجة القبول والمنحة."
+    ],
+
+    stepsEn: [
+      "Visit the official NL Scholarship website and review the 2027-2028 requirements.",
+      "Check the list of participating Dutch institutions for the current academic year, as it changes every year.",
+      "Choose a suitable Bachelor's or Master's program.",
+      "Visit the university website to check eligible programs and its internal deadline.",
+      "Prepare academic certificates, transcripts, language proof and required documents.",
+      "Submit your admission and scholarship applications according to the institution's procedures.",
+      "Monitor university communications for admission and scholarship decisions."
+    ],
+
+    officialSources: [
+      "https://www.studyinnl.org/finances/nl-scholarship",
+      "https://www.studyinnl.org/finances/scholarships"
+    ]
+  },
+    // 8. Fulbright Foreign Student Program (United States)
+  {
+    id: 8,
+    slug: "fulbright-foreign-student-program-united-states",
+    title: "Fulbright Foreign Student Program",
+    titleAr: "برنامج فولبرايت للطلاب الدوليين في الولايات المتحدة",
+
+    type: "scholarship",
+    categoryEn: "International Graduate Scholarship",
+    categoryAr: "منحة دولية للدراسات العليا",
+
+    countryCode: "US",
+
+    organization: "U.S. Department of State / Binational Fulbright Commissions / U.S. Embassies",
+    organizationAr: "وزارة الخارجية الأمريكية / لجان فولبرايت الثنائية القومية / السفارات الأمريكية",
+
+    degreeLevel: ["Master", "PhD"],
+    degreeLevelAr: ["ماجستير", "دكتوراه"],
+
+    field: [
+      "Business & Economics",
+      "Computer Science & Information Technology",
+      "Engineering & Applied Sciences",
+      "Education",
+      "Social Sciences",
+      "Humanities",
+      "Law & Political Science",
+      "Environmental Sciences",
+      "Public Health",
+      "Arts & Design"
+    ],
+
+    fieldAr: [
+      "إدارة الأعمال والاقتصاد",
+      "علوم الحاسب وتكنولوجيا المعلومات",
+      "الهندسة والعلوم التطبيقية",
+      "التعليم",
+      "العلوم الاجتماعية",
+      "العلوم الإنسانية",
+      "القانون والعلوم السياسية",
+      "العلوم البيئية",
+      "الصحة العامة",
+      "الفنون والتصميم"
+    ],
+
+    funding: "varies",
+    fundingAr: "يختلف التمويل والمزايا حسب الدولة ونوع المنحة واتفاقية البرنامج في بلد المتقدم",
+
+    amount: "Funding support varies by country and award. Benefits may include university tuition support, living stipend, international travel, a health benefits plan, J-1 visa sponsorship and enrichment activities. Exact benefits and funding limits must be confirmed with the applicant's local Fulbright office.",
+
+    amountAr: "يختلف التمويل حسب الدولة ونوع المنحة. قد تشمل المزايا دعم الرسوم الجامعية ومخصصًا للمعيشة وتذاكر السفر وخطة مزايا صحية ورعاية تأشيرة J-1 والأنشطة الثقافية. يجب التأكد من تفاصيل التمويل والمزايا من مكتب فولبرايت المسؤول في بلد المتقدم.",
+
+    duration: "Varies by country, degree level and type of award.",
+    durationAr: "تختلف المدة حسب الدولة والدرجة العلمية ونوع المنحة.",
+
+    deadline: null,
+    deadlineType: "country-specific",
+
+    programUrl: "https://foreign.fulbrightonline.org/about/foreign-student-program",
+    applicationUrl: "https://foreign.fulbrightonline.org/apply/",
+
+    applicationNoteEn: "Application deadlines, eligibility requirements, available degree levels, funding and selection procedures vary by country. Applicants must check the official country-specific information and apply through the relevant Fulbright Commission, Foundation or U.S. Embassy. The global Fulbright website does not accept applications directly.",
+
+    applicationNoteAr: "تختلف مواعيد التقديم وشروط الأهلية والدرجات العلمية المتاحة والتمويل وإجراءات الاختيار حسب الدولة. يجب على المتقدم مراجعة المعلومات الرسمية الخاصة ببلده والتقديم من خلال لجنة فولبرايت أو المؤسسة أو السفارة الأمريكية المسؤولة. الموقع الدولي لا يستقبل طلبات التقديم مباشرة.",
+
+    featured: true,
+    status: "varies",
+    lastVerifiedAt: "2026-11-28",
+
+    overviewAr:
+      "برنامج Fulbright Foreign Student Program هو أحد أشهر برامج التبادل الأكاديمي الدولية التي ترعاها الحكومة الأمريكية، ويتيح للطلاب والخريجين والمهنيين والفنانين من الدول المشاركة فرصة الدراسة أو إجراء الأبحاث في مؤسسات التعليم العالي الأمريكية. يعمل البرنامج في عشرات الدول حول العالم. يستهدف البرنامج بشكل أساسي الدراسات العليا، بما في ذلك الماجستير والدكتوراه، لكن الدرجات المتاحة تختلف حسب الدولة والمسار. تتم إدارة التقديم والاختيار من خلال لجان فولبرايت الثنائية القومية أو السفارات الأمريكية في الدول المشاركة. تختلف شروط الأهلية والمواعيد والمزايا المالية من دولة إلى أخرى، لذلك يجب على كل متقدم مراجعة صفحة بلده الرسمية قبل التقديم.",
+
+    overviewEn:
+      "The Fulbright Foreign Student Program is a major international academic exchange initiative sponsored by the U.S. government. It enables graduate students, young professionals and artists from participating countries to study or conduct research at U.S. universities and other appropriate institutions. The program operates in dozens of countries around the world. It primarily supports graduate-level opportunities, including Master's and Doctoral studies, although available degree levels vary by country and award. Applications and selection are administered by binational Fulbright Commissions, Foundations or U.S. Embassies. Eligibility requirements, deadlines and financial benefits differ by country, so applicants must consult the official information for their country before applying.",
+
+    eligibilityAr: [
+      "أن يكون المتقدم من إحدى الدول أو المناطق المشاركة في برنامج فولبرايت.",
+      "استيفاء شروط الجنسية والإقامة التي تحددها لجنة فولبرايت أو السفارة الأمريكية في بلد المتقدم.",
+      "الحصول على درجة البكالوريوس أو مؤهل أكاديمي معادل قبل بدء البرنامج، وفق شروط المسار.",
+      "امتلاك سجل أكاديمي جيد واستيفاء متطلبات القبول الخاصة بالبرنامج.",
+      "استيفاء متطلبات اللغة الإنجليزية والاختبارات الإضافية التي تحددها الجهة المسؤولة في بلد المتقدم.",
+      "استيفاء متطلبات الدرجة العلمية؛ فبعض الدول توفر منح الماجستير فقط، بينما توفر دول أخرى فرصًا للدكتوراه أو البحث الأكاديمي.",
+      "عدم امتلاك الجنسية الأمريكية أو الإقامة الدائمة الأمريكية وفق قواعد البرنامج.",
+      "الالتزام بشروط الإقامة والتقديم والترشيح الخاصة بالدولة التي يتقدم منها الطالب.",
+      "استيفاء أي شروط إضافية تتعلق بالخبرة العملية أو التخصص أو السن إذا كانت مطلوبة في بلد المتقدم."
+    ],
+
+    eligibilityEn: [
+      "Applicants must be from a country or territory participating in the Fulbright Foreign Student Program.",
+      "Meet the citizenship and residency requirements established by the Fulbright Commission or U.S. Embassy in the applicant's country.",
+      "Hold a Bachelor's degree or equivalent qualification before the program start date, according to the relevant award requirements.",
+      "Have a strong academic record and meet the program's admission requirements.",
+      "Meet English language proficiency and additional testing requirements specified by the local Fulbright office.",
+      "Meet the degree-level requirements, as some countries offer Master's awards only while others may offer Doctoral or research opportunities.",
+      "Applicants must not hold U.S. citizenship or U.S. permanent residency under program rules.",
+      "Comply with the application, residency and nomination requirements of the country through which they apply.",
+      "Meet any additional work experience, field-specific or age requirements where applicable."
+    ],
+
+    benefitsAr: [
+      "دعم مالي للرسوم الدراسية الجامعية وفق اتفاقية المنحة.",
+      "مخصص مالي للمعيشة حسب الدولة ونوع الجائزة.",
+      "دعم تذاكر السفر الدولي وفق شروط البرنامج.",
+      "خطة مزايا صحية وفق نظام البرنامج.",
+      "رعاية تأشيرة التبادل الأكاديمي الأمريكية J-1.",
+      "المشاركة في أنشطة وفعاليات أكاديمية وثقافية.",
+      "فرصة الدراسة وإجراء الأبحاث في الجامعات والمؤسسات الأمريكية.",
+      "التواصل مع شبكة دولية من الباحثين والخريجين المشاركين في برنامج فولبرايت."
+    ],
+
+    benefitsEn: [
+      "University tuition funding support according to the award agreement.",
+      "Living stipend based on the country and award type.",
+      "International travel support under program regulations.",
+      "Participation in a health benefits plan under program regulations.",
+      "J-1 exchange visitor visa sponsorship.",
+      "Participation in academic and cultural enrichment activities.",
+      "Opportunities to study and conduct research at U.S. universities and institutions.",
+      "Access to an international network of Fulbright scholars and alumni."
+    ],
+
+    documentsAr: [
+      "استمارة التقديم الإلكترونية الخاصة بالدولة التي يتقدم منها الطالب.",
+      "جواز سفر ساري أو وثيقة هوية رسمية وفق متطلبات البلد.",
+      "الشهادات الجامعية وكشوف الدرجات الرسمية.",
+      "السيرة الذاتية الأكاديمية والمهنية.",
+      "خطاب الغرض من الدراسة أو خطة البحث حسب نوع البرنامج.",
+      "خطابات التوصية الأكاديمية أو المهنية.",
+      "إثبات إجادة اللغة الإنجليزية ونتائج الاختبارات المطلوبة.",
+      "نماذج كتابية أو أبحاث أو ملف أعمال فنية إذا طلبها البرنامج.",
+      "مستندات إضافية تحددها لجنة فولبرايت أو السفارة الأمريكية في بلد المتقدم."
+    ],
+
+    documentsEn: [
+      "Country-specific online Fulbright application form.",
+      "Valid passport or official identity document according to local requirements.",
+      "University degrees and official academic transcripts.",
+      "Academic and professional CV.",
+      "Statement of purpose, study objective or research proposal, depending on the award.",
+      "Academic or professional recommendation letters.",
+      "Proof of English language proficiency and required test scores.",
+      "Writing samples, research papers or artistic portfolio where required.",
+      "Additional documents requested by the Fulbright Commission or U.S. Embassy in the applicant's country."
+    ],
+
+    stepsAr: [
+      "افتح الموقع الرسمي لبرنامج Fulbright Foreign Student Program.",
+      "ابحث عن بلدك في قائمة الدول والمناطق المشاركة.",
+      "افتح صفحة فولبرايت الخاصة ببلدك لمعرفة شروط الأهلية والدرجات العلمية المتاحة.",
+      "راجع موعد التقديم والتمويل والمستندات المطلوبة في بلدك.",
+      "تواصل مع لجنة فولبرايت أو السفارة الأمريكية إذا احتجت إلى توضيح بشأن الأهلية أو إجراءات التقديم.",
+      "جهز الشهادات الأكاديمية وكشوف الدرجات والسيرة الذاتية وخطابات التوصية وإثبات اللغة.",
+      "قدّم طلبك إلى الجهة المسؤولة في بلدك قبل الموعد النهائي المحدد.",
+      "استكمل المقابلات والاختبارات ومراحل الاختيار التي تحددها الجهة المنظمة.",
+      "إذا تم اختيارك، استكمل إجراءات الترشيح والقبول الجامعي والتأشيرة والسفر إلى الولايات المتحدة."
+    ],
+
+    stepsEn: [
+      "Visit the official Fulbright Foreign Student Program website.",
+      "Find your country or territory in the list of participating countries.",
+      "Open your country's Fulbright page to review eligibility requirements and available degree levels.",
+      "Check the local application deadline, funding package and required documents.",
+      "Contact the Fulbright Commission or U.S. Embassy if you need clarification about eligibility or application procedures.",
+      "Prepare academic certificates, transcripts, CV, recommendation letters and English language proof.",
+      "Submit your application to the responsible office in your country before its deadline.",
+      "Complete interviews, examinations and selection stages required by the local office.",
+      "If selected, complete nomination, university placement, visa and travel procedures for the United States."
+    ],
+
+    officialSources: [
+      "https://foreign.fulbrightonline.org/about/foreign-student-program",
+      "https://foreign.fulbrightonline.org/apply/",
+      "https://exchanges.state.gov/non-us/program/fulbright-foreign-student-program",
+      "https://exchanges.state.gov/non-us/program/fulbright-foreign-student-program/applying"
+    ]
+  },
   
 ];
     
