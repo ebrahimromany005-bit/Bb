@@ -1482,6 +1482,317 @@ const specs: Spec[] = [
     "https://www.dfat.gov.au/people-to-people/australia-awards/how-to-apply-for-an-australia-awards-scholarship"
   ]
 },
+    // 11. MEXT Scholarship (Japan)
+  {
+    id: 11,
+    slug: "mext-scholarship-japan",
+    title: "MEXT Scholarship (Monbukagakusho)",
+    titleAr: "منحة الحكومة اليابانية",
+    type: "scholarship",
+    categoryEn: "Government Scholarship",
+    categoryAr: "منحة حكومية",
+    countryCode: "JP",
+    organization: "Ministry of Education, Culture, Sports, Science and Technology (MEXT)",
+    organizationAr: "وزارة التعليم والثقافة والرياضة والعلوم والتكنولوجيا اليابانية (MEXT)",
+
+    degreeLevel: ["Bachelor", "Master", "PhD"],
+    degreeLevelAr: ["بكالوريوس", "ماجستير", "دكتوراه"],
+
+    field: [
+      "Engineering & Technology",
+      "Natural Sciences & Mathematics",
+      "Social Sciences & Humanities",
+      "Economics & Business",
+      "Education & Teacher Training"
+    ],
+    fieldAr: [
+      "الهندسة والتكنولوجيا",
+      "العلوم الطبيعية والرياضيات",
+      "العلوم الاجتماعية والإنسانية",
+      "الاقتصاد وإدارة الأعمال",
+      "التعليم وتدريب المعلمين"
+    ],
+
+    funding: "fully-funded",
+    fundingAr: "تمويل حكومي شامل وفق مسار المنحة",
+
+    amount: "MEXT generally covers examination, entrance and tuition fees, provides a monthly stipend determined by the scholarship category and study level, and offers round-trip airfare subject to the applicable scholarship guidelines and conditions.",
+
+    amountAr: "تغطي المنحة وفق قواعد البرنامج رسوم اختبارات القبول والتسجيل والرسوم الدراسية، وتوفر مخصصًا شهريًا يختلف حسب فئة المنحة والمرحلة الدراسية، بالإضافة إلى تذاكر السفر ذهابًا وإيابًا وفق الشروط والتعليمات الرسمية.",
+
+    duration: "Duration varies by scholarship category and study level. It may include preparatory Japanese-language education or a preliminary research period where applicable.",
+
+    durationAr: "تختلف المدة حسب فئة المنحة والمرحلة الدراسية، وقد تشمل فترة تحضيرية لدراسة اللغة اليابانية أو فترة بحثية أولية عند انطباق ذلك.",
+
+    deadline: null,
+    deadlineType: "country-specific",
+
+    programUrl: "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+    applicationUrl: "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+
+    applicationNoteEn: "MEXT offers seven scholarship categories: Research Students, Teacher Training Students, Undergraduate Students, Japanese Studies Students, College of Technology Students, Specialized Training College Students and the Young Leaders Program (YLP). Applications go through Embassy Recommendation or University Recommendation, depending on the category. Some categories are available through the embassy route only, the YLP is nominated through official overseas recommending organizations, and not all universities have recommendation quotas. Eligibility, fields of study, documents and application dates vary by country, category and university, so check the Japanese embassy in your country or your chosen university. Dates for the next application round should not be assumed until officially announced. The Japanese Studies category is for university students already enrolled in Japanese language or culture programs outside Japan, not a general field open to all applicants.",
+
+    applicationNoteAr: "تقدم MEXT سبع فئات للمنح: الباحثون، وتدريب المعلمين، والبكالوريوس، والدراسات اليابانية، والكليات التقنية، والمدارس المهنية المتخصصة، وبرنامج القادة الشباب (YLP). يتم التقديم عبر ترشيح السفارة اليابانية أو ترشيح الجامعة حسب الفئة. بعض الفئات متاحة عبر مسار السفارة فقط، ويُرشَّح طلاب برنامج القادة الشباب عبر جهات ترشيح رسمية في الخارج، ولا تملك كل الجامعات حصص ترشيح. تختلف شروط الأهلية والتخصصات والمستندات ومواعيد التقديم حسب الدولة والفئة والجامعة، لذلك راجع السفارة اليابانية في بلدك أو الجامعة التي تختارها. ولا ينبغي افتراض مواعيد الدورة التالية قبل الإعلان الرسمي عنها. وفئة الدراسات اليابانية مخصصة للطلاب الجامعيين المسجلين بالفعل في برامج اللغة أو الثقافة اليابانية خارج اليابان، وليست مجالًا عامًا متاحًا لجميع المتقدمين.",
+
+    featured: true,
+    status: "varies",
+    lastVerifiedAt: "2026-11-29",
+
+    overviewAr:
+      "تُعد منحة MEXT من أبرز برامج المنح الحكومية اليابانية، وتقدمها وزارة التعليم والثقافة والرياضة والعلوم والتكنولوجيا للطلاب والباحثين الدوليين. تتكون المنحة من سبع فئات مختلفة، منها البكالوريوس والباحثون وتدريب المعلمين والكليات التقنية والمدارس المهنية المتخصصة والدراسات اليابانية وبرنامج القادة الشباب. يتم التقديم من خلال ترشيح السفارة اليابانية أو ترشيح الجامعة حسب الفئة المتاحة. تختلف شروط القبول والدرجات العلمية والتخصصات والمواعيد حسب فئة المنحة وبلد المتقدم. وفي مسار الباحثين، قد يبدأ الطالب بفترة بحثية غير منتظمة قبل الالتحاق ببرنامج الماجستير أو الدكتوراه، وفقًا لقواعد MEXT والجامعة المستضيفة.",
+
+    overviewEn:
+      "The MEXT Scholarship is a major Japanese government scholarship program offered by the Ministry of Education, Culture, Sports, Science and Technology. It includes seven categories, such as Undergraduate Students, Research Students, Teacher Training Students, College of Technology Students, Specialized Training College Students, Japanese Studies Students and the Young Leaders Program. Applications are submitted through Embassy Recommendation or University Recommendation, depending on the category. Eligibility, available study levels, academic fields and application schedules vary by scholarship category and country. Under the Research Students category, applicants may initially undertake a non-degree research period before progressing to a Master's or Doctoral program, subject to MEXT and university requirements.",
+
+    eligibilityAr: [
+      "أن يكون المتقدم من مواطني دولة لها علاقات دبلوماسية مع اليابان، وفق شروط فئة المنحة المختارة.",
+      "استيفاء شروط السن والمؤهل الدراسي والتحصيل الأكاديمي المحددة في دليل فئة المنحة.",
+      "استيفاء شروط الجنسية الخاصة بوزارة MEXT، بما في ذلك القواعد المتعلقة بالجنسية اليابانية والحالات المسموح بها.",
+      "أن يكون التخصص أو المجال الدراسي مناسبًا لفئة المنحة ومتاحًا ضمن التخصصات التي تسمح بها الجهة المسؤولة عن الترشيح.",
+      "استيفاء متطلبات اللغة اليابانية أو الإنجليزية حسب الفئة والجامعة، والاستعداد لدراسة اللغة اليابانية إذا كانت هناك فترة تحضيرية.",
+      "تقديم الطلب من خلال السفارة اليابانية أو الجامعة المشاركة وفق المسار المحدد لفئة المنحة.",
+      "الالتزام بالمواعيد والمستندات والاختبارات والمقابلات التي تحددها السفارة أو الجامعة."
+    ],
+
+    eligibilityEn: [
+      "Be a national of a country that has diplomatic relations with Japan, subject to the requirements of the selected scholarship category.",
+      "Meet the age, academic background and academic performance requirements specified in the relevant scholarship guidelines.",
+      "Comply with MEXT nationality requirements, including the applicable rules concerning Japanese nationality and permitted exceptions.",
+      "Choose an academic field that is appropriate for the scholarship category and available through the relevant recommending authority.",
+      "Meet Japanese or English language requirements, as applicable, and be prepared to undertake Japanese-language training if required.",
+      "Apply through the Japanese embassy or participating university according to the selected recommendation route.",
+      "Meet the application deadlines and complete the documents, examinations and interviews required by the embassy or university."
+    ],
+
+    benefitsAr: [
+      "تغطية الرسوم الدراسية ورسوم التسجيل والقبول وفق قواعد فئة المنحة.",
+      "صرف مخصص شهري تختلف قيمته حسب فئة المنحة والمرحلة الدراسية.",
+      "توفير تذاكر سفر دولية ذهابًا إلى اليابان وعودة منها وفق الشروط الرسمية.",
+      "إمكانية الحصول على فترة تحضيرية لدراسة اللغة اليابانية أو مواد أكاديمية أخرى عند اشتراط ذلك.",
+      "فرصة الدراسة أو إجراء البحوث في الجامعات والمؤسسات التعليمية اليابانية.",
+      "الاستفادة من البيئة الأكاديمية والبحثية اليابانية وبناء علاقات أكاديمية ومهنية دولية."
+    ],
+
+    benefitsEn: [
+      "Coverage of tuition, entrance and examination fees under the applicable scholarship category.",
+      "A monthly stipend, with the amount determined by the scholarship category and study level.",
+      "Round-trip international airfare subject to official scholarship conditions.",
+      "Preparatory Japanese-language or other academic training where required.",
+      "Opportunities to study or conduct research at Japanese universities and educational institutions.",
+      "Access to Japan's academic and research environment and opportunities to build international academic and professional networks."
+    ],
+
+    documentsAr: [
+      "استمارة التقديم الرسمية الخاصة بفئة المنحة المطلوبة.",
+      "الشهادات الأكاديمية وكشوف الدرجات الرسمية.",
+      "خطة الدراسة أو البحث ونموذج التخصص والبحث حسب الفئة.",
+      "خطابات التوصية من المؤسسات التعليمية أو جهات العمل عند طلبها.",
+      "الشهادة الطبية وفق النموذج الرسمي إذا كانت مطلوبة.",
+      "إثبات الجنسية وجواز السفر أو وثائق الهوية المطلوبة.",
+      "شهادات اللغة اليابانية أو الإنجليزية إن كانت مطلوبة أو متاحة.",
+      "أي نماذج أو مستندات إضافية تحددها السفارة أو الجامعة في إعلان الدورة."
+    ],
+
+    documentsEn: [
+      "The official application form for the selected scholarship category.",
+      "Academic certificates and official transcripts.",
+      "A study plan or research plan and field-of-study form, where required.",
+      "Recommendation letters from educational institutions or employers, if requested.",
+      "A medical certificate using the official form, if required.",
+      "Proof of nationality, passport or other required identity documents.",
+      "Japanese or English language certificates, where required or available.",
+      "Any additional forms or documents specified by the embassy or university in the relevant application announcement."
+    ],
+
+    stepsAr: [
+      "حدد فئة MEXT المناسبة لك، مثل البكالوريوس أو الباحثين أو إحدى الفئات الأخرى.",
+      "راجع شروط الفئة والمرحلة الدراسية والتخصصات المتاحة في الإعلان الرسمي.",
+      "حدد مسار التقديم المناسب: ترشيح السفارة اليابانية أو ترشيح الجامعة.",
+      "راجع موقع السفارة اليابانية في بلدك أو الجامعة المشاركة لمعرفة مواعيد التقديم والمستندات المطلوبة.",
+      "جهز الشهادات الأكاديمية وكشوف الدرجات وخطة الدراسة أو البحث وخطابات التوصية وبقية المستندات.",
+      "قدّم الطلب من خلال الجهة الرسمية المحددة قبل الموعد النهائي.",
+      "استكمل الاختبارات التحريرية والمقابلات ومراحل التقييم التي يحددها مسار المنحة.",
+      "بعد الترشيح والاختيار النهائي، استكمل إجراءات القبول والسفر والتأشيرة وفق تعليمات MEXT."
+    ],
+
+    stepsEn: [
+      "Identify the MEXT scholarship category that matches your academic background and goals.",
+      "Review the official eligibility criteria, study level and available academic fields for that category.",
+      "Choose the applicable application route: Embassy Recommendation or University Recommendation.",
+      "Check the Japanese embassy in your country or the participating university for application dates and required documents.",
+      "Prepare your academic records, study or research plan, recommendation letters and other required documents.",
+      "Submit your application through the official authority before the applicable deadline.",
+      "Complete the written examinations, interviews and assessment stages required by the selected route.",
+      "If selected, complete university placement, travel and visa procedures according to MEXT instructions."
+    ],
+
+    officialSources: [
+      "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+      "https://www.eg.emb-japan.go.jp/itpr_en/00_000042.html",
+      "https://www.eg.emb-japan.go.jp/itpr_en/11_000001_00152.html",
+      "https://www.eg.emb-japan.go.jp/itpr_en/11_000001_00151.html",
+      "https://www.studyinjapan.go.jp/en/smap-stopj-applications-undergraduate.html",
+      "https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html"
+    ]
+  },
+      
+  // 12. Global Korea Scholarship - Undergraduate (GKS-U) (South Korea)
+  {
+    id: 12,
+    slug: "global-korea-scholarship-gks-south-korea",
+    title: "Global Korea Scholarship – Undergraduate (GKS-U)",
+    titleAr: "منحة الحكومة الكورية العالمية – مرحلة البكالوريوس (GKS-U)",
+    type: "scholarship",
+    categoryEn: "Government Scholarship",
+    categoryAr: "منحة حكومية",
+    countryCode: "KR",
+    organization: "National Institute for International Education (NIIED)",
+    organizationAr: "المعهد الوطني للتعليم الدولي الكوري (NIIED)",
+
+    degreeLevel: ["Associate", "Bachelor"],
+    degreeLevelAr: ["دبلوم مشارك", "بكالوريوس"],
+
+    field: [
+      "Engineering & ICT",
+      "Natural Sciences & AI",
+      "Business & International Studies",
+      "Korean Language & Culture",
+      "Public Policy & Social Sciences"
+    ],
+    fieldAr: [
+      "الهندسة وتقنية المعلومات",
+      "العلوم الطبيعية والذكاء الاصطناعي",
+      "الأعمال والدراسات الدولية",
+      "اللغة والثقافة الكورية",
+      "السياسات العامة والعلوم الاجتماعية"
+    ],
+
+    funding: "fully-funded",
+    fundingAr: "تمويل حكومي شامل وفق إرشادات ومسار المنحة",
+
+    amount: "GKS-U benefits may include international airfare, tuition support, a monthly allowance, Korean language training support, settlement and completion allowances, and medical insurance. The exact benefits and amounts depend on the applicable annual guidelines, degree level and scholarship category.",
+
+    amountAr: "قد تشمل مزايا GKS-U تذاكر السفر الدولية، ودعم الرسوم الدراسية، ومخصصًا شهريًا، ودعم دراسة اللغة الكورية، ومخصصات الاستقرار وإتمام الدراسة، والتأمين الصحي. وتختلف التفاصيل والقيم المالية وفق دليل الدورة السنوية والمرحلة الدراسية وفئة المنحة.",
+
+    duration: "The scholarship period varies by degree level and program category and may include Korean language training before the degree program, where required by the applicable guidelines.",
+
+    durationAr: "تختلف مدة المنحة حسب المرحلة الدراسية وفئة البرنامج، وقد تشمل فترة لدراسة اللغة الكورية قبل بدء البرنامج الأكاديمي إذا كانت مطلوبة وفق دليل الدورة.",
+
+    deadline: null,
+    deadlineType: "country-specific",
+
+    programUrl: "https://www.studyinkorea.go.kr/en/plan/scholarship.do",
+    applicationUrl: "https://www.studyinkorea.go.kr/ko/plan/gksNotice.do",
+
+    applicationNoteEn: "This record covers the Undergraduate Program (Associate and Bachelor's degrees) only. The guidelines for the 2027 Undergraduate Program (GKS-U) were announced in September 2026. Applicants choose either the Embassy Track or the University Track. The published online application period for the Embassy Track was 15 to 30 September 2026, while in the University Track each participating university sets its own application period and procedures. This cycle has ended, so the program is not currently open for applications. The next application round and its dates should not be assumed until officially announced.",
+
+    applicationNoteAr: "يخص هذا السجل برنامج المرحلة الجامعية فقط (دبلوم مشارك وبكالوريوس). نُشر دليل برنامج البكالوريوس لعام 2027 (GKS-U) في سبتمبر 2026. يختار المتقدم إما مسار السفارة (Embassy Track) أو مسار الجامعة (University Track). كانت فترة التقديم الإلكتروني المنشورة لمسار السفارة من 15 إلى 30 سبتمبر 2026، بينما تحدد كل جامعة مشاركة في مسار الجامعات فترة التقديم وإجراءاته الخاصة. انتهت هذه الدورة، ولذلك فالبرنامج غير متاح للتقديم حاليًا. ولا ينبغي افتراض مواعيد الدورة التالية قبل الإعلان الرسمي عنها.",
+
+    featured: false,
+    status: "closed",
+    lastVerifiedAt: "2026-11-29",
+
+    overviewAr:
+      "تُعد Global Korea Scholarship – Undergraduate (GKS-U) منحة حكومية كورية يديرها المعهد الوطني للتعليم الدولي (NIIED)، وتهدف إلى دعم الطلاب الدوليين لدراسة مرحلة البكالوريوس أو الدبلوم المشارك (Associate) في الجامعات الكورية الجنوبية. يتوفر التقديم من خلال مسار السفارة (Embassy Track) أو مسار الجامعة (University Track)، وتختلف الشروط والمواعيد والجامعات والتخصصات المتاحة حسب الدورة السنوية. المجالات المذكورة في هذا السجل تصنيفات إرشادية وليست قائمة نهائية بالتخصصات المتاحة؛ إذ يجب الرجوع إلى ملف الجامعات والأقسام الرسمي الخاص بكل دورة. أما الماجستير والدكتوراه فلهما إعلان منفصل في سجل GKS للدراسات العليا.",
+
+    overviewEn:
+      "The Global Korea Scholarship – Undergraduate (GKS-U) is a Korean government scholarship administered by the National Institute for International Education (NIIED). It supports international students pursuing Associate or Bachelor's degrees at South Korean universities. Applicants may apply through the Embassy Track or University Track. Eligibility requirements, deadlines, participating universities and available academic fields vary by annual call. The fields listed in this record are general guidance categories, not a definitive list of available majors. Applicants must consult the official university and department information file for the relevant application cycle. Master's and Doctoral studies are announced separately and are covered by the GKS Graduate record.",
+
+    eligibilityAr: [
+      "أن يكون المتقدم من مواطني دولة مؤهلة وفق قائمة الدول والشروط المحددة في دليل الدورة.",
+      "ألا يحمل المتقدم الجنسية الكورية، وألا يحمل أي من والديه الجنسية الكورية، وفق قواعد الأهلية الخاصة بالبرنامج.",
+      "أن يكون عمر المتقدم أقل من 25 عامًا وفق تاريخ وشروط الدورة السنوية المعنية.",
+      "استيفاء متطلبات الأداء الأكاديمي، مثل الحصول على 80% أو أكثر، أو أن يكون المتقدم ضمن أعلى 20% من دفعته، أو استيفاء الحد الأدنى المطلوب للمعدل التراكمي (CGPA) وفق دليل الدورة.",
+      "استيفاء شروط المؤهل الدراسي والتخرج أو الموعد المتوقع للتخرج؛ وتختلف متطلبات المؤهل بين برنامج الدبلوم المشارك وبرنامج البكالوريوس.",
+      "استيفاء المتطلبات الصحية والمستندات الرسمية المطلوبة.",
+      "اختيار جامعة وتخصص مدرجين ضمن قائمة الجامعات والأقسام المشاركة في مسار المنحة.",
+      "التقديم من خلال مسار السفارة أو مسار الجامعة وفق تعليمات الدورة والبلد.",
+      "الالتزام بالمواعيد النهائية وإجراءات التقييم والاختيار التي تحددها الجهة المسؤولة."
+    ],
+
+    eligibilityEn: [
+      "Be a citizen of an eligible country according to the participating-country list and the relevant annual guidelines.",
+      "Neither the applicant nor either of the applicant's parents may hold Korean citizenship, subject to the program's nationality rules.",
+      "Be under 25 years of age according to the age calculation date and requirements of the applicable annual guidelines.",
+      "Meet the academic performance requirements, such as a score of 80% or higher, ranking within the top 20% of the applicant's class, or meeting the minimum required cumulative GPA (CGPA), as specified in the applicable guidelines.",
+      "Meet the education and graduation or expected-graduation requirements. These requirements differ between the Associate Degree Program and Bachelor's Degree Program.",
+      "Satisfy the applicable health requirements and provide the required official documents.",
+      "Choose a university and academic department listed among the participating institutions for the relevant scholarship track.",
+      "Apply through the Embassy Track or University Track according to the instructions for the relevant cycle and country.",
+      "Meet the deadlines and selection procedures established by the responsible authority."
+    ],
+
+    benefitsAr: [
+      "تغطية أو دعم الرسوم الدراسية وفق الحد الأقصى والقواعد المحددة في دليل GKS.",
+      "تذاكر سفر دولية وفق شروط البرنامج.",
+      "مخصص شهري للمعيشة وفق المعدلات المعتمدة في دليل الدورة.",
+      "دعم دراسة اللغة الكورية خلال الفترة التحضيرية عند انطباق ذلك.",
+      "مخصصات الاستقرار وإتمام الدراسة وفق قواعد البرنامج.",
+      "تغطية أو دعم التأمين الصحي وفق الإرشادات الرسمية.",
+      "فرصة الدراسة في الجامعات الكورية وبناء شبكة علاقات أكاديمية ومهنية دولية."
+    ],
+
+    benefitsEn: [
+      "Tuition coverage or support subject to the limits and rules stated in the GKS guidelines.",
+      "International airfare under the program's conditions.",
+      "A monthly living allowance at the rates specified in the applicable guidelines.",
+      "Korean language training support during the preparatory period where applicable.",
+      "Settlement and completion allowances under program rules.",
+      "Medical insurance coverage or support according to official guidelines.",
+      "Opportunities to study at Korean universities and develop international academic and professional networks."
+    ],
+
+    documentsAr: [
+      "نماذج التقديم الرسمية الخاصة بدورة GKS-U.",
+      "بيان الشخصية وخطة الدراسة وفق النماذج الرسمية.",
+      "الشهادات الدراسية وكشوف الدرجات الرسمية.",
+      "خطابات التوصية المطلوبة وفق دليل الدورة.",
+      "إثبات جنسية المتقدم ووالديه والمستندات المطلوبة لإثبات صلة القرابة.",
+      "التقييم أو الشهادة الطبية وفق متطلبات البرنامج.",
+      "شهادات اللغة الإنجليزية أو الكورية إن وجدت، وفق شروط الدورة.",
+      "أي مستندات إضافية تحددها السفارة أو الجامعة المشاركة."
+    ],
+
+    documentsEn: [
+      "Official GKS-U application forms for the relevant cycle.",
+      "Personal statement and study plan using the official forms.",
+      "Academic diplomas and official transcripts.",
+      "Recommendation letters required by the applicable guidelines.",
+      "Proof of the applicant's and parents' nationality and required family relationship documents.",
+      "Medical assessment or certificate according to program requirements.",
+      "English or Korean language certificates, if available and relevant to the application.",
+      "Any additional documents required by the participating embassy or university."
+    ],
+
+    stepsAr: [
+      "حدد البرنامج المناسب: دبلوم مشارك (Associate) أو بكالوريوس.",
+      "راجع إعلان GKS-U الرسمي الخاص بالدورة المطلوبة.",
+      "قارن بين مسار السفارة ومسار الجامعة وتأكد من أن المسار متاح لبلدك.",
+      "راجع قائمة الجامعات والتخصصات المشاركة في المسار المختار.",
+      "جهز النماذج الرسمية والشهادات الأكاديمية وخطابات التوصية وإثبات الجنسية والمستندات الطبية.",
+      "قدّم الطلب إلى السفارة الكورية أو الجامعة المشاركة وفق تعليمات المسار والموعد النهائي المحدد.",
+      "تابع مراحل الفرز والمقابلات والترشيح والاختيار النهائي وفق جدول الدورة.",
+      "بعد القبول النهائي، استكمل إجراءات التأشيرة والسفر والالتحاق بالجامعة في كوريا الجنوبية."
+    ],
+
+    stepsEn: [
+      "Identify the appropriate program: Associate or Bachelor's degree.",
+      "Review the official GKS-U announcement for the relevant application cycle.",
+      "Compare the Embassy Track and University Track and confirm which route is available for your country.",
+      "Check the participating university and department lists for the selected track.",
+      "Prepare the official forms, academic records, recommendation letters, nationality documents and medical documents.",
+      "Submit your application to the Korean embassy or participating university according to the selected route and its deadline.",
+      "Follow the screening, interview, nomination and final selection stages according to the annual schedule.",
+      "After final selection, complete visa, travel and university enrollment procedures in South Korea."
+    ],
+
+    officialSources: [
+      "https://www.studyinkorea.go.kr/en/plan/scholarship.do",
+      "https://www.studyinkorea.go.kr/ko/plan/gksNotice.do",
+      "https://www.studyinkorea.go.kr/en/plan/gksNoticeRead.do?bbsId=BBSMSTR_000000000461&nttId=4522",
+      "https://www.studyinkorea.go.kr/en/plan/gksNoticeRead.do?bbsId=BBSMSTR_000000000461&nttId=4527"
+    ]
+  },
   
 ];
     
