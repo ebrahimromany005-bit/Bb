@@ -1196,6 +1196,292 @@ const specs: Spec[] = [
       "https://exchanges.state.gov/non-us/program/fulbright-foreign-student-program/applying"
     ]
   },
+  // 9. Lester B. Pearson International Scholarship (Canada)
+{
+  id: 9,
+  slug: "lester-b-pearson-international-scholarship-canada",
+  title: "Lester B. Pearson International Scholarship",
+  titleAr: "منحة ليستر بي بيرسون الدولية في جامعة تورونتو",
+  type: "scholarship",
+  categoryEn: "Undergraduate Scholarship",
+  categoryAr: "منحة بكالوريوس",
+  countryCode: "CA",
+  organization: "University of Toronto",
+  organizationAr: "جامعة تورونتو",
+  degreeLevel: ["Bachelor"],
+  degreeLevelAr: ["بكالوريوس"],
+  field: [
+    "Engineering & Applied Science",
+    "Computer Science & Data",
+    "Business & Commerce",
+    "Life Sciences & Health",
+    "Arts, Humanities & Social Sciences"
+  ],
+  fieldAr: [
+    "الهندسة والعلوم التطبيقية",
+    "علوم الحاسب والبيانات",
+    "إدارة الأعمال والتجارة",
+    "علوم الحياة والصحة",
+    "الآداب والعلوم الإنسانية والاجتماعية"
+  ],
+  funding: "fully-funded",
+  fundingAr: "تمويل شامل للرسوم الدراسية والكتب والرسوم الجامعية والسكن",
+  amount: "Covers tuition, books, incidental fees, and full residence support for four years of undergraduate study at the University of Toronto.",
+  amountAr: "تغطي الرسوم الدراسية والكتب والرسوم الجامعية الإضافية ودعم السكن الجامعي بالكامل لمدة أربع سنوات من دراسة البكالوريوس في جامعة تورونتو.",
+  duration: "4 years",
+  durationAr: "4 سنوات",
+  // Student's final deadline: Pearson scholarship application and all documents (2026-2027 cycle)
+  deadline: "2026-11-06",
+  // Last date for the secondary school to nominate the student (2026-2027 cycle)
+  institutionalDeadline: "2026-10-09",
+  // Student's University of Toronto (OUAC) admission application deadline to be considered for Pearson (2026-2027 cycle)
+  prerequisiteDeadline: "2026-10-16",
+  deadlineType: "call",
+  programUrl: "https://future.utoronto.ca/pearson-scholarships",
+  applicationUrl: "https://future.utoronto.ca/pearson-scholarships",
+
+  applicationNoteEn: "The 2026–2027 cycle (for studies beginning September 2027) is closed. Students cannot apply on their own: the secondary school must nominate them first, and each school may nominate only one student per year. Dates for the next cycle were not published on the official page at the time of the last check, so please follow the University of Toronto page for updates.",
+  applicationNoteAr: "دورة 2026–2027 (للدراسة التي تبدأ في سبتمبر 2027) مغلقة. لا يستطيع الطالب التقديم بنفسه: يجب أن ترشحه مدرسته الثانوية أولًا، ولكل مدرسة ترشيح طالب واحد فقط في السنة. لم تكن مواعيد الدورة التالية منشورة على الصفحة الرسمية وقت آخر مراجعة، لذلك تابع صفحة جامعة تورونتو لمعرفة المستجدات.",
+
+  featured: true,
+  status: "closed",
+  lastVerifiedAt: "2026-11-29",
+
+  overviewAr:
+    "تُعد منحة Lester B. Pearson International Scholarship من أبرز المنح التي تقدمها جامعة تورونتو الكندية للطلاب الدوليين المتفوقين أكاديميًا والذين يتمتعون بقدرات قيادية وإمكانات متميزة. تستهدف المنحة الطلاب الراغبين في بدء دراسة البكالوريوس بدوام كامل في جامعة تورونتو. يشترط الحصول على ترشيح رسمي من المدرسة الثانوية، ثم التقدم للقبول الجامعي واستكمال طلب المنحة. المنحة متاحة للطلاب الدوليين المؤهلين من مختلف دول العالم، ولا تقتصر على جنسية معينة، لكنها غير متاحة للطلاب الذين لا يحتاجون إلى تصريح دراسة كندي (مثل المواطنين الكنديين).",
+
+  overviewEn:
+    "The Lester B. Pearson International Scholarship is one of the University of Toronto's most prestigious awards for international students with exceptional academic achievement and leadership potential. It supports eligible students beginning full-time undergraduate studies at the University of Toronto. Applicants must be nominated by their secondary school, apply for university admission, and then complete the scholarship application. The scholarship is open to eligible international students from countries worldwide and is not limited to any one nationality, but it is not available to students who do not need a Canadian study permit, such as Canadian citizens.",
+
+  eligibilityAr: [
+    "أن يكون المتقدم طالبًا دوليًا غير كندي ويحتاج إلى تصريح دراسة كندي للدراسة في جامعة تورونتو.",
+    "أن يكون في السنة النهائية من المرحلة الثانوية خلال العام الدراسي 2026–2027، أو أن يكون قد تخرج من الثانوية في يونيو 2026 أو بعده.",
+    "الحصول على ترشيح رسمي من مدرسة ثانوية مؤهلة ومعتمدة لدى جامعة تورونتو (وليس أي مدرسة بشكل تلقائي)، حيث يمكن لكل مدرسة ترشيح طالب واحد فقط سنويًا.",
+    "التقدم للالتحاق ببرنامج بكالوريوس بدوام كامل في جامعة تورونتو لبدء الدراسة في سبتمبر 2027.",
+    "ألا يكون المتقدم ملتحقًا بالفعل بدراسة ما بعد المرحلة الثانوية، وألا يبدأ دراسة ما بعد الثانوية في يناير 2027، سواء في جامعة تورونتو أو في أي مؤسسة أخرى.",
+    "استيفاء شروط القبول الأكاديمية ومتطلبات اللغة الإنجليزية الخاصة بجامعة تورونتو والبرنامج المختار."
+  ],
+
+  eligibilityEn: [
+    "Be an international student who is not a Canadian citizen and requires a Canadian study permit.",
+    "Be in the final year of secondary school during the 2026–2027 academic year, or have graduated from secondary school no earlier than June 2026.",
+    "Receive an official nomination from a secondary school that is eligible and verified by the University of Toronto (not every school qualifies automatically). Each school may nominate only one student per year.",
+    "Apply for a full-time undergraduate program at the University of Toronto beginning in September 2027.",
+    "Not already be attending post-secondary studies and not be starting post-secondary studies in January 2027, at the University of Toronto or any other institution.",
+    "Meet the University of Toronto's academic admission and English-language requirements for the selected program."
+  ],
+
+  benefitsAr: [
+    "تغطية الرسوم الدراسية بالكامل طوال مدة البكالوريوس.",
+    "تغطية تكاليف الكتب الدراسية.",
+    "تغطية الرسوم الجامعية الإضافية (Incidental Fees).",
+    "توفير دعم كامل للسكن الجامعي لمدة تصل إلى أربع سنوات.",
+    "فرصة الدراسة في جامعة تورونتو، إحدى الجامعات البحثية المعروفة عالميًا."
+  ],
+
+  benefitsEn: [
+    "Full coverage of undergraduate tuition fees.",
+    "Coverage of required books.",
+    "Coverage of incidental university fees.",
+    "Full residence support for up to four years.",
+    "The opportunity to study at the University of Toronto, a globally recognized research university."
+  ],
+
+  documentsAr: [
+    "الترشيح الرسمي من المدرسة الثانوية.",
+    "طلب القبول الجامعي في جامعة تورونتو عبر نظام OUAC.",
+    "طلب منحة بيرسون الإلكتروني الذي يتم الوصول إليه من خلال الرابط الخاص المرسل للمرشحين.",
+    "كشوف الدرجات والشهادات الأكاديمية للمرحلة الثانوية.",
+    "إثبات إجادة اللغة الإنجليزية إذا كان مطلوبًا وفق شروط القبول.",
+    "أي مستندات إضافية تطلبها الجامعة من خلال بوابة المتقدم."
+  ],
+
+  documentsEn: [
+    "Official nomination from the applicant's secondary school.",
+    "University of Toronto admission application submitted through OUAC.",
+    "Online Pearson Scholarship application accessed through the private link provided to nominated students.",
+    "Secondary school transcripts and academic records.",
+    "English-language proficiency evidence if required under the university's admission rules.",
+    "Any additional documents requested through the university's applicant portal."
+  ],
+
+  stepsAr: [
+    "تواصل مع إدارة مدرستك أو مستشار التوجيه للتأكد من أن مدرستك مؤهلة لترشيح الطلاب.",
+    "تقدم المدرسة الترشيح الرسمي قبل الموعد النهائي للمدارس (9 أكتوبر 2026 في دورة 2026–2027).",
+    "قدّم طلب الالتحاق بجامعة تورونتو عبر نظام OUAC قبل 16 أكتوبر 2026 ليُنظر في طلبك للمنحة.",
+    "بعد الترشيح وتقديم طلب القبول، استخدم الرابط الخاص الذي ترسله المدرسة لإكمال طلب منحة بيرسون.",
+    "أرسل طلب المنحة وجميع المستندات المطلوبة قبل 6 نوفمبر 2026.",
+    "تابع رسائل الجامعة وبوابة المتقدم؛ يبدأ إبلاغ الحاصلين على المنحة من نهاية يناير 2027، ويُبلَّغ جميع المرشحين بحلول أبريل 2027."
+  ],
+
+  stepsEn: [
+    "Contact your secondary school administration or guidance counselor to confirm that your school is eligible to nominate students.",
+    "Your school submits the official nomination before the school deadline (9 October 2026 for the 2026–2027 cycle).",
+    "Apply for admission to the University of Toronto through OUAC by 16 October 2026 to be considered for the scholarship.",
+    "After nomination and submission of your university application, use the private scholarship link provided to you.",
+    "Complete the Pearson application and submit all required documents by 6 November 2026.",
+    "Monitor university communications and your applicant portal; recipients are notified starting at the end of January 2027, and all nominees are notified by April 2027."
+  ],
+
+  officialSources: [
+    "https://future.utoronto.ca/pearson-scholarships",
+    "https://future.utoronto.ca/deadlines"
+  ]
+},
+  // 10. Australia Awards Scholarships (Australia)
+{
+  id: 10,
+  slug: "australia-awards-scholarships-australia",
+  title: "Australia Awards Scholarships",
+  titleAr: "منح أستراليا الدراسية",
+  type: "scholarship",
+  categoryEn: "Government Scholarship",
+  categoryAr: "منحة حكومية",
+  countryCode: "AU",
+  organization: "Australian Government (Department of Foreign Affairs and Trade - DFAT)",
+  organizationAr: "الحكومة الأسترالية (وزارة الخارجية والتجارة - DFAT)",
+  degreeLevel: ["Bachelor", "Master", "PhD"],
+  degreeLevelAr: ["بكالوريوس", "ماجستير", "دكتوراه"],
+  field: [
+    "Public Policy & Governance",
+    "Education & Health",
+    "Engineering & Infrastructure",
+    "Agriculture & Environment",
+    "Economics & Development",
+    "Business & Management",
+    "Science & Technology",
+    "Social Sciences"
+  ],
+  fieldAr: [
+    "السياسات العامة والحوكمة",
+    "التعليم والصحة",
+    "الهندسة والبنية التحتية",
+    "الزراعة والبيئة",
+    "الاقتصاد والتنمية",
+    "الأعمال والإدارة",
+    "العلوم والتكنولوجيا",
+    "العلوم الاجتماعية"
+  ],
+  funding: "varies",
+  fundingAr: "يختلف التمويل والمزايا حسب برنامج الدولة المؤهلة وسياسة المنحة",
+  amount: "Depending on the applicable rules and eligibility, benefits include full tuition fees, return economy-class air travel, an establishment allowance, a contribution to living expenses, Overseas Student Health Cover (OSHC), additional academic support where eligible, and fieldwork costs in eligible cases. Exact benefits are subject to the applicable country program and scholarship policy.",
+  amountAr: "بحسب القواعد والاستحقاق، تشمل المزايا الرسوم الدراسية كاملة، وتذاكر السفر ذهابًا وعودة بالدرجة الاقتصادية، وبدل التأسيس، والمساهمة في تكاليف المعيشة، والتأمين الصحي للطلاب الأجانب (OSHC)، ودعمًا أكاديميًا إضافيًا عند الاستحقاق، وتكاليف العمل الميداني في الحالات المؤهلة. وتخضع المزايا التفصيلية لشروط برنامج بلد المتقدم وسياسة المنح الرسمية.",
+  duration: "The minimum period required to complete the approved academic program, including any approved preparatory training.",
+  durationAr: "المدة اللازمة لإكمال البرنامج الأكاديمي المعتمد، بما في ذلك أي تدريب تحضيري معتمد.",
+  deadline: null,
+  deadlineType: "country-specific",
+  programUrl: "https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships",
+  applicationUrl: "https://www.dfat.gov.au/people-to-people/australia-awards/how-to-apply-for-an-australia-awards-scholarship",
+
+  applicationNoteEn: "Eligible countries, degree levels, priority fields, application dates and submission procedures vary by country. The 2027 intake round is closed. Most participating country programs had an application deadline of 30 April 2026, while Palau had a deadline of 30 June 2026. Applicants should always check the official country-specific dates and announcements. Applications are usually made through OASIS, with dedicated portals for some countries such as Indonesia and the Philippines. Some countries require hard-copy applications, and applicants who cannot apply online may be able to apply by mail, according to their country profile, which is the final reference for dates and documents. Scholars must leave Australia for a minimum of two years after completing the scholarship, or they incur a debt for the accrued cost of the scholarship. Dates for the next round were not confirmed at the time of the last check, so applicants should follow the official DFAT page and their country's Australia Awards program page.",
+  applicationNoteAr: "تختلف الدول المؤهلة والدرجات العلمية والتخصصات ذات الأولوية ومواعيد التقديم وطرق إرسال الطلبات حسب بلد المتقدم. أُغلقت دورة التقديم لعام 2027. كان الموعد النهائي لمعظم برامج الدول المشاركة هو 30 أبريل 2026، بينما كان الموعد النهائي لبالاو 30 يونيو 2026. يجب على المتقدمين دائمًا مراجعة المواعيد والإعلانات الرسمية الخاصة ببلدهم. يكون التقديم عادةً عبر OASIS مع بوابات خاصة لبعض الدول مثل إندونيسيا والفلبين. تشترط بعض الدول التقديم الورقي، وقد يتمكن من لا يستطيع التقديم إلكترونيًا من التقديم بالبريد وفق ملف بلده، وهو المرجع النهائي للمواعيد والمستندات. يجب على الحاصل على المنحة مغادرة أستراليا لمدة لا تقل عن سنتين بعد إكمالها، وإلا طُولب بسداد التكاليف المتراكمة. لم تكن مواعيد الدورة التالية مؤكدة وقت آخر مراجعة، لذلك تابع صفحة DFAT الرسمية وصفحة برنامج بلدك.",
+
+  featured: true,
+  status: "closed",
+  lastVerifiedAt: "2026-11-29",
+
+  overviewAr:
+    "تُعد Australia Awards Scholarships من أهم برامج المنح الحكومية الأسترالية الموجهة للطلاب والمهنيين من الدول الشريكة المشاركة والمؤهلة فقط، وتختلف قائمة الدول حسب البرنامج. تمول الحكومة الأسترالية هذه المنح من خلال وزارة الخارجية والتجارة (DFAT)، بهدف تطوير المهارات والقدرات القيادية ودعم التنمية في الدول المشاركة. تختلف الدول المؤهلة والتخصصات والدرجات الأكاديمية وشروط الخبرة المهنية ومواعيد التقديم وطرق إرسال الطلبات حسب بلد جنسية وإقامة المتقدم؛ فبعض البرامج تقتصر على الماجستير، وبعضها قد يتيح البكالوريوس أو الدكتوراه. لذلك يجب على كل متقدم مراجعة ملف بلده الرسمي قبل التقديم، ولا تعني أهلية دولة معينة أن جميع الدرجات أو التخصصات متاحة لمواطنيها.",
+
+  overviewEn:
+    "Australia Awards Scholarships are Australian Government-funded awards for eligible applicants from participating partner countries only; the list of eligible countries differs by program. Administered by the Department of Foreign Affairs and Trade (DFAT), the program aims to develop skills, leadership and professional capacity that contribute to development in participating countries. Eligible countries, study levels, priority fields, work experience requirements, application dates and submission procedures vary by country; some country programs offer Master's awards only, while others may also offer Bachelor's or Doctoral awards. Applicants must consult the official country profile before applying, as eligibility for one country does not mean that every degree level or field is available to its citizens.",
+
+  eligibilityAr: [
+    "أن يكون المتقدم مواطنًا من إحدى الدول المشاركة والمؤهلة في برنامج Australia Awards، وفق القائمة الرسمية الحالية.",
+    "أن يستوفي شروط الجنسية والإقامة والتقديم من بلد مؤهل وفق ملف بلده، مع مراعاة الاستثناءات التي تسمح بها سياسة البرنامج.",
+    "أن يستوفي الحد الأدنى للعمر والشروط الأكاديمية والمهنية المحددة في سياسة البرنامج وملف بلده.",
+    "أن يكون البرنامج الأكاديمي والتخصص والدرجة العلمية المختارة ضمن الأولويات المتاحة للمتقدمين من بلده.",
+    "استيفاء متطلبات الخبرة العملية أو الوظيفية إذا كانت مطلوبة في برنامج البلد.",
+    "استيفاء شروط إجادة اللغة الإنجليزية ومتطلبات القبول الخاصة بالجامعة الأسترالية.",
+    "ألا يكون المتقدم مواطنًا أستراليًا أو مقيمًا دائمًا في أستراليا، وأن يستوفي بقية شروط الأهلية المتعلقة بالهجرة والإقامة.",
+    "الالتزام بشروط المنحة المتعلقة بالدراسة والعودة إلى بلد المتقدم بعد انتهاء المنحة، وفق سياسة البرنامج المطبقة، ومنها مغادرة أستراليا لمدة لا تقل عن سنتين بعد إكمال المنحة؛ وعدم الالتزام بذلك يؤدي إلى مطالبة الحاصل على المنحة بسداد التكاليف المتراكمة للمنحة.",
+    "تقديم الطلب بالطريقة الرسمية المحددة لبلد المتقدم وقبل الموعد النهائي الخاص به."
+  ],
+
+  eligibilityEn: [
+    "Be a citizen of a country currently participating in the Australia Awards program, according to the official eligibility list.",
+    "Meet the citizenship, residency and application-location requirements specified in the relevant country profile, subject to any permitted policy exceptions.",
+    "Meet the minimum age, academic and professional requirements established by the program and the applicant's country profile.",
+    "Choose a degree level, academic program and field of study included among the priorities available to applicants from their country.",
+    "Meet any required professional or employment experience criteria applicable to the country program.",
+    "Meet English-language proficiency requirements and the admission requirements of the Australian institution.",
+    "Not be an Australian citizen or permanent resident, and comply with the other applicable immigration and residency eligibility rules.",
+    "Comply with the scholarship's study and post-award return requirements under the applicable program policy, including leaving Australia for a minimum of two years after completing the scholarship; failure to do so results in the scholar incurring a debt for the total accrued cost of the scholarship.",
+    "Submit the application through the official channel specified for the applicant's country before its relevant deadline."
+  ],
+
+  benefitsAr: [
+    "تغطية الرسوم الدراسية الكاملة للبرنامج الأكاديمي المعتمد.",
+    "توفير تذاكر سفر دولية ذهابًا وعودة بالدرجة الاقتصادية وفق شروط المنحة.",
+    "مخصص تأسيس أولي للمساعدة في تكاليف الاستقرار عند الوصول.",
+    "مساهمة دورية في نفقات المعيشة وفق المعدلات الرسمية المعتمدة.",
+    "تغطية التأمين الصحي للطلاب الدوليين (OSHC) وفق شروط البرنامج.",
+    "دعم أكاديمي إضافي عند الاستحقاق، وتكاليف العمل الميداني في الحالات المؤهلة.",
+    "فرصة بناء شبكة علاقات أكاديمية ومهنية دولية والانضمام إلى شبكة خريجي Australia Awards."
+  ],
+
+  benefitsEn: [
+    "Full tuition fees for the approved academic program.",
+    "Return economy-class international air travel under scholarship conditions.",
+    "An establishment allowance to assist with initial settlement costs.",
+    "A regular contribution to living expenses at approved rates.",
+    "Overseas Student Health Cover (OSHC), subject to program rules.",
+    "Additional academic support where eligible, plus fieldwork costs in eligible cases.",
+    "Opportunities to develop international academic and professional networks and join the Australia Awards alumni community."
+  ],
+
+  documentsAr: [
+    "إثبات الجنسية وجواز السفر أو وثائق الهوية المعتمدة.",
+    "إثبات الإقامة في بلد مؤهل وفق شروط البرنامج.",
+    "الشهادات الأكاديمية وكشوف الدرجات السابقة.",
+    "السيرة الذاتية المهنية والأكاديمية.",
+    "إثبات الخبرة العملية أو الوظيفية إذا كان مطلوبًا في ملف البلد.",
+    "إثبات إجادة اللغة الإنجليزية وفق متطلبات البرنامج والجامعة.",
+    "خطابات التوصية أو خطابات جهة العمل إذا كانت مطلوبة.",
+    "المقترح البحثي أو بيان الغرض أو خطة الدراسة إذا تطلبها البرنامج.",
+    "النماذج والإقرارات الإضافية المحددة في تعليمات التقديم الخاصة ببلد المتقدم."
+  ],
+
+  documentsEn: [
+    "Proof of citizenship and an accepted passport or identity document.",
+    "Evidence of residency in an eligible country, as required by the program.",
+    "Academic certificates and previous transcripts.",
+    "Professional and academic CV.",
+    "Evidence of employment or professional experience, if required by the country profile.",
+    "English-language proficiency evidence according to the program and university requirements.",
+    "Reference letters or employer statements, if required.",
+    "A research proposal, statement of purpose or study plan, if required.",
+    "Additional application forms and declarations specified in the applicant's country instructions."
+  ],
+
+  stepsAr: [
+    "راجع قائمة الدول المشاركة الرسمية وتأكد من أن جنسيتك وبلد إقامتك مؤهلان للبرنامج.",
+    "افتح ملف بلدك واقرأ شروط الأهلية والتخصصات والدرجات الأكاديمية والأولويات المهنية المتاحة.",
+    "تحقق من موعد فتح وإغلاق التقديم وطريقة إرسال الطلب، لأن المواعيد تختلف من دولة لأخرى.",
+    "تواصل مع الجهة المسؤولة عن البرنامج في بلدك إذا احتجت إلى توضيح بشأن الأهلية أو المستندات.",
+    "جهز الشهادات الأكاديمية والسيرة الذاتية وإثبات الخبرة واللغة والمستندات الأخرى المطلوبة.",
+    "قدّم طلبك من خلال القناة الرسمية المحددة لبلدك قبل الموعد النهائي؛ يكون التقديم عادةً عبر OASIS، مع بوابات خاصة لبعض الدول مثل إندونيسيا والفلبين، وقد تشترط بعض الدول التقديم الورقي أو تسمح به بالبريد لمن لا يستطيع التقديم إلكترونيًا؛ وملف الدولة هو المرجع النهائي لطريقة التقديم والمستندات والمواعيد.",
+    "تابع مراحل التقييم والاختبارات والمقابلات وإعلان النتائج وفق إجراءات برنامج بلدك.",
+    "بعد الاختيار، استكمل إجراءات القبول الجامعي والتأشيرة الأسترالية ومتطلبات ما قبل السفر."
+  ],
+
+  stepsEn: [
+    "Check the official participating-country list and confirm that your citizenship and residency meet the program requirements.",
+    "Open your country's profile and review its eligibility criteria, available degree levels, priority fields and professional requirements.",
+    "Check the application opening and closing dates and the required submission method, as these vary by country.",
+    "Contact the relevant program office in your country if you need clarification about eligibility or documents.",
+    "Prepare your academic records, CV, work experience evidence, English-language proof and other required documents.",
+    "Submit your application through the official channel specified for your country before the applicable deadline. Applications are usually made through OASIS, with dedicated portals for some countries such as Indonesia and the Philippines. Some countries require hard-copy applications, or allow applying by mail if you cannot apply online; your country profile is the final reference for the submission method, documents and dates.",
+    "Follow the assessment, testing, interview and selection procedures used by your country program.",
+    "If selected, complete university admission, Australian student visa and pre-departure requirements."
+  ],
+
+  officialSources: [
+    "https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships",
+    "https://dfat.gov.au/people-to-people/australia-awards/frequently-asked-questions",
+    "https://www.dfat.gov.au/people-to-people/australia-awards/how-to-apply-for-an-australia-awards-scholarship"
+  ]
+},
   
 ];
     
