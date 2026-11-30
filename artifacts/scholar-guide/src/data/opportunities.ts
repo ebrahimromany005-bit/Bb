@@ -1793,7 +1793,303 @@ const specs: Spec[] = [
       "https://www.studyinkorea.go.kr/en/plan/gksNoticeRead.do?bbsId=BBSMSTR_000000000461&nttId=4527"
     ]
   },
-  
+    // 13. Canada Express Entry - Federal Skilled Worker Program (FSWP)
+  {
+    id: 13,
+    slug: "canada-express-entry-federal-skilled-worker-program",
+    title: "Canada Express Entry – Federal Skilled Worker Program (FSWP)",
+    titleAr: "الهجرة إلى كندا عبر نظام الدخول السريع – برنامج العمالة الماهرة الفيدرالي (Express Entry – FSWP)",
+    type: "migration",
+    categoryEn: "Immigration Pathway",
+    categoryAr: "مسار هجرة",
+    countryCode: "CA",
+    organization: "Immigration, Refugees and Citizenship Canada (IRCC)",
+    organizationAr: "وزارة الهجرة واللاجئين والمواطنة الكندية (IRCC)",
+
+    degreeLevel: ["Not specified"],
+    degreeLevelAr: ["غير محدد"],
+
+    field: ["Skilled occupations (NOC TEER 0, 1, 2 and 3)"],
+    fieldAr: ["المهن الماهرة (فئات TEER 0 و1 و2 و3 في التصنيف الكندي للمهن NOC)"],
+
+    funding: "self-funded",
+    fundingAr: "مسار هجرة ذاتي التمويل؛ وليس منحة دراسية ولا يقدم تمويلًا ماليًا",
+
+    amount: "A self-funded immigration pathway, not a scholarship or financial grant. Eligible applicants may obtain Canadian permanent resident status after meeting the selection requirements and receiving approval of their permanent residence application. Applicants are responsible for language tests, credential assessments, settlement funds (unless exempt), medical examinations, documentation, immigration fees and travel expenses.",
+
+    amountAr: "مسار هجرة ذاتي التمويل وليس منحة دراسية أو برنامجًا يقدم تمويلًا ماليًا. يتيح للمتقدم المؤهل الحصول على الإقامة الدائمة الكندية بعد استيفاء شروط الاختيار والموافقة على طلبه. يتحمل المتقدم تكاليف اختبارات اللغة وتقييم الشهادات وإثبات أموال الاستقرار (ما لم يكن معفى) والفحوص الطبية والوثائق ورسوم الهجرة والسفر.",
+
+    duration: "No fixed program duration. Candidates remain in the Express Entry pool according to the validity of their profile and eligibility. If invited to apply, the permanent residence application must generally be submitted within 60 days of receiving the Invitation to Apply (ITA).",
+
+    durationAr: "لا توجد مدة ثابتة للبرنامج. يبقى المرشحون في مجموعة Express Entry وفق صلاحية ملفاتهم واستمرار أهليتهم. وإذا وُجّهت لهم دعوة للتقديم، فيجب عادةً تقديم طلب الإقامة الدائمة خلال 60 يومًا من استلام الدعوة (ITA).",
+
+    deadline: null,
+    deadlineType: "rolling",
+
+    programUrl: "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html",
+    applicationUrl: "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/create-profile.html",
+
+    applicationNoteEn: "Express Entry has no fixed application deadline. Eligible candidates create an online profile and enter the pool, and IRCC issues Invitations to Apply (ITAs) in periodic rounds based on Comprehensive Ranking System (CRS) scores and the type of round. Creating a profile does not guarantee an invitation, and an invitation is not final approval of permanent residence. This is an immigration pathway, not a scholarship.",
+
+    applicationNoteAr: "لا يوجد موعد نهائي ثابت للتقديم في نظام Express Entry. ينشئ المرشح المؤهل ملفًا إلكترونيًا ويدخل مجموعة المرشحين، وتصدر IRCC دعوات للتقديم (ITA) في جولات دورية وفق نقاط نظام التصنيف الشامل (CRS) ونوع الجولة. إنشاء الملف لا يضمن الحصول على دعوة، والدعوة ليست موافقة نهائية على الإقامة الدائمة. هذا مسار هجرة وليس منحة دراسية.",
+
+    featured: false,
+    status: "open",
+    lastVerifiedAt: "2026-11-30",
+
+    overviewAr:
+      "برنامج العمالة الماهرة الفيدرالي (FSWP) هو أحد البرامج الثلاثة ضمن نظام الدخول السريع (Express Entry) في كندا، وهو موجه للعمال المهرة ذوي الخبرة المهنية خارج كندا الذين يرغبون في الحصول على الإقامة الدائمة. يعتمد الاختيار على التعليم والخبرة العملية والقدرة اللغوية وعوامل أخرى. يجب على المتقدم استيفاء الحد الأدنى من المتطلبات (الخبرة المهارية واللغة والتعليم)، ثم تحقيق 67 نقطة على الأقل من أصل 100 في شبكة اختيار البرنامج، وبعدها يمكنه إنشاء ملف في Express Entry. تختلف نقاط أهلية البرنامج عن نقاط CRS المستخدمة لترتيب المرشحين داخل المجموعة.",
+
+    overviewEn:
+      "The Federal Skilled Worker Program (FSWP) is one of the three programs managed through Canada's Express Entry system. It is designed for skilled workers with foreign work experience who want to become permanent residents. Selection is based on education, work experience, language skills and other criteria. Applicants must first meet the minimum requirements (skilled work experience, language ability and education), then score at least 67 out of 100 on the program's selection factors before submitting a profile to the Express Entry pool. These eligibility points are different from the Comprehensive Ranking System (CRS) points used to rank candidates in the pool.",
+
+    eligibilityAr: [
+      "أن تكون لديك خبرة عمل ماهرة مدفوعة الأجر خلال آخر 10 سنوات في مهنة تقع ضمن إحدى فئات TEER 0 أو TEER 1 أو TEER 2 أو TEER 3 وفق التصنيف الوطني للمهن الكندي (NOC)، داخل كندا أو خارجها.",
+      "أن تكون الخبرة في مهنتك الأساسية (Primary Occupation)، وأن تتوافق المهام الفعلية التي أديتها مع العبارة الرئيسية (Lead Statement) وأغلب المهام الرئيسية في وصف المهنة بتصنيف NOC.",
+      "امتلاك سنة واحدة على الأقل من الخبرة المستمرة، أو ما يعادلها من العمل بدوام جزئي، بإجمالي 1,560 ساعة عمل مؤهلة. لا تُحتسب ساعات العمل التي تتجاوز 30 ساعة أسبوعيًا. ولا يُعد العمل التطوعي أو التدريب غير المدفوع خبرة مؤهلة.",
+      "اجتياز اختبار لغة معتمد من IRCC باللغة الإنجليزية أو الفرنسية، وتحقيق CLB 7 أو NCLC 7 على الأقل في كل مهارة من المهارات الأربع: الاستماع والتحدث والقراءة والكتابة.",
+      "الحصول على شهادة دراسية كندية من مؤسسة ثانوية أو ما بعد ثانوية، أو تقديم مؤهل دراسي أجنبي مكتمل مع تقرير تقييم المؤهلات التعليمية (ECA) لأغراض الهجرة.",
+      "الحصول على 67 نقطة على الأقل من أصل 100 في شبكة اختيار العمالة الماهرة الفيدرالية (FSWP Selection Factors). هذه النقاط تحدد أهلية البرنامج، وهي مختلفة عن نقاط نظام التصنيف الشامل CRS المستخدم لترتيب المرشحين داخل مجموعة Express Entry.",
+      "توفير أموال كافية للاستقرار في كندا لك ولأسرتك. ولا يلزم إثبات الأموال إذا كنت مخولًا قانونيًا بالعمل في كندا حاليًا ولديك عرض عمل صالح من صاحب عمل في كندا.",
+      "أن تكون مستوفيًا لمتطلبات القبول في كندا (Admissibility)، فقد يُرفض دخول بعض الأشخاص لأسباب أمنية أو جنائية أو طبية.",
+      "أن تنوي الإقامة خارج مقاطعة كيبيك؛ إذ تختار كيبيك العمالة الماهرة بنظامها الخاص.",
+      "استيفاء بقية الشروط والوثائق التي تحددها IRCC وقت تقديم الملف."
+    ],
+
+    eligibilityEn: [
+      "Have paid skilled work experience within the last 10 years, in Canada or abroad, in an occupation classified under NOC TEER 0, 1, 2 or 3.",
+      "The work experience must be in your primary occupation, and you must have performed the actions in the lead statement and most of the main duties of the NOC job description.",
+      "Have at least one year of continuous work, or an equivalent amount of part-time work, totaling 1,560 hours. Hours above 30 per week are not counted, and volunteer work or unpaid internships do not count.",
+      "Take an IRCC-approved English or French language test and achieve at least CLB 7 or NCLC 7 in each of the four abilities: listening, speaking, reading and writing.",
+      "Have a Canadian secondary or post-secondary credential, or a completed foreign educational credential supported by an Educational Credential Assessment (ECA) for immigration purposes.",
+      "Score at least 67 out of 100 on the Federal Skilled Worker Program selection factors grid. These eligibility points are different from the Comprehensive Ranking System (CRS) points used to rank candidates in the Express Entry pool.",
+      "Show enough funds to settle in Canada with your family. Proof of funds is not required if you are currently able to legally work in Canada and have a valid job offer from an employer in Canada.",
+      "Be admissible to Canada. Some people may be refused entry for security, criminal or medical reasons.",
+      "Plan to live outside the province of Quebec, which selects its own skilled workers.",
+      "Meet all additional requirements and provide the documents requested by IRCC at the time of application."
+    ],
+
+    benefitsAr: [
+      "إمكانية الحصول على الإقامة الدائمة الكندية بعد الموافقة على الطلب.",
+      "حق العيش والعمل في كندا وفق القوانين المعمول بها.",
+      "إمكانية الاستفادة من الرعاية الصحية العامة والمزايا الاجتماعية وفق شروط الأهلية وقواعد المقاطعة.",
+      "لا يوجد تمويل مالي أو منحة؛ ويتحمل المتقدم جميع التكاليف."
+    ],
+
+    benefitsEn: [
+      "The possibility of obtaining Canadian permanent resident status once the application is approved.",
+      "The right to live and work in Canada subject to applicable laws.",
+      "Possible access to public healthcare and social benefits according to provincial rules and eligibility requirements.",
+      "No funding or grant is provided; applicants cover all costs themselves."
+    ],
+
+    documentsAr: [
+      "سجلات الخبرة العملية التي تثبت الخبرة في المهنة الأساسية.",
+      "الشهادات الدراسية الكندية أو الأجنبية.",
+      "نتائج اختبار اللغة المعتمد من IRCC.",
+      "تقرير تقييم المؤهلات التعليمية (ECA) للمؤهلات الأجنبية.",
+      "معلومات أفراد الأسرة.",
+      "إثبات أموال الاستقرار عند انطباقه.",
+      "أي مستندات أو فحوص طبية أو بيانات بيومترية تطلبها IRCC بعد الحصول على الدعوة."
+    ],
+
+    documentsEn: [
+      "Work records showing experience in your primary occupation.",
+      "Canadian or foreign educational credentials.",
+      "Results of an IRCC-approved language test.",
+      "An Educational Credential Assessment (ECA) report for foreign credentials.",
+      "Information about family members.",
+      "Proof of settlement funds, where applicable.",
+      "Any documents, medical examinations or biometrics requested by IRCC after you receive an invitation."
+    ],
+
+    stepsAr: [
+      "تحقق أولًا من استيفائك لشروط برنامج Federal Skilled Worker Program، بما في ذلك الخبرة المهنية واللغة والتعليم.",
+      "حدد رمز مهنتك الصحيح وفق التصنيف الوطني للمهن الكندي (NOC)، وتأكد من أن مهام عملك تتوافق مع المهنة التي ستعتمد عليها في طلب الهجرة.",
+      "احجز اختبار لغة معتمدًا من IRCC، واحصل على النتائج المطلوبة في المهارات الأربع.",
+      "إذا كان مؤهلك الدراسي صادرًا من خارج كندا، احصل على تقرير تقييم المؤهلات التعليمية (ECA) من جهة معتمدة لأغراض الهجرة.",
+      "احسب نقاط أهليتك في شبكة FSWP من أصل 100 نقطة، وتأكد من تحقيق الحد الأدنى البالغ 67 نقطة.",
+      "جهّز بيانات الخبرة العملية والشهادات الدراسية ونتائج اللغة وتقرير ECA ومعلومات أفراد الأسرة وإثبات الأموال عند انطباقه.",
+      "أنشئ ملف Express Entry الإلكتروني من خلال بوابة IRCC. إنشاء الملف لا يضمن الحصول على دعوة، ولا يعني الموافقة على الإقامة الدائمة.",
+      "إذا استوفيت شروط البرنامج، ستدخل مجموعة المرشحين، ويمكن أن تحصل على دعوة للتقديم (ITA) وفق جولات الدعوات وترتيب نقاط CRS ونوع الجولة.",
+      "بعد الحصول على الدعوة، قدّم طلب الإقامة الدائمة الإلكتروني وارفع المستندات المطلوبة وسدد الرسوم واستكمل الفحص الطبي والبيانات البيومترية أو أي متطلبات إضافية خلال المهلة المحددة في الدعوة، وهي عادةً 60 يومًا.",
+      "انتظر قرار IRCC بشأن الطلب. لا تعتبر الدعوة وحدها موافقة نهائية على الإقامة الدائمة.",
+      "بعد الموافقة، استكمل إجراءات تأكيد الإقامة الدائمة والسفر إلى كندا وفق التعليمات الرسمية."
+    ],
+
+    stepsEn: [
+      "Check whether you meet the Federal Skilled Worker Program requirements, including work experience, language ability and education.",
+      "Identify the correct National Occupational Classification (NOC) code for your occupation and make sure your actual job duties match the occupation you intend to use for your application.",
+      "Take an IRCC-approved language test and obtain the required scores in all four language abilities.",
+      "If your educational credential was issued outside Canada, obtain an Educational Credential Assessment (ECA) from a designated organization for immigration purposes.",
+      "Calculate your eligibility score under the FSWP selection factors grid and make sure you meet the minimum of 67 out of 100 points.",
+      "Prepare your work records, academic credentials, language results, ECA report, family information and proof of settlement funds where applicable.",
+      "Create an Express Entry profile through the IRCC online system. Creating a profile does not guarantee an invitation or approval for permanent residence.",
+      "If eligible, you may enter the Express Entry pool and be considered in invitation rounds according to CRS ranking and the type of round.",
+      "If you receive an Invitation to Apply (ITA), submit your electronic permanent residence application, upload the required documents, pay the applicable fees and complete medical examinations, biometrics or additional requirements within the deadline stated in your invitation, which is generally 60 days.",
+      "Wait for IRCC to assess your application. An invitation is not the same as final approval for permanent residence.",
+      "After approval, complete the permanent residence confirmation and travel procedures according to the official instructions."
+    ],
+
+    officialSources: [
+      "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html",
+      "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/create-profile.html",
+      "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score.html",
+      "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/language-test.html",
+      "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/education-assessment.html",
+      "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/proof-funds.html",
+      "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations.html"
+    ]
+  },
+  // 14. Rhodes Scholarship - University of Oxford (United Kingdom)
+  {
+    id: 14,
+    slug: "rhodes-scholarship-oxford-united-kingdom",
+    title: "Rhodes Scholarship at the University of Oxford",
+    titleAr: "منحة رودس للدراسات العليا في جامعة أكسفورد – المملكة المتحدة (Rhodes Scholarship)",
+    type: "scholarship",
+    categoryEn: "Postgraduate Scholarship",
+    categoryAr: "منحة دراسات عليا",
+    countryCode: "GB",
+    organization: "The Rhodes Trust in partnership with the University of Oxford",
+    organizationAr: "مؤسسة رودس (Rhodes Trust) بالتعاون مع جامعة أكسفورد",
+
+    degreeLevel: ["Master", "PhD"],
+    degreeLevelAr: ["ماجستير", "دكتوراه"],
+
+    field: ["Most full-time postgraduate courses at the University of Oxford"],
+    fieldAr: ["معظم برامج الدراسات العليا بدوام كامل في جامعة أكسفورد"],
+
+    funding: "fully-funded",
+    fundingAr: "تمويل كامل لرسوم البرنامج الدراسي مع مخصص سنوي ودعم للتأشيرة والسفر",
+
+    amount: "Covers University of Oxford course fees and provides an annual stipend. For the 2026–27 academic year the stipend is £21,060 per year (£1,755 per month), from which scholars pay all living expenses, including accommodation; it is not sufficient to cover partners or dependents. After selection, the Rhodes Trust also covers the University of Oxford application fee, student visa fees and the Immigration Health Surcharge (IHS), and two economy-class flights to and from the UK (at the start and end of studies). Scholars also receive a settling-in allowance on arrival. Check the Trust's current figures before applying, as the stipend changes by year.",
+
+    amountAr: "تغطي المنحة رسوم البرنامج الدراسي في جامعة أكسفورد وتوفر مخصصًا سنويًا. في العام الدراسي 2026–27 يبلغ المخصص السنوي 21,060 جنيهًا إسترلينيًا، أي 1,755 جنيهًا شهريًا، ويتحمل الطالب منه جميع نفقات المعيشة بما فيها السكن، ولا يكفي لتغطية الشريك أو المعالين. وبعد الاختيار تغطي مؤسسة رودس أيضًا رسوم التقديم إلى جامعة أكسفورد ورسوم تأشيرة الطالب ورسوم الرعاية الصحية (IHS) وتذكرتي سفر بالدرجة الاقتصادية من وإلى المملكة المتحدة (عند بداية الدراسة ونهايتها). كما يحصل الطلاب على بدل استقرار عند الوصول. تحقق من الأرقام الحالية لدى المؤسسة قبل التقديم، فالمخصص يتغير من عام لآخر.",
+
+    duration: "Two or more years, depending on the course; two years is the minimum. Funding for a doctorate (DPhil) is subject to additional conditions and limits set out in the Conditions of Tenure document, which also lists the permitted combinations of degrees and how many years are covered.",
+
+    durationAr: "عامان أو أكثر حسب البرنامج الدراسي، والعامان هما الحد الأدنى. ويخضع تمويل الدكتوراه (DPhil) لشروط وحدود إضافية وردت في وثيقة شروط المنحة (Conditions of Tenure)، والتي تحدد أيضًا التركيبات المسموحة للدرجات وعدد السنوات المغطاة.",
+
+    deadline: null,
+    deadlineType: "country-specific",
+
+    programUrl: "https://www.rhodeshouse.ox.ac.uk/scholarships/the-rhodes-scholarship/",
+    applicationUrl: "https://www.rhodeshouse.ox.ac.uk/scholarships/applying-for-the-scholarship/",
+
+    applicationNoteEn: "Applications for the Rhodes Scholarship are currently closed. The Rhodes Trust states that applications will reopen in 2027 for entry to the University of Oxford in 2028. Applications are made through a Rhodes constituency, and deadlines and requirements differ by constituency, so use the official eligibility checker. The Rhodes Trust has suspended the Global Rhodes Scholarships and has said it will focus on its established constituency network, so the Global route is not available.",
+
+    applicationNoteAr: "باب التقديم لمنحة رودس مغلق حاليًا. وتذكر مؤسسة رودس أن التقديم سيُفتح مجددًا في 2027 للالتحاق بجامعة أكسفورد في 2028. يتم التقديم عبر إحدى دوائر رودس الجغرافية (Constituencies)، وتختلف المواعيد والشروط حسب الدائرة، لذلك استخدم أداة التحقق الرسمية من الأهلية. وقد علّقت المؤسسة منح Global Rhodes Scholarships وذكرت أنها ستركز على شبكة الدوائر الجغرافية القائمة، ولذلك فمسار Global غير متاح.",
+
+    featured: false,
+    status: "closed",
+    lastVerifiedAt: "2026-11-30",
+
+    overviewAr:
+      "تُعد منحة رودس منحة دراسات عليا ممولة بالكامل تتيح لأشخاص موهوبين من مختلف أنحاء العالم الدراسة بدوام كامل في جامعة أكسفورد. يقوم الاختيار على الجدارة، بهدف إعداد قادة يخدمون المجتمع وتعزيز التفاهم والسلام الدوليين. يمكن للمتقدم الدراسة في معظم برامج الدراسات العليا بدوام كامل في أي مجال تقريبًا في أكسفورد. يتم التقديم عبر دوائر رودس الجغرافية (Constituencies)، وتختلف شروط الأهلية والمواعيد حسب الدائرة.",
+
+    overviewEn:
+      "The Rhodes Scholarship is a fully funded postgraduate award that enables talented people from around the world to study full-time at the University of Oxford. Selection is merit-based, with the aim of developing public-spirited leaders and promoting international understanding and peace. Scholars can apply to study most full-time postgraduate courses in almost any field offered by Oxford. Applications are made through Rhodes constituencies, and eligibility requirements and deadlines differ by constituency.",
+
+    eligibilityAr: [
+      "أن يكون المتقدم مؤهلًا للتقديم من خلال إحدى دوائر رودس الجغرافية (Rhodes Constituencies)، مع استيفاء شروط الجنسية أو الإقامة أو الارتباط الجغرافي الخاصة بتلك الدائرة.",
+      "ملاحظة مهمة: علّقت مؤسسة رودس منح Global Rhodes Scholarships وذكرت أنها ستركز على شبكة الدوائر الجغرافية القائمة؛ لذلك فمسار Global غير متاح.",
+      "بالنسبة للمتقدمين من الدول التي لا تمتلك دائرة رودس مستقلة، يجب التحقق من أهلية جنسيتهم وارتباطهم الجغرافي عبر أداة التحقق الرسمية؛ ولا تعني المنحة أنها متاحة لجميع الجنسيات.",
+      "استيفاء الحد الأدنى والأقصى للعمر وتاريخ احتساب العمر المحدد في دليل الدائرة الجغرافية المختارة. تختلف الحدود بين الدوائر.",
+      "الحصول على درجة البكالوريوس أو استكمالها في الوقت الذي تحدده قواعد الدائرة ومتطلبات القبول في جامعة أكسفورد.",
+      "امتلاك سجل أكاديمي متميز يؤهل المتقدم للقبول في برنامج الدراسات العليا المختار. وتختلف متطلبات المعدل والمؤهل حسب الدائرة والبرنامج.",
+      "إظهار التميز الفكري والتحصيل الأكاديمي والقيادة وقوة الشخصية والقدرة على المبادرة والالتزام بخدمة الآخرين وإحداث أثر إيجابي في المجتمع.",
+      "استيفاء شروط اللغة الإنجليزية ومتطلبات القبول الأكاديمي الخاصة بالبرنامج المختار في جامعة أكسفورد.",
+      "اختيار برنامج دراسات عليا مؤهل للتمويل ضمن قواعد Rhodes Trust، والتحقق من متطلبات القبول الخاصة بالقسم الأكاديمي في أكسفورد.",
+      "تقديم الطلب خلال الموعد المحدد للدائرة الجغرافية، مع الالتزام بمتطلبات خطابات التوصية والمقابلات وأي إجراءات ترشيح أو اعتماد جامعي مطلوبة."
+    ],
+
+    eligibilityEn: [
+      "Be eligible to apply through one of the Rhodes constituencies, meeting the nationality, residency or geographical connection requirements of the relevant constituency.",
+      "Important: The Rhodes Trust has suspended the Global Rhodes Scholarships and has said it will focus on its established constituency network, so the Global route is not available.",
+      "Applicants from countries without their own Rhodes constituency must check their nationality and geographical eligibility through the official eligibility checker. The scholarship is not automatically available to every nationality.",
+      "Meet the minimum and maximum age requirements and the age calculation date specified by the selected constituency. Age limits differ between constituencies.",
+      "Hold or complete an undergraduate degree by the date required under the relevant constituency rules and the University of Oxford admission requirements.",
+      "Have an outstanding academic record that meets the admission requirements of the selected Oxford postgraduate course. Academic and grade requirements vary by constituency and course.",
+      "Demonstrate intellectual excellence, academic achievement, leadership, strong character, initiative and a commitment to serving others and making a positive impact.",
+      "Meet the English language proficiency and academic admission requirements of the selected University of Oxford course.",
+      "Choose a postgraduate course eligible for Rhodes funding and verify the admission requirements of the relevant Oxford department.",
+      "Submit the application by the deadline for the relevant constituency and meet its requirements for references, interviews and any institutional nomination or endorsement procedures."
+    ],
+
+    benefitsAr: [
+      "تغطية رسوم البرنامج الدراسي في جامعة أكسفورد.",
+      "مخصص سنوي (21,060 جنيهًا إسترلينيًا، أي 1,755 جنيهًا شهريًا، للعام الدراسي 2026–27) يتحمل منه الطالب نفقات المعيشة بما فيها السكن.",
+      "تغطية رسوم التقديم إلى جامعة أكسفورد بعد الاختيار.",
+      "تغطية رسوم تأشيرة الطالب ورسوم الرعاية الصحية (IHS).",
+      "تذكرتا سفر بالدرجة الاقتصادية من وإلى المملكة المتحدة، عند بداية الدراسة ونهايتها.",
+      "بدل استقرار عند الوصول إلى أكسفورد.",
+      "الانضمام إلى مجتمع رودس العالمي والاستفادة من برامج Rhodes House ودعم فريق المنحة."
+    ],
+
+    benefitsEn: [
+      "University of Oxford course fees.",
+      "An annual stipend (£21,060 per year, or £1,755 per month, for 2026–27) from which scholars pay living expenses, including accommodation.",
+      "Coverage of the University of Oxford application fee after selection.",
+      "Coverage of student visa fees and the Immigration Health Surcharge (IHS).",
+      "Two economy-class flights to and from the UK, at the start and end of studies.",
+      "A settling-in allowance on arrival in Oxford.",
+      "Membership of the global Rhodes community, Rhodes House programming and support from the Scholar Team."
+    ],
+
+    documentsAr: [
+      "السيرة الذاتية الأكاديمية والمهنية.",
+      "كشوف الدرجات وشهادات التخرج.",
+      "البيان الشخصي.",
+      "خطابات التوصية وفق العدد والمواصفات التي تحددها الدائرة.",
+      "النماذج والمستندات الإضافية التي تطلبها دائرتك الجغرافية، بما في ذلك أي اعتماد أو ترشيح جامعي عند اشتراطه.",
+      "إثبات استيفاء متطلبات اللغة والقبول في البرنامج المختار بجامعة أكسفورد."
+    ],
+
+    documentsEn: [
+      "Academic and professional CV.",
+      "Transcripts and degree certificates.",
+      "Personal statement.",
+      "Recommendation letters, in the number and format specified by your constituency.",
+      "Any additional forms and documents required by your constituency, including institutional endorsement or nomination where required.",
+      "Evidence that you meet the language and admission requirements of the selected Oxford course."
+    ],
+
+    stepsAr: [
+      "ابدأ باستخدام أداة التحقق الرسمية على موقع Rhodes Trust لتحديد ما إذا كانت جنسيتك أو إقامتك أو ارتباطك الجغرافي يسمح لك بالتقديم من خلال إحدى الدوائر المعتمدة.",
+      "تحقق من أن دائرتك الجغرافية تشارك في البرنامج، وانتبه إلى أن مسار Global Rhodes Scholarship غير متاح.",
+      "افتح صفحة Information for Candidates الخاصة بدائرتك، واقرأ شروط الجنسية والإقامة والعمر والمؤهل الأكاديمي والمواعيد النهائية. ويُتوقع فتح باب التقديم في 2027 للالتحاق بأكسفورد في 2028.",
+      "راجع برامج الدراسات العليا المتاحة في جامعة أكسفورد، وتأكد من أن البرنامج الذي اخترته مؤهل للتمويل وأنك تستوفي شروط القبول الخاصة به.",
+      "جهّز السيرة الذاتية وكشوف الدرجات وشهادات التخرج والبيان الشخصي وأي مستندات أخرى تطلبها دائرتك.",
+      "اطلب خطابات التوصية من الأشخاص المناسبين وفق العدد والمواصفات التي يحددها دليل الدائرة.",
+      "إذا كانت دائرتك تتطلب ترشيحًا أو اعتمادًا من الجامعة، أكمل إجراءات الترشيح الداخلي قبل الموعد المحدد.",
+      "قدّم طلب Rhodes Scholarship عبر نظام التقديم الرسمي الخاص بدائرتك قبل انتهاء الموعد النهائي.",
+      "تابع رسائل مؤسسة رودس، واستعد لمراحل التقييم والمقابلات إذا تم اختيارك للقائمة المختصرة.",
+      "إذا تم اختيارك، استكمل إجراءات القبول الأكاديمي في جامعة أكسفورد والتأشيرة والسفر وفق تعليمات المؤسسة والجامعة."
+    ],
+
+    stepsEn: [
+      "Start by using the official Rhodes Trust eligibility checker to determine whether your nationality, residency or geographical connection allows you to apply through an eligible constituency.",
+      "Confirm that your constituency participates in the program, and note that the Global Rhodes Scholarship route is not available.",
+      "Open the Information for Candidates page for your constituency and review its nationality, residency, age, academic and deadline requirements. Applications are expected to reopen in 2027 for entry to Oxford in 2028.",
+      "Explore postgraduate courses at the University of Oxford and confirm that your chosen course is eligible for Rhodes funding and that you meet its admission requirements.",
+      "Prepare your CV, transcripts, degree certificates, personal statement and any other documents required by your constituency.",
+      "Request recommendation letters from appropriate referees according to the number and requirements specified in the constituency guidelines.",
+      "If your constituency requires university nomination or endorsement, complete the internal university process before its deadline.",
+      "Submit your Rhodes Scholarship application through the official application system for your constituency before the relevant deadline.",
+      "Monitor communications from the Rhodes Trust and prepare for assessment stages and interviews if shortlisted.",
+      "If selected, complete the University of Oxford academic admission, visa and travel procedures according to the instructions from the Trust and the University."
+    ],
+
+    officialSources: [
+      "https://www.rhodeshouse.ox.ac.uk/scholarships/applying-for-the-scholarship/",
+      "https://www.rhodeshouse.ox.ac.uk/scholarships/the-rhodes-scholarship/",
+      "https://www.rhodeshouse.ox.ac.uk/scholarships/applications/",
+      "https://www.rhodeshouse.ox.ac.uk/scholarships/apply/global/",
+      "https://www.rhodeshouse.ox.ac.uk/files/conditions-of-tenure/"
+    ]
+  },
+
 ];
     
   
