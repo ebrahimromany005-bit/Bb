@@ -2243,9 +2243,9 @@ const specs: Spec[] = [
     "https://www.maastrichtuniversity.nl/file/um-hhpstudieprogrammas-2027-2028pdf",
     "https://www.maastrichtuniversity.nl/support/your-studies-begin/coming-maastricht-university-abroad/scholarships",
     "https://www.maastrichtuniversity.nl/education/master/admissions",
-    "https://www.studyinnl.org/finances/nl-scholarship"
+    "https://www.studyinnl.org/finances/nl-scholarship",
   
-    }
+    },
     // 15. Maastricht University NL-High Potential Scholarship (Netherlands)
   {
     id: 15,
