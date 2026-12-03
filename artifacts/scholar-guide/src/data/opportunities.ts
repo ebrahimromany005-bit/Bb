@@ -2246,7 +2246,153 @@ const specs: Spec[] = [
     "https://www.studyinnl.org/finances/nl-scholarship"
   ]
     }
-  
+    // 15. Maastricht University NL-High Potential Scholarship (Netherlands)
+  {
+    id: 15,
+    slug: "maastricht-university-nl-high-potential-scholarship-netherlands",
+    title: "Maastricht University NL-High Potential Scholarship",
+    titleAr: "منحة التميز العالي في جامعة ماستريخت للدراسات العليا – هولندا (NL-High Potential Scholarship)",
+    type: "scholarship",
+    categoryEn: "Master's Scholarship",
+    categoryAr: "منحة ماجستير",
+    countryCode: "NL",
+    organization: "Maastricht University Scholarship Fund and the Dutch Ministry of Education, Culture and Science",
+    organizationAr: "صندوق منح جامعة ماستريخت ووزارة التعليم والثقافة والعلوم الهولندية",
+
+    degreeLevel: ["Master"],
+    degreeLevelAr: ["ماجستير"],
+
+    field: ["Participating full-time Master's programmes at Maastricht University"],
+    fieldAr: ["برامج الماجستير المشاركة بدوام كامل في جامعة ماستريخت"],
+
+    funding: "fully-funded",
+    fundingAr: "تمويل كامل يشمل إعفاءً من الرسوم الدراسية ومخصصًا شهريًا للمعيشة وتأمينًا صحيًا",
+
+    amount: "Each scholarship includes a tuition fee waiver and a monthly stipend. For the 2027–2028 academic year, the published living-expenses allowance is €20,150 for a 13-month programme or €38,750 for a 25-month programme, paid to students by the UM International Services Desk. Health and liability insurance (€700) is arranged and paid by the same desk. The desk also arranges and pays visa application costs, tuition fees and Pre-Academic Training costs, all at cost, and the International Student Ambassador Programme (ISAP) at cost for the first block only. A room is allocated to each scholar until 16 July 2028 as a mandatory part of the scholarship; students on a two-year programme must find their own housing for the second year. Amounts may change in later academic years.",
+
+    amountAr: "تشمل كل منحة إعفاءً من الرسوم الدراسية ومخصصًا شهريًا. وللعام الدراسي 2027–2028، يبلغ مخصص المعيشة المنشور 20,150 يورو للبرنامج الذي يستمر 13 شهرًا أو 38,750 يورو للبرنامج الذي يستمر 25 شهرًا، ويُصرف للطلاب عبر مكتب الخدمات الدولية في الجامعة. ويرتب المكتب نفسه التأمين الصحي وتأمين المسؤولية (700 يورو) ويتحمل تكلفتهما. كما يرتب المكتب ويدفع تكاليف طلب التأشيرة والرسوم الدراسية وتكاليف التدريب التمهيدي (Pre-Academic Training) بحسب التكلفة الفعلية، وتكاليف برنامج سفراء الطلاب الدوليين (ISAP) للمرحلة الأولى فقط. وتُخصَّص لكل مستفيد غرفة سكنية حتى 16 يوليو 2028 كجزء إلزامي من المنحة، ويتعين على طلاب البرامج التي تستمر عامين تدبير سكنهم بأنفسهم في السنة الثانية. وقد تتغير المبالغ في الأعوام الدراسية التالية.",
+
+    duration: "13 months for a one-year Master's programme or 25 months for a two-year Master's programme.",
+
+    durationAr: "13 شهرًا لبرنامج الماجستير الذي يمتد لعام واحد، أو 25 شهرًا لبرنامج الماجستير الذي يمتد لعامين.",
+
+    // Scholarship application deadline (23:59 CET)
+    deadline: "2027-02-01",
+    // Deadline for a complete admission file for the Master's programme (earlier than the scholarship deadline)
+    prerequisiteDeadline: "2026-12-10",
+    deadlineType: "call",
+
+    programUrl: "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+    applicationUrl: "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+
+    applicationNoteEn: "There are two separate deadlines. Your complete admission file for a participating Master's programme must be submitted before 10 December 2026. The scholarship application itself is open from 1 October 2026 until 1 February 2027 at 23:59 CET. You need a Maastricht University student number to submit the scholarship form, and by 1 February 2027 you must also have met all registration requirements except legal residence, tuition payment and the hard copy of your diploma. Only the Master's programmes on the official 2027–2028 list are eligible. Applications for 2028–2029 open on 1 October 2027.",
+
+    applicationNoteAr: "هناك موعدان منفصلان. يجب تقديم ملف القبول المكتمل لأحد برامج الماجستير المشاركة قبل 10 ديسمبر 2026. أما طلب المنحة نفسه فيُفتح من 1 أكتوبر 2026 حتى 1 فبراير 2027 الساعة 23:59 بتوقيت وسط أوروبا. تحتاج إلى رقم طالب في جامعة ماستريخت لإرسال نموذج المنحة، وبحلول 1 فبراير 2027 يجب أن تكون قد استوفيت جميع متطلبات التسجيل باستثناء الإقامة القانونية ودفع الرسوم الدراسية والنسخة الورقية من الشهادة. والبرامج المؤهلة هي فقط برامج الماجستير الواردة في القائمة الرسمية لعام 2027–2028. ويُفتح التقديم لعام 2028–2029 في 1 أكتوبر 2027.",
+
+    featured: false,
+    status: "open",
+    lastVerifiedAt: "2026-12-03",
+
+    overviewAr:
+      "تقدم جامعة ماستريخت كل عام 18 منحة كاملة للطلاب الموهوبين من خارج الاتحاد الأوروبي الذين تم قبولهم في أحد برامج الماجستير بالجامعة. وتتكون المنحة من جزأين: منحة High Potential التي يموّلها صندوق منح الجامعة، ومنحة NL Scholarship التي تموّلها وزارة التعليم والثقافة والعلوم الهولندية بالتعاون مع الجامعات الهولندية. وهي موجهة للطلاب الدوليين من خارج الاتحاد الأوروبي والمنطقة الاقتصادية الأوروبية الذين يرغبون في دراسة برنامج كامل في هولندا. والمنافسة شديدة، إذ تذكر الجامعة أن نحو 2% فقط من المتقدمين يحصلون على المنحة. وتقيّم الجامعة المتقدمين وفق التميز الأكاديمي والمشاركة في الأنشطة خارج الدراسة والمواطنة الفاعلة والحاجة المالية.",
+
+    overviewEn:
+      "Each year Maastricht University awards 18 full scholarships to highly talented students from outside the European Union who have been admitted to one of its Master's programmes. The award combines the High Potential Scholarship, funded by the Maastricht University Scholarship Fund, with the NL Scholarship, financed by the Dutch Ministry of Education, Culture and Science together with Dutch universities. It is aimed at international students from outside the EU/EEA who want to complete a full degree in the Netherlands. Competition is intense: the university says only about 2% of applicants receive the scholarship. The university assesses applicants on academic excellence, extracurricular engagement, active citizenship and financial need.",
+
+    eligibilityAr: [
+      "أن تحمل جنسية دولة من خارج الاتحاد الأوروبي والمنطقة الاقتصادية الأوروبية وسويسرا وسورينام، وأن تستوفي شروط الحصول على تأشيرة دخول وتصريح إقامة في هولندا.",
+      "ألا تحمل جنسية مزدوجة من إحدى دول الاتحاد الأوروبي أو المنطقة الاقتصادية الأوروبية أو من سويسرا.",
+      "إذا كان لديك تصريح إقامة من دولة أخرى في منطقة شنغن، فلا يمكنك التقديم إلا إذا كان ساريًا حتى 2 سبتمبر 2027 على الأقل؛ أما إذا كان ينتهي قبل ذلك فيمكنك التقديم من بلدك عبر طلب تأشيرة MVV.",
+      "أن تكون قد تقدمت للقبول في أحد برامج الماجستير المشاركة بدوام كامل في جامعة ماستريخت للعام الدراسي 2027–2028، وقدمت ملفًا مكتملًا يستوفي شروط القبول قبل 10 ديسمبر 2026.",
+      "أن يكون معدلك التراكمي 7.5 من 10 أو أعلى، مع وثيقة رسمية من جامعتك توضح أحدث معدل ووثيقة تشرح نظام الدرجات لديها.",
+      "ألا يزيد عمرك على 35 عامًا في 1 سبتمبر 2027.",
+      "ألا تكون قد درست سابقًا برنامجًا للحصول على درجة علمية في التعليم العالي الهولندي، مع قبول من شارك في برنامج تبادل فقط.",
+      "أن يكون برنامجك ضمن القائمة الرسمية لبرامج الماجستير المشاركة؛ فالمنحة لا تشمل كل برامج الماجستير.",
+      "أن تلتزم بأن تكون سفيرًا نشطًا لجامعة ماستريخت ولبرنامج المنحة أثناء الدراسة وبعدها، وذلك بمشاركة تجربتك في جلسة تعريفية واحدة على الأقل."
+    ],
+
+    eligibilityEn: [
+      "Hold the nationality of a country outside the EU/EEA, Switzerland and Surinam, and meet the requirements for an entry visa and residence permit in the Netherlands.",
+      "Not hold dual nationality from an EU/EEA country or Switzerland.",
+      "If you already hold a residence permit from another Schengen country, you may apply only if it remains valid until at least 2 September 2027; if it expires earlier, you can apply only from your home country through an MVV visa application.",
+      "Have applied to a participating full-time Master's programme at Maastricht University for 2027–2028 and submitted a complete application file that meets all admission requirements before 10 December 2026.",
+      "Have a GPA of at least 7.5 out of 10, supported by an official document from your university showing your most recent GPA and a document explaining its grading system.",
+      "Be no older than 35 on 1 September 2027.",
+      "Not have previously studied in a degree programme in Dutch higher education; participation in an exchange programme is accepted.",
+      "Study a programme on the official list of participating Master's programmes; the scholarship does not cover every Master's programme.",
+      "Agree to act as an active ambassador for Maastricht University and the NL-High Potential programme during and after your studies by sharing your experience in at least one information session."
+    ],
+
+    benefitsAr: [
+      "إعفاء من الرسوم الدراسية لبرنامج الماجستير المشارك.",
+      "مخصص شهري للمعيشة: 20,150 يورو لبرنامج مدته 13 شهرًا أو 38,750 يورو لبرنامج مدته 25 شهرًا (للعام الدراسي 2027–2028).",
+      "تأمين صحي وتأمين مسؤولية بقيمة 700 يورو يرتبهما مكتب الخدمات الدولية ويتحمل تكلفتهما.",
+      "تغطية رسوم طلب التأشيرة والرسوم الدراسية وتكاليف التدريب التمهيدي بحسب التكلفة الفعلية، يرتبها مكتب الخدمات الدولية ويدفعها.",
+      "تغطية تكاليف برنامج سفراء الطلاب الدوليين (ISAP) للمرحلة الأولى فقط.",
+      "غرفة سكنية إلزامية حتى 16 يوليو 2028؛ ويرتب طلاب البرامج التي تستمر عامين سكن السنة الثانية بأنفسهم."
+    ],
+
+    benefitsEn: [
+      "A tuition fee waiver for the participating Master's programme.",
+      "A monthly living-expenses allowance: €20,150 for a 13-month programme or €38,750 for a 25-month programme (2027–2028).",
+      "Health and liability insurance (€700) arranged and paid by the International Services Desk.",
+      "Visa application costs, tuition fees and Pre-Academic Training costs, covered at cost and arranged and paid by the International Services Desk.",
+      "The International Student Ambassador Programme (ISAP) costs for the first block only.",
+      "A mandatory room until 16 July 2028; students on two-year programmes arrange their own housing for the second year."
+    ],
+
+    documentsAr: [
+      "كشف الدرجات أو وثيقة رسمية من جامعتك توضح أحدث معدل تراكمي لا يقل عن 7.5 من 10.",
+      "وثيقة تشرح نظام الدرجات المعتمد في جامعتك.",
+      "ملف القبول الكامل لبرنامج الماجستير المختار عبر عملية التقديم الرسمية للجامعة.",
+      "رقم الطالب في جامعة ماستريخت لإكمال نموذج المنحة الإلكتروني.",
+      "سيرة ذاتية (CV) تذكر فيها أي جوائز حصلت عليها.",
+      "خطاب دافع مكتوب بالنموذج الذي توفره الجامعة، ويركز على دافعك للحصول على المنحة.",
+      "بيان بالحاجة المالية توضح فيه لماذا ستستفيد من المنحة وظروفك الشخصية ذات الصلة.",
+      "خطاب توصية يكتبه مرجع وفق إرشادات الجامعة؛ ترفعه أنت بنفسك ولا يرفعه المرجع، والخطابات التي لا تلتزم بالإرشادات لا تُؤخذ في الاعتبار، وقد تراجع الجامعة المرجع."
+    ],
+
+    documentsEn: [
+      "Your transcript or an official document from your university showing your most recent GPA of at least 7.5 out of 10.",
+      "A document explaining the grading system used by your university.",
+      "The complete admission file for your chosen Master's programme, submitted through the university's official application process.",
+      "Your Maastricht University student number, needed to complete the online scholarship form.",
+      "A CV that mentions any awards or prizes you have received.",
+      "A letter of motivation written with the university's template, focused on your motivation for the scholarship.",
+      "A personal statement of financial need explaining why you would benefit from the scholarship and describing relevant personal circumstances.",
+      "A reference letter written according to the university's guidelines; you must upload it yourself, the referee cannot, letters that do not follow the guidelines are not taken into account, and the university may check the reference."
+    ],
+
+    stepsAr: [
+      "تأكد من أن جنسيتك تستوفي شروط المنحة وأنك لا تحمل جنسية مزدوجة من الاتحاد الأوروبي أو المنطقة الاقتصادية الأوروبية أو سويسرا.",
+      "راجع القائمة الرسمية لبرامج الماجستير المشاركة لعام 2027–2028، واختر برنامجًا مدرجًا فيها.",
+      "قدّم طلب القبول لبرنامجك، وأكمل الملف بالكامل وفق شروط القبول قبل 10 ديسمبر 2026.",
+      "احصل على رقم الطالب في جامعة ماستريخت، فهو مطلوب لإرسال نموذج المنحة.",
+      "جهز سيرتك الذاتية وخطاب الدافع بالنموذج الرسمي ووثيقة المعدل ووثيقة شرح نظام الدرجات وبيان الحاجة المالية، واطلب خطاب التوصية وفق إرشادات الجامعة.",
+      "أرسل نموذج المنحة الإلكتروني قبل 1 فبراير 2027 الساعة 23:59 بتوقيت وسط أوروبا.",
+      "تأكد من أنك استوفيت بحلول 1 فبراير 2027 جميع متطلبات التسجيل باستثناء الإقامة القانونية ودفع الرسوم الدراسية والنسخة الورقية من الشهادة.",
+      "تابع رسائل الجامعة بخصوص نتيجة المنحة، وراجع صفحة المنحة الرسمية لمعرفة مراحل الاختيار."
+    ],
+
+    stepsEn: [
+      "Confirm that your nationality meets the scholarship rules and that you do not hold dual nationality from an EU/EEA country or Switzerland.",
+      "Check the official list of participating Master's programmes for 2027–2028 and choose a programme that appears on it.",
+      "Apply for admission to your programme and complete the whole file, meeting the admission requirements, before 10 December 2026.",
+      "Obtain your Maastricht University student number, which you need to submit the scholarship form.",
+      "Prepare your CV, your letter of motivation on the official template, your GPA document, the grading-system explanation and your statement of financial need, and ask your referee for a letter that follows the university's guidelines.",
+      "Submit the online scholarship form before 1 February 2027 at 23:59 CET.",
+      "Make sure that by 1 February 2027 you have met all registration requirements except legal residence, tuition payment and the hard copy of your diploma.",
+      "Watch for messages from the university about the outcome, and check the official scholarship page for the selection stages."
+    ],
+
+    officialSources: [
+      "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+      "https://www.maastrichtuniversity.nl/support/your-studies-begin/coming-maastricht-university-abroad/scholarships",
+      "https://www.maastrichtuniversity.nl/education/master/admissions",
+      "https://www.studyinnl.org/finances/nl-scholarship"
+    ]
+  },
+        
 ];
     
   
