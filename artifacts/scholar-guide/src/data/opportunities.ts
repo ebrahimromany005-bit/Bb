@@ -2392,6 +2392,176 @@ const specs: Spec[] = [
       "https://www.studyinnl.org/finances/nl-scholarship"
     ]
   },
+     // 17. Asian Development Bank – Japan Scholarship Program (ADB-JSP), The University of Tokyo (Japan)
+  {
+    id: 17,
+    slug: "adb-japan-scholarship-program-university-of-tokyo",
+    title: "Asian Development Bank – Japan Scholarship Program (ADB-JSP) at The University of Tokyo",
+    titleAr: "منحة بنك التنمية الآسيوي والحكومة اليابانية للدراسات العليا في جامعة طوكيو (ADB-JSP)",
+    type: "scholarship",
+    categoryEn: "Master's Scholarship",
+    categoryAr: "منحة ماجستير",
+    countryCode: "JP",
+    organization: "Asian Development Bank (ADB) and the Government of Japan – Graduate School of Frontier Sciences, The University of Tokyo",
+    organizationAr: "بنك التنمية الآسيوي (ADB) والحكومة اليابانية – كلية العلوم الحدودية (Graduate School of Frontier Sciences) بجامعة طوكيو",
+
+    degreeLevel: ["Master"],
+    degreeLevelAr: ["ماجستير"],
+
+    field: [
+      "Materials Science",
+      "Advanced Energy",
+      "Integrated Biosciences",
+      "Environmental Studies",
+      "International Studies",
+      "Sustainability Science"
+    ],
+    fieldAr: [
+      "علوم المواد",
+      "الطاقة المتقدمة",
+      "العلوم الحيوية المتكاملة",
+      "الدراسات البيئية",
+      "الدراسات الدولية",
+      "علوم الاستدامة"
+    ],
+
+    funding: "fully-funded",
+    fundingAr: "تمويل كامل للرسوم الدراسية ومخصص شهري يشمل السكن وتأمين طبي وتكاليف سفر",
+
+    amount: "According to the Asian Development Bank, the programme provides full tuition fees, a monthly subsistence allowance that includes housing, books and instructional materials, medical insurance and travel expenses. Scholars doing research may also receive a special grant for thesis preparation. The exact amounts are set by ADB in the scholarship award, so confirm them there. The scholarship covers the scholar only, not dependants.",
+
+    amountAr: "وفق بنك التنمية الآسيوي، يوفر البرنامج الرسوم الدراسية كاملة، ومخصصًا شهريًا للمعيشة يشمل السكن، والكتب والمواد التعليمية، والتأمين الطبي، وتكاليف السفر. وقد يحصل الباحثون على منحة خاصة لإعداد الأطروحة. ويحدد البنك المبالغ الدقيقة في خطاب المنحة، لذلك تأكد منها هناك. وتغطي المنحة الطالب المستفيد فقط، دون المعالين.",
+
+    duration: "The scholarship supports study in a Master's programme at the designated institution. Check the scholarship award for the exact period covered.",
+
+    durationAr: "تدعم المنحة الدراسة في برنامج ماجستير بالمؤسسة المعتمدة. راجع خطاب المنحة لمعرفة المدة المغطاة بدقة.",
+
+    // Deadline for most departments and the Graduate Program in Sustainability Science (autumn 2027 entry)
+    deadline: "2026-12-10",
+    deadlineType: "call",
+
+    programUrl: "https://www.k.u-tokyo.ac.jp/en/exam/master/foreign_research_students/adb_jsp/",
+    applicationUrl: "https://www.k.u-tokyo.ac.jp/en/exam/master/foreign_research_students/adb_jsp/",
+
+    applicationNoteEn: "This record covers entry in the 2027 autumn semester (starting 1 October 2027). Applicants to the Department of Integrated Biosciences must take its separate Entrance Examination Schedule B, whose application period was in November. Applicants to the other departments and to the Graduate Program in Sustainability Science apply by 10 December 2026 following the 2027 admission guidelines. Do not send an application to ADB: ADB accepts applications only through designated institutions, and the university screens applicants and nominates eligible candidates. Preliminary screening results are expected in mid-February 2027, nominations to ADB in mid-March, and ADB's decision around May 2027. Check your nationality against ADB's published list of eligible countries before you start.",
+
+    applicationNoteAr: "يخص هذا السجل الالتحاق بالفصل الخريفي لعام 2027 (الذي يبدأ في 1 أكتوبر 2027). على المتقدمين إلى قسم العلوم الحيوية المتكاملة (Integrated Biosciences) اجتياز اختبار القبول الخاص به (Schedule B) وكانت فترة التقديم له في نوفمبر. أما المتقدمون إلى بقية الأقسام وإلى برنامج Graduate Program in Sustainability Science فيقدمون قبل 10 ديسمبر 2026 وفق دليل القبول لعام 2027. لا ترسل طلبًا إلى بنك التنمية الآسيوي: فالبنك يقبل الطلبات عبر المؤسسات المعتمدة فقط، والجامعة هي التي تفحص المتقدمين وترشح المؤهلين. ومن المتوقع إعلان نتائج الفحص الأولي في منتصف فبراير 2027، والترشيح إلى البنك في منتصف مارس، وقرار البنك نحو مايو 2027. تحقق من أن جنسيتك ضمن قائمة الدول المؤهلة المنشورة لدى البنك قبل أن تبدأ.",
+
+    featured: false,
+    status: "open",
+    lastVerifiedAt: "2026-12-03",
+
+    overviewAr:
+      "برنامج ADB-JSP منحة تموّلها الحكومة اليابانية ويديرها بنك التنمية الآسيوي، وتتيح لمواطني الدول المؤهلة دراسة الماجستير في مؤسسات تعليمية معتمدة. وتقبل كلية العلوم الحدودية (GSFS) في جامعة طوكيو حاملي المنحة في تسعة أقسام وبرنامج واحد، هي: علوم المواد، والطاقة المتقدمة، والعلوم الحيوية المتكاملة، والدراسات البيئية الطبيعية، وتكنولوجيا المحيطات وسياساتها وبيئتها، ونظم البيئة، ودراسات البيئة البشرية والهندسية، ودراسات البيئة الاجتماعية والثقافية، والدراسات الدولية، إضافة إلى برنامج علوم الاستدامة. والمنحة مخصصة للماجستير فقط ولا تشمل الدكتوراه، كما أنها ليست متاحة لكل الجنسيات، إذ يجب أن تكون جنسيتك ضمن القائمة التي ينشرها البنك.",
+
+    overviewEn:
+      "The ADB-JSP is a scholarship funded by the Government of Japan and administered by the Asian Development Bank. It lets citizens of eligible countries pursue a Master's degree at designated institutions. The Graduate School of Frontier Sciences (GSFS) at The University of Tokyo accepts ADB-JSP scholars in nine departments and one programme: Materials Science, Advanced Energy, Integrated Biosciences, Natural Environmental Studies, Ocean Technology, Policy, and Environment, Environment Systems, Human and Engineered Environmental Studies, Socio-Cultural Environment Studies, International Studies, and the Graduate Program in Sustainability Science. The scholarship is for Master's study only and does not cover doctoral programmes, and it is open only to citizens of the countries on ADB's published list.",
+
+    eligibilityAr: [
+      "أن تكون مواطنًا في إحدى الدول المدرجة في قائمة بنك التنمية الآسيوي، أي دولة نامية عضوًا مقترضة لدى البنك ومؤهلة أيضًا لمنح المساعدة الإنمائية اليابانية.",
+      "ألا تحمل جنسية مزدوجة لأي دولة متقدمة.",
+      "أن تكون قد حصلت على قبول في برنامج ماجستير معتمد لدى المؤسسة المعتمدة، وهي هنا الأقسام والبرنامج المذكورة لدى كلية GSFS.",
+      "أن تحمل درجة البكالوريوس أو ما يعادلها بسجل أكاديمي متميز.",
+      "أن تكون لديك خبرة عمل مهنية بدوام كامل لا تقل عن سنتين بعد الحصول على الدرجة الجامعية وقت التقديم، وأن تكون الخبرة مرتبطة بمجال دراستك الجامعية؛ ولا تُحتسب الوظائف أثناء الدراسة الجامعية.",
+      "أن تجيد التواصل بالإنجليزية تحدثًا وكتابة بما يسمح بالدراسة.",
+      "ألا يزيد عمرك على 35 عامًا وقت التقديم، إلا في حالات استثنائية بموافقة صريحة من الحكومة اليابانية؛ وتذكر كلية GSFS أنها لا ترشح من تجاوزوا هذا السن.",
+      "أن تكون بصحة جيدة.",
+      "أن تتعهد بالعودة إلى بلدك والعمل فيه سنتين على الأقل بعد إتمام الدراسة للمساهمة في تنميته.",
+      "ألا تكون من مديري البنك أو إدارته أو موظفيه أو مستشاريه، ولا من أقاربهم المقربين وفق تعريف البنك، ولا موظفًا في مؤسسة معتمدة للبرنامج.",
+      "ألا تكون مقيمًا أو عاملًا في بلد غير بلدك الأصلي.",
+      "ألا تكون مسجلًا بالفعل في برنامج دراسات عليا للحصول على درجة علمية.",
+      "المنحة للماجستير فقط، ولا تشمل الدكتوراه."
+    ],
+
+    eligibilityEn: [
+      "Be a national of a country on ADB's published list, meaning a developing member country of ADB that is also eligible for Japanese ODA scholarship support.",
+      "Not hold dual citizenship of any developed country.",
+      "Gain admission to an approved Master's programme at the designated institution, here the departments and programme listed by GSFS.",
+      "Hold a bachelor's degree or equivalent with a superior academic record.",
+      "Have at least two years of full-time professional work experience gained after a university degree at the time of application, in a field related to your undergraduate studies; jobs held while studying do not count.",
+      "Have enough oral and written English to pursue graduate studies.",
+      "Be no more than 35 years old at the time of application, unless waived in exceptional cases with the express endorsement of the Government of Japan; GSFS states that it cannot recommend candidates over 35.",
+      "Be in good health.",
+      "Agree to return to your home country and work there for at least two years after completing your studies to contribute to its development.",
+      "Not be an ADB director, member of management, staff member or consultant, or a close relative of such persons as ADB defines them, and not be a staff member of a designated institution.",
+      "Not be living or working in a country other than your home country.",
+      "Not already be enrolled in a graduate degree programme.",
+      "The scholarship is for Master's study only and does not cover doctoral programmes."
+    ],
+
+    benefitsAr: [
+      "تغطية الرسوم الدراسية كاملة.",
+      "مخصص شهري للمعيشة يشمل السكن.",
+      "تغطية الكتب والمواد التعليمية.",
+      "تأمين طبي.",
+      "تكاليف السفر.",
+      "منحة خاصة محتملة لإعداد الأطروحة لمن يعملون في البحث.",
+      "في حالات خاصة، قد تُغطى دورات تحضيرية مثل الحاسب أو اللغة.",
+      "تغطي المنحة الطالب المستفيد فقط، ولا تشمل المعالين."
+    ],
+
+    benefitsEn: [
+      "Full tuition fees.",
+      "A monthly subsistence allowance that includes housing.",
+      "Books and instructional materials.",
+      "Medical insurance.",
+      "Travel expenses.",
+      "A possible special grant for thesis preparation for scholars engaged in research.",
+      "In special circumstances, preparatory courses such as computer literacy or language may be covered.",
+      "The scholarship covers the scholar only and does not cover dependants."
+    ],
+
+    documentsAr: [
+      "نموذج التقديم الرسمي لجامعة طوكيو.",
+      "نموذج خطة مجال الدراسة والبحث (Study Field and Research Plan) المحدد من الجامعة.",
+      "نموذج خطاب التوصية الرسمي الذي تحدده الجامعة.",
+      "نموذج معلومات منحة ADB-JSP (Information Sheet) الذي تطلبه الجامعة.",
+      "شهادة البكالوريوس وكشوف الدرجات الرسمية.",
+      "ما يثبت خبرة العمل المهنية بدوام كامل بعد التخرج لمدة سنتين على الأقل.",
+      "أي مستندات أخرى، ومنها إثبات مستوى الإنجليزية، حسب ما يحدده دليل القبول لعام 2027؛ راجعه لمعرفة الصيغ المطلوبة."
+    ],
+
+    documentsEn: [
+      "The University of Tokyo's official application form.",
+      "The Study Field and Research Plan, using the university's designated form.",
+      "A recommendation letter, using the university's designated form.",
+      "The ADB-JSP information sheet requested by the university.",
+      "Your bachelor's degree certificate and official transcripts.",
+      "Evidence of at least two years of full-time professional experience gained after graduation.",
+      "Any other documents, including evidence of English ability, specified in the 2027 admission guidelines; check them for the required formats."
+    ],
+
+    stepsAr: [
+      "راجع قائمة الدول المؤهلة على موقع بنك التنمية الآسيوي وتأكد من أن جنسيتك ضمنها وأنك تستوفي بقية الشروط.",
+      "راجع الأقسام التسعة والبرنامج الواحد المعتمدة لدى كلية GSFS، واختر ما يناسب خلفيتك وخبرتك.",
+      "ابحث عن عضو هيئة تدريس في القسم أو البرنامج تريده مشرفًا أكاديميًا، واتبع إرشادات دليل القبول.",
+      "إذا كنت تتقدم إلى قسم العلوم الحيوية المتكاملة، فاتبع اختبار القبول Schedule B الخاص به (كانت فترة تقديمه في نوفمبر)، وتواصل مع المكتب الدولي بالكلية بعد وصول إشعار القبول في أوائل فبراير إن رغبت في الترشيح للمنحة.",
+      "إذا كنت تتقدم إلى قسم آخر أو إلى برنامج علوم الاستدامة، فقدّم طلبك وفق دليل القبول لعام 2027 قبل 10 ديسمبر 2026 باستخدام النماذج الرسمية.",
+      "لا ترسل طلبك إلى بنك التنمية الآسيوي مباشرة؛ فالبنك يقبل الطلبات عبر المؤسسات المعتمدة فقط.",
+      "تتوقع الجامعة إعلان نتائج الفحص الأولي في منتصف فبراير 2027؛ ومن ينجح ويستوفي شروط البنك سيتلقى إرشادات التقدم للمنحة.",
+      "ترشح الجامعة المرشحين إلى البنك في منتصف مارس 2027، ثم يجري البنك فحصه الخاص ويتوقع إبلاغ الجامعة بالنتيجة نحو مايو.",
+      "إذا تأكدت لك المنحة، تبدأ إجراءات الالتحاق بالفصل الخريفي؛ ثم احصل على التأشيرة وادخل اليابان بحلول نهاية سبتمبر، فالدراسة تبدأ في 1 أكتوبر."
+    ],
+
+    stepsEn: [
+      "Check ADB's published list of eligible countries to confirm that your nationality is included, and that you meet the other requirements.",
+      "Review the nine departments and one programme approved at GSFS and choose the one that fits your background and experience.",
+      "Find a faculty member in the department or programme you would like as your academic supervisor, following the guidance in the admission guidelines.",
+      "If you are applying to the Department of Integrated Biosciences, take its separate Schedule B entrance examination (its application period was in November) and, once your admission notice arrives in early February, contact the International Liaison Office if you want to be nominated for the scholarship.",
+      "If you are applying to another department or to the Graduate Program in Sustainability Science, apply under the 2027 admission guidelines by 10 December 2026 using the official forms.",
+      "Do not send your application to ADB directly; ADB accepts applications only through designated institutions.",
+      "The university expects to announce preliminary screening results in mid-February 2027; applicants who pass and meet ADB's requirements will be told how to apply for the scholarship.",
+      "The university nominates candidates to ADB in mid-March 2027, then ADB runs its own screening and is expected to inform the university around May.",
+      "If your scholarship is confirmed, enrolment procedures for the autumn semester begin; obtain your visa and enter Japan by the end of September, as classes start on 1 October."
+    ],
+
+    officialSources: [
+      "https://www.adb.org/work-with-us/careers/japan-scholarship-program",
+      "https://www.adb.org/work-with-us/careers/japan-scholarship-program/faq",
+      "https://www.k.u-tokyo.ac.jp/en/exam/master/foreign_research_students/adb_jsp/",
+      "https://www.k.u-tokyo.ac.jp/en/exam/master/foreign_research_students/"
+    ]
+  },
         
 ];
     
