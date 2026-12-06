@@ -23,6 +23,7 @@ const reviewNote =
 
 export const articles: Article[] = [
   {
+    /*
     id: '1',
     slug: 'scholarships-germany',
     title: 'المنح الدراسية في ألمانيا: كيف تبحث وتتحقق وتتقدم بواقعية',
@@ -911,6 +912,7 @@ ${official('صفحة PGWP الرسمية', 'https://www.canada.ca/en/immigration
 
 لا تدفع مقابل وعد بالقبول، ولا تسلّم حسابك أو كلمة مرورك لوسيط. للمقارنة بين الدول والميزانيات، راجع ${internal('scholarships-malaysia-singapore', 'ماليزيا وسنغافورة')} و${internal('scholarships-azerbaijan-kazakhstan', 'آسيا الوسطى')}.`,
   },
+  */
 ];
 
 export function getArticleBySlug(slug: string | undefined) {
