@@ -41,8 +41,8 @@ export default function About() {
               </p>
               <p>
                 {isAr
-                  ? 'نجمع في مكان واحد أكثر من 50 فرصة دراسية وهجرة في 10 دولة، ونُقدّم محتوى عربياً متخصصاً يُساعدك في اتخاذ أفضل القرارات.'
-                  : 'We aggregate over 50 study and migration opportunities across 10 countries, providing specialized Arabic content to help you make the best decisions.'}
+                  ? 'نجمع في مكان واحد أكثر من 17 فرصة دراسية وهجرة في 10 دولة، ونُقدّم محتوى عربياً متخصصاً يُساعدك في اتخاذ أفضل القرارات.'
+                  : 'We aggregate over 17 study and migration opportunities across 10 countries, providing specialized Arabic content to help you make the best decisions.'}
               </p>
             </CardContent>
           </Card>
@@ -57,7 +57,7 @@ export default function About() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {[
               { icon: Globe, ar: '10 دولة', en: '10 Countries', desc_ar: 'فرص دراسية وهجرة في كل دول العالم', desc_en: 'Study & migration opportunities worldwide' },
-              { icon: FileText, ar: '+50 فرصة', en: '50+ Opportunities', desc_ar: 'منح دراسية وبرامج هجرة متنوعة', desc_en: 'Diverse scholarships and migration programs' },
+              { icon: FileText, ar: '+17 فرصة', en: '17+ Opportunities', desc_ar: 'منح دراسية وبرامج هجرة متنوعة', desc_en: 'Diverse scholarships and migration programs' },
                          { icon: BookOpen, ar: '30 مقالاً', en: '30 Articles', desc_ar: 'محتوى متخصص عن المنح والدراسة', desc_en: 'Expert content on scholarships & study' },
       { icon: Users, ar: 'مجتمع داعم', en: 'Supportive Community', desc_ar: 'مستعدون دائماً لمساعدتك في رحلتك', desc_en: 'Always ready to help you on your journey' },
       
