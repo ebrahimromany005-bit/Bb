@@ -1,15 +1,42 @@
+export type ArticleLang = "ar" | "en";
+
+export type ArticleTranslation = {
+  lang: ArticleLang;
+  dir: "rtl" | "ltr";
+  region: string;
+  title: string;
+  summary: string;
+  tags: string[];
+  coverImageAlt?: string;
+  content: string;
+};
+
 export type Article = {
   id: string;
   slug: string;
-  title: string;
-  summary: string;
-  content: string;
-  category: 'europe' | 'americas' | 'asia';
-  region: string;
+  category: string;
   publishedAt: string;
+  lastReviewedAt?: string;
   readTime: number;
-  tags: string[];
+  coverImage?: string;
+  defaultLang: ArticleLang;
+  author?: {
+    slug: string;
+    name: {
+      ar: string;
+      en: string;
+    };
+    bio: {
+      ar: string;
+      en: string;
+    };
+  };
+  translations: {
+    ar: ArticleTranslation;
+    en: ArticleTranslation;
+  };
 };
+
 
 const official = (label: string, url: string) =>
   `<a href="${url}" target="_blank" rel="noopener noreferrer">${label}</a>`;
