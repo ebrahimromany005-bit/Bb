@@ -6,30 +6,42 @@ import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Input } from '@/components/ui/input';
 import { Button } from '@/components/ui/button';
-import { Search, BookOpen, Clock, Globe, GraduationCap, Plane } from 'lucide-react';
+import { Search, BookOpen, Clock, Globe, GraduationCap, Plane, Compass } from 'lucide-react';
 
 const CATEGORY_LABELS = {
   europe: { ar: 'أوروبا', en: 'Europe', icon: Globe, color: 'bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-300' },
   americas: { ar: 'أمريكا وأوقيانوسيا', en: 'Americas & Oceania', icon: GraduationCap, color: 'bg-emerald-100 text-emerald-700 dark:bg-emerald-900/30 dark:text-emerald-300' },
   asia: { ar: 'آسيا', en: 'Asia', icon: Plane, color: 'bg-amber-100 text-amber-700 dark:bg-amber-900/30 dark:text-amber-300' },
+  guide: { ar: 'أدلة وتخطيط', en: 'Guides & Planning', icon: Compass, color: 'bg-purple-100 text-purple-700 dark:bg-purple-900/30 dark:text-purple-300' },
 } as const;
+
+type CategoryFilter = 'all' | keyof typeof CATEGORY_LABELS;
 
 export default function Blog() {
   const { lang } = useLang();
-  const isAr = lang === 'ar';
+  const activeLang: 'ar' | 'en' = lang === 'en' ? 'en' : 'ar';
+  const isAr = activeLang === 'ar';
+
   const [q, setQ] = useState('');
-  const [cat, setCat] = useState<'all' | 'europe' | 'americas' | 'asia'>('all');
+  const [cat, setCat] = useState<CategoryFilter>('all');
 
   const filtered = useMemo(() => {
-    return articles.filter(a => {
+    const query = q.trim().toLowerCase();
+
+    return articles.filter((a) => {
       const matchCat = cat === 'all' || a.category === cat;
-      const matchQ = !q.trim() ||
-        a.title.includes(q) ||
-        a.summary.includes(q) ||
-        a.tags.some(t => t.includes(q));
-      return matchCat && matchQ;
+      if (!matchCat) return false;
+
+      if (!query) return true;
+
+      const tr = a.translations[activeLang] || a.translations[a.defaultLang];
+      const matchTitle = tr.title.toLowerCase().includes(query);
+      const matchSummary = tr.summary.toLowerCase().includes(query);
+      const matchTags = tr.tags.some((t) => t.toLowerCase().includes(query));
+
+      return matchTitle || matchSummary || matchTags;
     });
-  }, [q, cat]);
+  }, [q, cat, activeLang]);
 
   return (
     <div className="min-h-screen">
@@ -38,15 +50,15 @@ export default function Blog() {
         <div className="container mx-auto px-4 max-w-5xl text-center">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/20 text-sm font-medium mb-4">
             <BookOpen className="h-4 w-4" />
-            {isAr ? '30 مقالاً موثوقاً' : '30 Trusted Articles'}
+            {isAr ? 'مقالات موثوقة' : 'Trusted Articles'}
           </div>
           <h1 className="text-4xl md:text-5xl font-extrabold mb-4">
             {isAr ? 'مقالات المنح والدراسة' : 'Scholarship & Study Articles'}
           </h1>
           <p className="text-base md:text-lg opacity-90 max-w-2xl mx-auto">
             {isAr
-              ? 'أكثر من 30 مقالاً متخصصاً عن المنح الدراسية في أوروبا وأمريكا وكندا وأستراليا وآسيا'
-              : 'Over 30 expert articles on scholarships in Europe, Americas, and Asia'}
+              ? 'أدلة ومقالات عملية عن المنح الدراسية، التخطيط للتقديم، ومسارات الدراسة والهجرة'
+              : 'Practical guides and articles on scholarships, application planning, and study/migration pathways'}
           </p>
         </div>
       </section>
@@ -58,14 +70,17 @@ export default function Blog() {
             <Search className="absolute top-1/2 -translate-y-1/2 ms-3 h-4 w-4 text-muted-foreground" />
             <Input
               value={q}
-              onChange={e => setQ(e.target.value)}
+              onChange={(e) => setQ(e.target.value)}
               placeholder={isAr ? 'ابحث في المقالات...' : 'Search articles...'}
               className="ps-10"
             />
           </div>
           <div className="flex gap-2 flex-wrap">
-            {(['all', 'europe', 'americas', 'asia'] as const).map(c => {
+            {(['all', 'europe', 'americas', 'asia', 'guide'] as const).map((c) => {
               const active = cat === c;
+              const count =
+                c === 'all' ? articles.length : articles.filter((a) => a.category === c).length;
+
               return (
                 <Button
                   key={c}
@@ -75,10 +90,12 @@ export default function Blog() {
                   className={active ? 'bg-primary text-primary-foreground' : ''}
                 >
                   {c === 'all'
-                    ? isAr ? `الكل (${articles.length})` : `All (${articles.length})`
+                    ? isAr
+                      ? `الكل (${count})`
+                      : `All (${count})`
                     : isAr
-                      ? `${CATEGORY_LABELS[c].ar} (${articles.filter(a => a.category === c).length})`
-                      : `${CATEGORY_LABELS[c].en} (${articles.filter(a => a.category === c).length})`}
+                    ? `${CATEGORY_LABELS[c].ar} (${count})`
+                    : `${CATEGORY_LABELS[c].en} (${count})`}
                 </Button>
               );
             })}
@@ -87,15 +104,16 @@ export default function Blog() {
 
         {/* Count */}
         <p className="text-sm text-muted-foreground mb-6">
-          {isAr
-            ? `عرض ${filtered.length} مقال`
-            : `Showing ${filtered.length} articles`}
+          {isAr ? `عرض ${filtered.length} مقال` : `Showing ${filtered.length} articles`}
         </p>
 
         {/* Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-          {filtered.map(article => {
-            const catInfo = CATEGORY_LABELS[article.category];
+          {filtered.map((article) => {
+            const tr = article.translations[activeLang] || article.translations[article.defaultLang];
+            const catInfo =
+              CATEGORY_LABELS[article.category as keyof typeof CATEGORY_LABELS] || CATEGORY_LABELS.guide;
+
             return (
               <Link key={article.id} href={`/blog/${article.slug}`}>
                 <Card className="h-full hover:shadow-lg hover:border-primary/40 transition-all cursor-pointer group">
@@ -109,14 +127,17 @@ export default function Blog() {
                         {article.readTime} {isAr ? 'د' : 'min'}
                       </span>
                     </div>
+
                     <h3 className="font-bold text-base mb-2 leading-relaxed group-hover:text-primary transition-colors line-clamp-2">
-                      {article.title}
+                      {tr.title}
                     </h3>
+
                     <p className="text-sm text-muted-foreground leading-relaxed mb-3 line-clamp-3 flex-1">
-                      {article.summary}
+                      {tr.summary}
                     </p>
+
                     <div className="flex flex-wrap gap-1 mt-auto">
-                      {article.tags.slice(0, 3).map(t => (
+                      {tr.tags.slice(0, 3).map((t) => (
                         <Badge key={t} variant="outline" className="text-[10px] px-1.5">
                           {t}
                         </Badge>
@@ -139,3 +160,4 @@ export default function Blog() {
     </div>
   );
 }
+
