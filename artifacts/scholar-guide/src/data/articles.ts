@@ -49,6 +49,916 @@ const reviewNote =
   `المنح والمواعيد وشروط التأشيرات تتغير حسب الدورة والجنسية والجامعة؛ اعتمد دائماً على الإعلان الحالي في الرابط الرسمي قبل اتخاذ قرار أو دفع رسوم.`;
 
 export const articles: Article[] = [
+  {
+  id: "3",
+  slug: "prepare-scholarship-12-months",
+  category: "guide",
+  publishedAt: "2026-12-10",
+  lastReviewedAt: "2026-12-10",
+  readTime: 14,
+  coverImage: "/images/prepare-scholarship-12-months-cover.webp",
+  defaultLang: "ar",
+  author: {
+    slug: "romany-ibrahim-aziz",
+    name: {
+      ar: "روماني إبراهيم عزيز",
+      en: "Romany Ibrahim Aziz"
+    },
+    bio: {
+      ar: "مطوّر مواقع مهتم بالبرمجة والسفر. أكتب عن الدراسة في الخارج والمنح الدراسية من واقع بحث مستمر في المصادر الرسمية، وأحدّث المحتوى كلما تغيرت الشروط.",
+      en: "Web developer passionate about programming and travel. I write about studying abroad and scholarships based on ongoing research into official sources, and I update my articles whenever requirements change."
+    }
+  },
+  translations: {
+    ar: {
+      lang: "ar",
+      dir: "rtl",
+      region: "عام",
+      title: "كيف تستعد للحصول على منحة دراسية؟ دليل عملي للتحضير خلال 12 شهرًا من البداية",
+      summary:
+        "الحصول على منحة دراسية يحتاج إلى تخطيط مبكر وملف متكامل، وليس مجرد إرسال طلب عند فتح باب التقديم. تعرّف على خطة عملية لمدة 12 شهرًا تساعدك على تحديد التخصص والدولة، وتطوير اللغة، وتجهيز المستندات، والبحث عن فرص التمويل المناسبة، ومراجعة طلبك قبل إرساله.",
+      tags: [
+        "المنح الدراسية",
+        "التقديم على المنح",
+        "الاستعداد للدراسة بالخارج",
+        "خطاب الدافع",
+        "السيرة الذاتية الأكاديمية",
+        "الدراسة في الخارج"
+      ],
+      coverImageAlt: "طالب يخطط للتقديم على منحة دراسية بالخارج باستخدام جدول زمني وجواز سفر",
+      content: `## كيف تستعد للتقديم على منحة دراسية خلال 12 شهرًا؟
+
+الحصول على فرصة للدراسة في الخارج بتمويل من جهة تعليمية أو مؤسسة دولية هدف يسعى إليه كثير من الطلاب. لكن الوصول إلى هذه الفرصة لا يبدأ عند فتح استمارة التقديم، بل قبل ذلك بوقت كافٍ.
+
+قد يجد طالبان المنحة نفسها ويتقدمان إليها، لكن أحدهما يمتلك مستندات منظمة، ومستوى لغوي مناسبًا، وخطة أكاديمية واضحة، بينما لم يبدأ الآخر في تجهيز ملفه إلا قبل انتهاء الموعد بفترة قصيرة. هنا يظهر الفرق بين الاستعداد المبكر والتقديم العشوائي.
+
+لا توجد خطة واحدة تضمن قبول جميع المتقدمين، لأن لجان الاختيار تقيّم عوامل مختلفة بحسب البرنامج والمرحلة الدراسية والتخصص. ومع ذلك، يمكن أن يساعدك التخطيط لمدة عام على تحسين جاهزيتك وتقليل الأخطاء التي يمكن تجنبها.
+
+في هذا الدليل ستتعرف على مراحل التحضير، بداية من تحديد هدفك الدراسي، مرورًا بتطوير مهاراتك وإعداد أوراقك، وحتى إرسال طلب متكامل ومتابعة النتيجة.
+
+![خطة زمنية من 12 شهرًا للتقديم على منحة دراسية](/images/scholarship-12-months-plan.webp)
+
+كتبه: **روماني إبراهيم عزيز** | آخر مراجعة: 10 ديسمبر 2026
+
+## 1. تعرف على أشكال التمويل الدراسي قبل البحث عن الفرص
+
+مصطلح المنحة الدراسية يشمل أكثر من صورة للتمويل. ومن الضروري معرفة الفروق بينها حتى تستطيع حساب التكاليف التي ستتحملها بنفسك.
+
+### المنح ذات التمويل الكامل
+
+تقدم هذه البرامج دعمًا ماليًا واسعًا لتقليل الأعباء المرتبطة بالدراسة. وقد يشمل التمويل الرسوم الجامعية وبدل المعيشة والتأمين الصحي أو السكن وتكاليف السفر، بحسب البرنامج وشروطه.
+
+من الأمثلة التي يمكن البحث فيها:
+- Türkiye Scholarships في تركيا.
+- بعض برامج DAAD في ألمانيا.
+- Stipendium Hungaricum في المجر.
+
+لا تفترض أن جميع البرامج المذكورة تقدم المزايا نفسها لكل التخصصات والدرجات العلمية. راجع تفاصيل التمويل الخاصة بالبرنامج الذي تنوي التقديم إليه.
+
+### المنح الجزئية
+
+تتحمل الجهة المانحة جزءًا من تكلفة الدراسة أو المعيشة، بينما يتحمل الطالب بقية النفقات.
+
+قد يكون الدعم في صورة:
+- تخفيض جزء من الرسوم الجامعية.
+- مبلغ مالي للمساعدة في المصروفات.
+- مساهمة في تكاليف السكن أو بعض الخدمات التعليمية.
+
+قبل قبول هذا النوع من التمويل، احسب المصروفات المتبقية وتأكد من قدرتك على تغطيتها.
+
+### الإعفاءات والتخفيضات الجامعية
+
+بعض الجامعات تقدم تخفيضًا كليًا أو جزئيًا على الرسوم الدراسية للطلاب الذين يستوفون شروطًا معينة.
+
+وهنا يجب الانتباه إلى أن الإعفاء من الرسوم لا يعني بالضرورة الحصول على مصروف شهري أو سكن مجاني أو تغطية تكاليف السفر.
+
+### مثال على اختلاف المزايا
+
+برنامج Deutschlandstipendium في ألمانيا يقدم دعمًا ماليًا بقيمة 300 يورو شهريًا للطلاب المستفيدين، لكنه ليس بديلًا عن منحة تغطي جميع نفقات الدراسة والمعيشة.
+
+المصدر الرسمي:
+https://www.deutschlandstipendium.de/
+
+**نصيحة مهمة:** لا تقارن المنح بناءً على وصفها الإعلاني فقط. أنشئ حسابًا واضحًا للتكاليف التي تغطيها الجهة المانحة والتكاليف التي ستحتاج إلى توفيرها بنفسك.
+
+## 2. خطة التحضير لمدة 12 شهرًا
+
+يمكنك استخدام الجدول التالي كنقطة بداية. المدة ليست شرطًا ثابتًا، وقد تحتاج إلى تعديل ترتيب بعض المهام حسب مواعيد التقديم ومستواك الحالي.
+
+### الشهر الأول: تحديد التخصص والهدف الدراسي
+
+ابدأ بتحديد المجال الذي ترغب في دراسته، ثم ابحث عن الدول والجامعات التي تقدم برامج مناسبة له.
+
+لا تجعل شهرة الدولة هي العامل الوحيد في الاختيار. قد تكون هناك جامعة أقل شهرة لكنها تقدم برنامجًا مناسبًا لأهدافك الأكاديمية، أو منحة تتوافق بصورة أفضل مع مؤهلاتك.
+
+اكتب إجابات واضحة عن الأسئلة التالية:
+
+1. ما التخصص الذي أريد دراسته؟ وهل يرتبط بمؤهلاتي السابقة؟
+2. هل أبحث عن بكالوريوس أم ماجستير أم دكتوراه؟
+3. هل أستطيع الدراسة باللغة الإنجليزية أم أحتاج إلى تعلم لغة أخرى؟
+4. ما المبلغ الذي يمكنني توفيره إذا لم تغطِّ المنحة جميع النفقات؟
+5. ما الدول التي تسمح لي شروطها الأكاديمية بالتقديم؟
+
+في نهاية هذا الشهر، حاول الوصول إلى نتيجة محددة تشمل تخصصًا أساسيًا، وثلاث دول محتملة، والمرحلة الدراسية التي تستهدفها.
+
+### الشهر الثاني: تقييم مستواك اللغوي
+
+اللغة من العناصر المهمة في كثير من برامج الدراسة الدولية، خصوصًا البرامج التي تُدرّس باللغة الإنجليزية.
+
+لكن لا يوجد مستوى لغوي موحد لجميع المنح. فقد تطلب جامعة مستوى B2، بينما تشترط جامعة أخرى مستوى أعلى، أو تقبل مستندًا بديلًا لإثبات كفاءة اللغة.
+
+ابدأ بتحديد مستواك الحالي باستخدام اختبار تحديد مستوى مناسب، ثم حدد المهارات التي تحتاج إلى تطويرها.
+
+ركز على أربعة جوانب:
+
+- Reading: فهم النصوص والمقالات.
+- Listening: متابعة المحاضرات والمحادثات.
+- Writing: كتابة فقرات وتقارير أكاديمية.
+- Speaking: التعبير عن أفكارك بوضوح.
+
+### كيف تفهم مستوى B2؟
+
+مستوى B2 وفق الإطار الأوروبي المرجعي للغات CEFR يعني أنك تستطيع التعامل مع موضوعات متنوعة وفهم الأفكار الرئيسية للنصوص المعقدة نسبيًا، والتواصل بصورة مستقلة في مواقف دراسية واجتماعية كثيرة.
+
+للمساعدة في فهم درجات الاختبارات، إليك بعض المقارنات الإرشادية:
+
+| الاختبار | المقابل التقريبي لـ B2 |
+|---|---|
+| IELTS Academic | 5.5 إلى 6.5 |
+| TOEFL iBT الجديد | 4 إلى 4.5 على مقياس 1–6 |
+
+![مقارنة تقريبية بين مستوى B2 ودرجات IELTS وTOEFL](/images/b2-ielts-toefl.webp)
+
+مهم: هذه المقارنات ليست ضمانًا للقبول أو بديلًا عن شروط الجامعة. كما أن نظام TOEFL iBT تغير للامتحانات التي تُجرى اعتبارًا من 21 يناير 2026، لذلك يجب الانتباه إلى تاريخ الاختبار عند مقارنة النتائج القديمة بالجديدة.
+
+المصادر:
+https://ielts.org/news-and-insights/everything-you-need-to-know-about-ielts-and-the-cefr
+
+https://www.ets.org/toefl/institutions/ibt/score-scale-update.html
+
+إذا كانت الدراسة بلغة أخرى، مثل الألمانية أو الفرنسية أو التركية، أضف اللغة المطلوبة إلى خطتك منذ البداية، وحدد المستوى الذي تطلبه الجامعة المستهدفة.
+
+### الشهر الثالث: بناء السيرة الذاتية الأكاديمية
+
+السيرة الذاتية CV وسيلة لعرض خلفيتك التعليمية وخبراتك وأنشطتك ومهاراتك بصورة منظمة.
+
+بالنسبة للمتقدم إلى منحة دراسية، من المفيد أن تعكس السيرة الذاتية مدى ارتباط أنشطته السابقة بالمجال الذي يريد دراسته.
+
+يمكن أن تتضمن:
+
+- الاسم وبيانات التواصل الأساسية.
+- المؤهل الدراسي والمؤسسة التعليمية.
+- الدرجات الأكاديمية عند طلبها أو عندما تكون ذات صلة.
+- الدورات والشهادات التدريبية.
+- المشاريع الدراسية أو العملية.
+- الأنشطة التطوعية والمشاركة المجتمعية.
+- المهارات التقنية واللغوية.
+- الأبحاث والمنشورات إن وجدت.
+
+لا تضف خبرة أو شهادة لم تحصل عليها، ولا تكتب مستوى لغويًا لا تستطيع إثباته.
+
+إذا لم تكن لديك خبرات كثيرة، يمكنك البدء بمشروع صغير مرتبط بتخصصك، أو المشاركة في نشاط تطوعي، أو تعلم مهارة مفيدة وتوثيق نتائجها.
+
+ومن الأفضل إعداد نسخة أساسية من السيرة الذاتية، ثم تعديل ترتيب المعلومات وإبراز الخبرات المناسبة لكل فرصة تتقدم إليها.
+
+لمزيد من التفاصيل، اقرأ [دليل كتابة السيرة الذاتية الأكاديمية للمنح](/articles/academic-cv-guide).
+
+### الشهر الرابع: البحث المنظم عن المنح المناسبة
+
+بعد تحديد هدفك الدراسي ومعرفة متطلباتك الأساسية، ابدأ في بناء قائمة بالبرامج التي يمكنك التقديم إليها.
+
+لا تعتمد على منشورات التواصل الاجتماعي وحدها، ولا تعتبر ظهور اسم منحة في محرك البحث دليلًا على أن باب التقديم مفتوح حاليًا.
+
+ابدأ بالمصادر الرسمية:
+
+1. قاعدة بيانات DAAD للبحث عن برامج التمويل في ألمانيا.
+2. الموقع الرسمي لـ Türkiye Scholarships.
+3. منصة Stipendium Hungaricum.
+4. مواقع الجامعات نفسها، خصوصًا صفحات التمويل والمنح الدولية.
+
+روابط البحث:
+
+https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/
+
+https://www.turkiyeburslari.gov.tr/
+
+https://stipendiumhungaricum.hu/
+
+### كيف تعرف أن المنحة مناسبة لك؟
+
+افحص المعلومات التالية قبل إضافة أي فرصة إلى قائمتك:
+
+- الدول والجنسيات التي يسمح لها بالتقديم.
+- المرحلة الدراسية المتاحة.
+- التخصصات والبرامج المقبولة.
+- الحد الأدنى للمؤهل أو المعدل الأكاديمي.
+- شروط العمر إن وجدت.
+- متطلبات اللغة.
+- المستندات المطلوبة.
+- تفاصيل التمويل.
+- تاريخ بداية ونهاية التقديم.
+- طريقة إرسال الطلب.
+
+### أنشئ جدولًا لمقارنة الفرص
+
+| اسم البرنامج | الدولة | الدرجة | التمويل | الموعد النهائي |
+|---|---|---|---|---|
+| البرنامج الأول | ألمانيا | ماجستير | يُراجع رسميًا | يُحدد حسب الدورة |
+| البرنامج الثاني | تركيا | حسب البرنامج | يُراجع رسميًا | يُحدد حسب الدورة |
+| البرنامج الثالث | المجر | حسب البرنامج | يُراجع رسميًا | يُحدد حسب الدورة |
+
+هذا الجدول مجرد نموذج لتنظيم بحثك، وليس إعلانًا عن فتح التقديم لهذه البرامج.
+
+**قاعدة عملية:** احتفظ بقائمة مختصرة من الفرص التي تستوفي شروطها بالفعل، بدلًا من جمع عشرات الروابط التي لا تناسب مؤهلاتك.
+
+### الشهر الخامس: تجهيز خطاب الدافع
+
+خطاب الدافع Motivation Letter من المستندات التي تطلبها بعض الجامعات والجهات المانحة، ويهدف إلى توضيح أسباب اختيارك للبرنامج ومدى استعدادك له.
+
+لا تتعامل معه باعتباره نصًا إنشائيًا مليئًا بالعبارات العامة. يجب أن يشرح علاقتك الحقيقية بالتخصص والهدف الذي تريد تحقيقه من الدراسة.
+
+يمكن تنظيمه حول المحاور التالية:
+
+1. خلفيتك التعليمية واهتماماتك.
+2. السبب الذي دفعك لاختيار هذا المجال.
+3. علاقتك بالبرنامج والجامعة.
+4. المهارات أو التجارب التي تدعم طلبك.
+5. الأهداف التي تريد تحقيقها بعد الدراسة.
+
+قبل كتابة الخطاب، اقرأ وصف البرنامج الدراسي ومقرراته وشروطه، ثم وضح كيف يتوافق مع خطتك.
+
+تجنب نسخ خطابات جاهزة من الإنترنت أو استخدام قصص وتجارب لا تخصك. يجب أن يعكس الخطاب تجربتك الحقيقية وأن يلتزم بعدد الكلمات والتعليمات التي تحددها الجهة المستقبلة.
+
+لتفاصيل أكثر، اقرأ [دليل كتابة خطاب الدافع](/articles/motivation-letter-guide).
+
+### الشهر السادس: الحصول على خطابات التوصية
+
+قد تطلب بعض المنح خطابات توصية من أساتذة جامعيين أو مشرفين أكاديميين أو أشخاص عملت معهم في سياق مهني أو بحثي.
+
+ابدأ بالتواصل مع الأشخاص المناسبين مبكرًا، ويفضل اختيار شخص يعرف مستواك وأعمالك ويمكنه تقديم تقييم واقعي عنك.
+
+عند طلب خطاب التوصية:
+
+- وضح البرنامج الذي تنوي التقديم إليه.
+- أرسل سيرتك الذاتية ومعلوماتك الأكاديمية.
+- شارك الموعد النهائي وطريقة إرسال الخطاب.
+- أعطِ الموصي وقتًا كافيًا لإعداده.
+
+ليس من الضروري أن تكون جميع خطابات التوصية من أساتذة مشهورين. الأهم أن يكون الشخص مؤهلًا للتحدث عن قدراتك وأن يتوافق دوره مع متطلبات المنحة.
+
+### الشهر السابع: مراجعة الشهادات والمستندات الأكاديمية
+
+ابدأ بجمع المستندات التي قد تحتاج إليها، مثل:
+
+- شهادة التخرج أو إثبات القيد.
+- كشف الدرجات.
+- شهادة الثانوية العامة إذا كانت مطلوبة.
+- شهادات الدورات والتدريب.
+- مستندات الخبرة أو النشاط التطوعي عند طلبها.
+
+إذا كانت المستندات بلغة مختلفة عن اللغة المقبولة لدى الجامعة، تحقق من قواعد الترجمة والتصديق قبل دفع أي رسوم.
+
+بعض المؤسسات تقبل ترجمة معينة، بينما تشترط مؤسسات أخرى ترجمة معتمدة أو تصديقًا إضافيًا.
+
+لا تفترض أن جميع المستندات تحتاج إلى الإجراءات نفسها؛ ارجع إلى تعليمات الجهة المستقبلة لكل وثيقة.
+
+### الشهر الثامن: تجهيز جواز السفر والوثائق الإضافية
+
+راجع صلاحية جواز سفرك، وتأكد من أن بياناته تتوافق مع المعلومات المكتوبة في مستنداتك.
+
+قد تحتاج بعض البرامج أيضًا إلى:
+- صورة شخصية بالمواصفات المحددة.
+- شهادة صحية.
+- نموذج بيانات إضافي.
+- مستندات تثبت النشاط البحثي أو المهني.
+- إثباتات مالية في بعض أنواع التمويل.
+
+لا تستخرج مستندات مكلفة لمجرد احتمال طلبها. افحص قائمة المتطلبات الرسمية أولًا، وحدد ما تحتاج إليه فعلًا.
+
+### الشهر التاسع: مطابقة ملفك مع شروط كل برنامج
+
+في هذه المرحلة، يجب أن تكون لديك صورة واضحة عن البرامج التي تستهدفها والمستندات التي جهزتها.
+
+أنشئ ملفًا منفصلًا لكل منحة، ثم قارن متطلباتها بما تملكه.
+
+استخدم هذه الأسئلة:
+
+- هل أستوفي شرط الجنسية؟
+- هل مؤهلي يسمح بالتقديم؟
+- هل تخصصي متاح؟
+- هل لدي إثبات اللغة المقبول؟
+- هل جميع المستندات المطلوبة متوفرة؟
+- هل هناك نموذج أو اختبار إضافي؟
+- هل أستطيع الالتزام بالموعد النهائي؟
+
+إذا وجدت شرطًا لا تستوفيه، فلا تحاول تجاوزه بمعلومات غير صحيحة. ابحث عن برنامج آخر أو تحقق من وجود استثناء رسمي معلن.
+
+### الشهر العاشر: التدريب على المقابلات والاختبارات
+
+بعض المنح تتضمن مقابلة شخصية أو اختبارًا إضافيًا، بينما تكتفي برامج أخرى بتقييم الطلب والمستندات.
+
+إذا كانت الفرصة التي تستهدفها تتطلب مقابلة، ابدأ التدريب على شرح أفكارك وخلفيتك وأهدافك الدراسية.
+
+من الأسئلة التي يمكنك التدرب عليها:
+
+1. لماذا اخترت هذا التخصص؟
+2. ما الذي جذبك إلى الجامعة أو البرنامج؟
+3. ما المهارات التي اكتسبتها من دراستك السابقة؟
+4. ما خطتك بعد إكمال الدراسة؟
+5. كيف تتعامل مع التحديات الأكاديمية؟
+
+لا تحفظ إجابات جاهزة وتكررها حرفيًا. افهم الأسئلة وتدرب على تقديم إجابات واضحة تستند إلى تجاربك الحقيقية.
+
+### الشهر الحادي عشر: التدقيق النهائي للطلبات
+
+قبل الإرسال، راجع كل ملف بصورة مستقلة.
+
+تأكد من:
+- صحة الاسم وتطابقه مع جواز السفر.
+- وضوح المستندات وعدم وجود صفحات ناقصة.
+- صحة التواريخ والبيانات الأكاديمية.
+- الالتزام بتنسيقات الملفات المطلوبة.
+- استيفاء عدد الكلمات في خطاب الدافع.
+- وجود جميع المرفقات الإلزامية.
+- استخدام روابط التواصل الصحيحة.
+
+احتفظ بنسخة من كل مستند، وسجل بيانات الدخول إلى بوابات التقديم بطريقة آمنة.
+
+### الشهر الثاني عشر: إرسال الطلب ومتابعة النتيجة
+
+إذا كان موعد التقديم قد بدأ، أرسل طلبك بعد الانتهاء من مراجعته، ولا تؤجل الإرسال إلى الساعات الأخيرة.
+
+بعد الإرسال:
+
+- احتفظ برقم الطلب أو رسالة التأكيد.
+- تابع بريدك الإلكتروني بانتظام.
+- راجع حسابك في بوابة التقديم.
+- استجب لأي طلب رسمي لاستكمال المستندات.
+- تابع مواعيد المقابلات أو النتائج إن كانت معلنة.
+
+وتذكر أن إرسال الطلب لا يعني القبول، وأن بعض البرامج تستغرق وقتًا طويلًا في التقييم.
+
+استمر في تطوير مهاراتك والبحث عن فرص أخرى مناسبة بدلًا من تعليق جميع خططك على طلب واحد.
+
+## 3. كيف تقوي ملفك إذا لم تكن لديك خبرات كثيرة؟
+
+عدم امتلاك خبرة وظيفية طويلة لا يعني بالضرورة أن ملفك ضعيف. تختلف طبيعة الأنشطة التي يمكن أن تدعم طلبك حسب المرحلة الدراسية والتخصص.
+
+يمكنك العمل على بناء سجل حقيقي من الأنشطة، مثل:
+
+**المشاريع الأكاديمية:** نفذ مشروعًا مرتبطًا بدراستك، ووثق هدفه ومساهمتك والنتيجة التي وصلت إليها.
+
+**التعلم المستقل:** أكمل دورة تدريبية موثوقة في مجال مرتبط بالتخصص، واحتفظ بالشهادة أو المشروع التطبيقي إن توفر.
+
+**التطوع:** شارك في نشاط مجتمعي حقيقي، وتعلم مهارات التنظيم والعمل الجماعي وتحمل المسؤولية.
+
+**البحث العلمي:** إذا كنت تستهدف الدراسات العليا، تعرف على أساليب البحث العلمي وشارك في أعمال بحثية مناسبة لمستواك إذا أتيحت لك الفرصة.
+
+**المهارات الرقمية:** تعلم الأدوات التي يحتاج إليها تخصصك، مثل برامج التحليل أو التصميم أو البرمجة أو إدارة البيانات.
+
+لا تجمع الأنشطة بهدف زيادة عدد السطور في سيرتك الذاتية فقط. اختر ما يرتبط بأهدافك، وكن مستعدًا لشرح ما تعلمته وما قمت به بنفسك.
+
+## 4. أخطاء قد تضعف طلب المنحة
+
+### التقديم دون قراءة شروط الأهلية
+
+قد يكون البرنامج ممولًا بصورة ممتازة، لكنه لا يقبل المرحلة الدراسية أو الجنسية أو التخصص الذي تتقدم به. التحقق من الأهلية يجب أن يسبق تجهيز الطلب.
+
+### استخدام خطاب دافع واحد لجميع الجامعات
+
+كل برنامج له أهداف ومحتوى أكاديمي مختلف. الخطاب العام الذي لا يوضح سبب اختيار البرنامج قد لا يقدم للجنة صورة كافية عن ملاءمتك.
+
+### المبالغة في الخبرات والمهارات
+
+كتابة مهارات لا تمتلكها أو إضافة أنشطة لم تشارك فيها قد تسبب مشكلات أثناء التقييم أو التحقق من المستندات.
+
+### إهمال التفاصيل الصغيرة
+
+اختلاف الاسم بين المستندات، أو رفع ملف غير واضح، أو تجاهل نموذج إلزامي، كلها أمور يمكن تجنبها بالمراجعة المنظمة.
+
+### الاعتماد على مصدر غير رسمي
+
+قد تنشر مواقع التواصل مواعيد قديمة أو شروطًا لا تخص الدورة الحالية. استخدم الإعلانات الرسمية للتأكد من كل معلومة قبل التقديم.
+
+## 5. ماذا تفعل إذا رُفض طلبك؟
+
+عدم الحصول على المنحة لا يعني أن جميع الفرص انتهت. لكن من المهم التعامل مع النتيجة باعتبارها فرصة لمراجعة ملفك.
+
+ابدأ بالخطوات التالية:
+
+1. اقرأ رسالة الرفض بعناية، وابحث عن أي ملاحظات أو أسباب معلنة.
+2. إذا كانت الجهة توفر ملاحظات للمتقدمين، استفد منها في تحديد نقاط التحسين.
+3. راجع مستوى اللغة والنتائج الأكاديمية ومدى توافق خطاب الدافع مع البرنامج.
+4. طوّر المهارات أو الخبرات التي تحتاج إلى دعم.
+5. راجع شروط الدورة التالية، وتأكد من أن البرنامج ما زال مناسبًا لمؤهلاتك.
+6. ابحث عن فرص أخرى في جامعات أو دول مختلفة.
+
+لا تفترض أن كل رفض سببه ضعف شخصي في قدراتك؛ فقد تكون المنافسة مرتفعة أو عدد المقاعد محدودًا أو توجد عوامل تقييم لا توفر الجهة تفاصيلها.
+
+كذلك لا ترسل طلب استئناف إلا إذا كانت قواعد البرنامج تسمح بذلك أو كان هناك خطأ إجرائي يستحق المراجعة.
+
+## 6. قائمة مراجعة استعدادك للمنحة
+
+استخدم القائمة التالية لتعرف ما أنجزته وما زال يحتاج إلى عمل.
+
+### تحديد الهدف
+- تحديد التخصص والمرحلة الدراسية.
+- اختيار الدول والجامعات المحتملة.
+- معرفة الميزانية المتاحة.
+- تحديد البرامج التي تتوافق مع مؤهلاتك.
+
+### اللغة والتطوير
+- معرفة مستواك الحالي في اللغة.
+- إعداد خطة منتظمة للتعلم.
+- تحديد الاختبار المقبول لدى الجامعة.
+- تطوير المهارات المرتبطة بالتخصص.
+
+### المستندات
+- إعداد السيرة الذاتية.
+- تجهيز خطاب الدافع.
+- التواصل مع الموصين.
+- جمع الشهادات وكشوف الدرجات.
+- مراجعة متطلبات الترجمة والتصديق.
+- مراجعة صلاحية جواز السفر.
+
+### التقديم
+- مراجعة شروط كل منحة.
+- التأكد من المواعيد النهائية.
+- تجهيز النماذج والمرفقات.
+- مراجعة البيانات قبل الإرسال.
+- حفظ إثبات التقديم ومتابعة البريد الإلكتروني.
+
+هذه القائمة أداة لتنظيم التحضير وليست نموذج تقييم رسميًا أو مؤشرًا على احتمالية القبول.
+
+## 7. من أين تبدأ البحث عن المنح الموثوقة؟
+
+يمكنك استخدام المواقع التالية للوصول إلى معلومات البرامج وفرص التمويل من مصادرها الأصلية:
+
+**ألمانيا – DAAD**
+قاعدة بيانات للبحث عن برامج المنح والتمويل، مع ضرورة مراجعة شروط كل برنامج بصورة مستقلة.
+https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/
+
+**تركيا – Türkiye Scholarships**
+الموقع الرسمي لبرامج المنح الحكومية التركية ومعلومات التقديم.
+https://www.turkiyeburslari.gov.tr/
+
+**المجر – Stipendium Hungaricum**
+الموقع الرسمي للتعرف على البرنامج والجامعات والتخصصات وإجراءات التقديم.
+https://stipendiumhungaricum.hu/
+
+**IELTS**
+معلومات عن اختبار اللغة الإنجليزية ونظام الدرجات.
+https://ielts.org/
+
+**TOEFL**
+المعلومات الرسمية الخاصة بالاختبار ونظام الدرجات المحدث.
+https://www.ets.org/toefl/
+
+**الإطار الأوروبي المرجعي للغات – CEFR**
+مرجع لفهم مستويات الكفاءة اللغوية.
+https://www.coe.int/en/web/common-european-framework-reference-languages
+
+## مقالات ذات صلة
+
+- [كيف تكتب خطاب دافع قوي لمنحة دراسية](/articles/motivation-letter-guide)
+- [كيف تكتب سيرة ذاتية أكاديمية للمنح](/articles/academic-cv-guide)
+- [المنح الدراسية في ألمانيا: دليل البداية](/articles/scholarships-in-germany)
+
+## الخلاصة: الاستعداد الجيد يبدأ قبل فتح باب التقديم
+
+التحضير للمنحة ليس مهمة واحدة تنتهي بكتابة خطاب دافع أو استخراج شهادة لغة. إنه مجموعة خطوات مترابطة تبدأ بتحديد هدف دراسي واقعي، ثم فهم شروط البرامج المناسبة، وتطوير المؤهلات، وتجهيز المستندات، ومراجعة الطلب قبل إرساله.
+
+استخدم خطة الاثني عشر شهرًا باعتبارها إطارًا مرنًا، وليس جدولًا إلزاميًا. إذا كنت تمتلك بالفعل شهادة لغة أو سيرة ذاتية أو خبرات مناسبة، يمكنك الانتقال إلى المرحلة التالية بدلًا من إعادة تنفيذ ما أنجزته.
+
+وإذا كانت لديك فترة أقصر من عام، فرتب أولوياتك وفقًا لموعد التقديم والوثائق التي تحتاج إلى وقت أطول لإصدارها.
+
+الأهم هو أن تختار فرصًا تتوافق مع مؤهلاتك، وأن تقدم معلومات صحيحة، وأن تجعل كل طلب يعكس استعدادك الحقيقي للبرنامج الذي تستهدفه.
+
+**تذكّر:** جودة التحضير وملاءمة الفرصة لمؤهلاتك أهم من إرسال أكبر عدد ممكن من الطلبات.
+
+---
+
+**ملاحظة تحريرية ومنهجية:**
+هذا المحتوى دليل إرشادي مستقل لمساعدة الطلاب على تنظيم استعدادهم للتقديم على المنح الدراسية. لا يمثل وعدًا بالقبول أو ضمانًا للحصول على تمويل. تختلف شروط الأهلية والمستندات والمزايا ومواعيد التقديم باختلاف الدولة والجامعة والبرنامج والسنة الدراسية.
+
+آخر مراجعة للمعلومات: 10 ديسمبر 2026.
+`
+    },
+        en: {
+      lang: "en",
+      dir: "ltr",
+      region: "Global",
+      title: "How to Prepare for a Scholarship: A Practical 12-Month Plan From Scratch",
+      summary:
+        "Winning a scholarship takes early planning and a complete application, not just submitting a form when applications open. Learn a practical 12-month plan to choose your major and country, improve your language skills, prepare your documents, find the right funding, and review your application before you send it.",
+      tags: [
+        "Scholarships",
+        "Scholarship applications",
+        "Studying abroad",
+        "Motivation letter",
+        "Academic CV",
+        "International students"
+      ],
+      coverImageAlt: "A student planning a scholarship application abroad with a timeline and a passport",
+      content: `## How Do You Prepare to Apply for a Scholarship in 12 Months?
+
+Studying abroad with funding from an educational institution or an international organization is a goal many students share. But getting there doesn't start when the application form opens. It starts well before that.
+
+Two students may find the same scholarship and apply to it. One has organized documents, a suitable language level, and a clear academic plan. The other only starts preparing a short time before the deadline. That is the difference between early preparation and random applying.
+
+No single plan guarantees acceptance for every applicant, because selection committees evaluate different factors depending on the program, the study level, and the field. Still, planning for a full year can improve your readiness and reduce mistakes that can be avoided.
+
+In this guide you will go through the stages of preparation: from defining your academic goal, to developing your skills and preparing your papers, to submitting a complete application and following up on the result.
+
+![A 12-month timeline for applying to a scholarship](/images/scholarship-12-months-plan.webp)
+
+Written by: **Romany Ibrahim Aziz** | Last reviewed: December 10, 2026
+
+## 1. Understand the Types of Study Funding Before You Look for Opportunities
+
+The term "scholarship" covers more than one form of funding. You need to know the differences so you can calculate the costs you will cover yourself.
+
+### Fully Funded Scholarships
+
+These programs provide broad financial support to reduce the burden of studying. Funding may include tuition fees, a living allowance, health insurance or housing, and travel costs, depending on the program and its terms.
+
+Examples worth researching:
+- Türkiye Scholarships in Turkey.
+- Some DAAD programs in Germany.
+- Stipendium Hungaricum in Hungary.
+
+Don't assume that every program listed offers the same benefits for every field and degree level. Check the funding details of the specific program you plan to apply to.
+
+### Partial Scholarships
+
+The funding body covers part of the cost of study or living, and the student covers the rest.
+
+Support may take the form of:
+- A reduction in part of the tuition fees.
+- A sum of money to help with expenses.
+- A contribution to housing costs or some educational services.
+
+Before accepting this type of funding, calculate the remaining expenses and make sure you can cover them.
+
+### University Waivers and Discounts
+
+Some universities offer a full or partial reduction in tuition fees for students who meet certain conditions.
+
+Note that a tuition waiver does not necessarily mean a monthly stipend, free housing, or covered travel costs.
+
+### An Example of How Benefits Differ
+
+The Deutschlandstipendium in Germany provides financial support of 300 euros per month to beneficiary students, but it is not a substitute for a scholarship that covers all study and living expenses.
+
+Official source:
+https://www.deutschlandstipendium.de/
+
+**Important tip:** Don't compare scholarships based on their promotional description alone. Build a clear account of the costs the funding body covers and the costs you will need to cover yourself.
+
+## 2. A 12-Month Preparation Plan
+
+You can use the plan below as a starting point. The timeline is not fixed, and you may need to rearrange some tasks depending on application deadlines and your current level.
+
+### Month 1: Define Your Major and Academic Goal
+
+Start by deciding on the field you want to study, then look for countries and universities that offer suitable programs.
+
+Don't let a country's fame be the only factor in your choice. A less famous university may offer a program that fits your academic goals, or a scholarship may match your qualifications better.
+
+Write clear answers to the following questions:
+
+1. What do I want to study, and does it relate to my previous qualifications?
+2. Am I looking for a bachelor's, master's, or doctorate?
+3. Can I study in English, or do I need to learn another language?
+4. How much can I afford to save if the scholarship doesn't cover all expenses?
+5. Which countries' academic requirements allow me to apply?
+
+By the end of this month, aim for a specific outcome: a main major, three possible countries, and the study level you are targeting.
+
+### Month 2: Assess Your Language Level
+
+Language is an important factor in many international study programs, especially programs taught in English.
+
+But there is no single language level for all scholarships. One university may ask for B2, another may require a higher level, or accept an alternative document as proof of language proficiency.
+
+Start by finding your current level with a suitable placement test, then identify the skills you need to improve.
+
+Focus on four areas:
+
+- Reading: understanding texts and articles.
+- Listening: following lectures and conversations.
+- Writing: writing academic paragraphs and reports.
+- Speaking: expressing your ideas clearly.
+
+### What Does B2 Mean?
+
+According to the Common European Framework of Reference for Languages (CEFR), B2 means you can deal with a variety of topics, understand the main ideas of relatively complex texts, and communicate independently in many academic and social situations.
+
+To help you understand test scores, here are some approximate comparisons:
+
+| Test | Approximate B2 equivalent |
+|---|---|
+| IELTS Academic | 5.5 to 6.5 |
+| New TOEFL iBT | 4 to 4.5 on the 1–6 scale |
+
+![Approximate comparison between B2 and IELTS and TOEFL scores](/images/b2-ielts-toefl.webp)
+
+Important: these comparisons are not a guarantee of admission and do not replace a university's requirements. Also, the TOEFL iBT changed for tests taken on or after January 21, 2026, so pay attention to your test date when comparing old and new scores.
+
+Sources:
+https://ielts.org/news-and-insights/everything-you-need-to-know-about-ielts-and-the-cefr
+
+https://www.ets.org/toefl/institutions/ibt/score-scale-update.html
+
+If you will study in another language, such as German, French, or Turkish, add the required language to your plan from the start, and find out the level your target university requires.
+
+### Month 3: Build Your Academic CV
+
+A CV is a way to present your educational background, experience, activities, and skills in an organized way.
+
+For a scholarship applicant, it helps when the CV shows how your previous activities relate to the field you want to study.
+
+It can include:
+
+- Your name and basic contact details.
+- Your degree and educational institution.
+- Your grades, when requested or relevant.
+- Courses and training certificates.
+- Academic or practical projects.
+- Volunteer work and community involvement.
+- Technical and language skills.
+- Research and publications, if any.
+
+Don't add experience or a certificate you haven't earned, and don't write a language level you can't prove.
+
+If you don't have much experience, you can start with a small project related to your major, join a volunteer activity, or learn a useful skill and document the results.
+
+It's best to prepare a base version of your CV, then adjust the order of information and highlight the experience that fits each opportunity you apply to.
+
+For more details, read our [guide to writing an academic CV for scholarships](/en/articles/academic-cv-guide).
+
+### Month 4: Search Systematically for Suitable Scholarships
+
+Once you know your academic goal and your basic requirements, start building a list of programs you can apply to.
+
+Don't rely on social media posts alone, and don't treat a scholarship name appearing in a search engine as proof that applications are currently open.
+
+Start with official sources:
+
+1. The DAAD database for funding programs in Germany.
+2. The official Türkiye Scholarships website.
+3. The Stipendium Hungaricum platform.
+4. The universities' own websites, especially their funding and international scholarship pages.
+
+Search links:
+
+https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/
+
+https://www.turkiyeburslari.gov.tr/
+
+https://stipendiumhungaricum.hu/
+
+### How Do You Know a Scholarship Fits You?
+
+Check the following information before adding any opportunity to your list:
+
+- The countries and nationalities allowed to apply.
+- The available study level.
+- The accepted majors and programs.
+- The minimum qualification or GPA.
+- Age requirements, if any.
+- Language requirements.
+- Required documents.
+- Funding details.
+- Application start and end dates.
+- How to submit the application.
+
+### Create a Table to Compare Opportunities
+
+| Program name | Country | Degree | Funding | Deadline |
+|---|---|---|---|---|
+| Program 1 | Germany | Master's | Check officially | Depends on the cycle |
+| Program 2 | Turkey | Depends on the program | Check officially | Depends on the cycle |
+| Program 3 | Hungary | Depends on the program | Check officially | Depends on the cycle |
+
+This table is only a template for organizing your search, not an announcement that applications are open for these programs.
+
+**Practical rule:** Keep a short list of opportunities whose requirements you actually meet, instead of collecting dozens of links that don't match your qualifications.
+
+### Month 5: Prepare Your Motivation Letter
+
+A motivation letter is a document some universities and funding bodies ask for. It explains why you chose the program and how ready you are for it.
+
+Don't treat it as an essay full of general phrases. It should explain your real connection to the field and what you want to achieve through your studies.
+
+You can organize it around these points:
+
+1. Your educational background and interests.
+2. Why you chose this field.
+3. Your connection to the program and the university.
+4. The skills or experiences that support your application.
+5. The goals you want to achieve after your studies.
+
+Before writing the letter, read the program description, its courses, and its requirements, then explain how it fits your plan.
+
+Avoid copying ready-made letters from the internet or using stories and experiences that aren't yours. The letter should reflect your real experience and follow the word limit and instructions set by the receiving body.
+
+For more detail, read our [guide to writing a motivation letter](/en/articles/motivation-letter-guide).
+
+### Month 6: Get Your Recommendation Letters
+
+Some scholarships ask for recommendation letters from university professors, academic supervisors, or people you worked with in a professional or research setting.
+
+Contact the right people early. It's best to choose someone who knows your level and your work and can give a realistic assessment of you.
+
+When requesting a recommendation letter:
+
+- Explain which program you plan to apply to.
+- Send your CV and academic details.
+- Share the deadline and how the letter should be submitted.
+- Give the recommender enough time to prepare it.
+
+Not every recommendation has to come from a famous professor. What matters is that the person is qualified to speak about your abilities and that their role fits the scholarship's requirements.
+
+### Month 7: Review Your Certificates and Academic Documents
+
+Start collecting the documents you may need, such as:
+
+- Your graduation certificate or proof of enrollment.
+- Your transcript.
+- Your high school certificate, if required.
+- Course and training certificates.
+- Documents proving experience or volunteer activity, when requested.
+
+If your documents are in a language other than the one the university accepts, check the rules for translation and legalization before paying any fees.
+
+Some institutions accept a particular kind of translation, while others require a certified translation or additional legalization.
+
+Don't assume all documents need the same procedures; refer to the receiving body's instructions for each document.
+
+### Month 8: Prepare Your Passport and Additional Documents
+
+Check your passport's validity and make sure its details match the information in your documents.
+
+Some programs may also require:
+- A personal photo meeting specific requirements.
+- A health certificate.
+- An additional data form.
+- Documents proving research or professional activity.
+- Financial proof, for some types of funding.
+
+Don't obtain expensive documents just because they might be requested. Check the official requirements list first and decide what you actually need.
+
+### Month 9: Match Your Profile to Each Program's Requirements
+
+At this stage, you should have a clear picture of the programs you are targeting and the documents you have prepared.
+
+Create a separate file for each scholarship, then compare its requirements with what you have.
+
+Use these questions:
+
+- Do I meet the nationality requirement?
+- Does my qualification allow me to apply?
+- Is my major available?
+- Do I have the accepted proof of language?
+- Are all required documents available?
+- Is there an extra form or test?
+- Can I meet the deadline?
+
+If you find a requirement you don't meet, don't try to get around it with inaccurate information. Look for another program or check whether there is an officially announced exception.
+
+### Month 10: Practice for Interviews and Tests
+
+Some scholarships include a personal interview or an additional test, while other programs only evaluate the application and documents.
+
+If the opportunity you are targeting requires an interview, start practicing explaining your ideas, background, and academic goals.
+
+Questions you can practice:
+
+1. Why did you choose this major?
+2. What attracted you to the university or program?
+3. What skills did you gain from your previous studies?
+4. What is your plan after finishing your studies?
+5. How do you deal with academic challenges?
+
+Don't memorize ready-made answers and repeat them word for word. Understand the questions and practice giving clear answers based on your real experience.
+
+### Month 11: Final Review of Your Applications
+
+Before submitting, review each file on its own.
+
+Make sure of:
+- Your name is correct and matches your passport.
+- Documents are clear and no pages are missing.
+- Dates and academic details are correct.
+- You follow the required file formats.
+- You meet the word limit in your motivation letter.
+- All mandatory attachments are included.
+- Your contact details are correct.
+
+Keep a copy of every document, and store your login details for the application portals securely.
+
+### Month 12: Submit Your Application and Follow Up
+
+If the application period has started, submit your application once you have finished reviewing it, and don't leave submission to the last hours.
+
+After submitting:
+
+- Keep the application number or confirmation message.
+- Check your email regularly.
+- Review your account on the application portal.
+- Respond to any official request to complete documents.
+- Follow interview dates or results, if announced.
+
+Remember that submitting an application doesn't mean acceptance, and some programs take a long time to evaluate.
+
+Keep developing your skills and looking for other suitable opportunities instead of hanging all your plans on a single application.
+
+## 3. How Do You Strengthen Your Profile If You Don't Have Much Experience?
+
+Not having long work experience doesn't necessarily mean your profile is weak. The kinds of activities that can support your application depend on your study level and major.
+
+You can work on building a real record of activities, such as:
+
+**Academic projects:** Carry out a project related to your studies, and document its goal, your contribution, and the result.
+
+**Independent learning:** Complete a reputable course in a field related to your major, and keep the certificate or the practical project if available.
+
+**Volunteering:** Take part in a real community activity, and learn organization, teamwork, and responsibility.
+
+**Scientific research:** If you are targeting graduate studies, learn research methods and take part in research work suitable for your level if the opportunity arises.
+
+**Digital skills:** Learn the tools your major needs, such as analysis, design, programming, or data management software.
+
+Don't collect activities just to add lines to your CV. Choose what relates to your goals, and be ready to explain what you learned and what you did yourself.
+
+## 4. Mistakes That Can Weaken a Scholarship Application
+
+### Applying Without Reading the Eligibility Requirements
+
+A program may be excellently funded but not accept your study level, nationality, or major. Checking eligibility should come before preparing the application.
+
+### Using One Motivation Letter for Every University
+
+Each program has different goals and academic content. A generic letter that doesn't explain why you chose the program may not give the committee enough of a picture of your fit.
+
+### Exaggerating Experience and Skills
+
+Writing skills you don't have or adding activities you didn't take part in can cause problems during evaluation or document verification.
+
+### Neglecting Small Details
+
+A name that differs between documents, an unclear uploaded file, or an ignored mandatory form are all things that can be avoided with a systematic review.
+
+### Relying on an Unofficial Source
+
+Social media may post outdated dates or requirements that don't apply to the current cycle. Use official announcements to verify every piece of information before applying.
+
+## 5. What Should You Do If Your Application Is Rejected?
+
+Not getting the scholarship doesn't mean all opportunities are over. But it's important to treat the result as a chance to review your profile.
+
+Start with these steps:
+
+1. Read the rejection message carefully and look for any announced feedback or reasons.
+2. If the body provides feedback to applicants, use it to identify points for improvement.
+3. Review your language level, your academic results, and how well your motivation letter fits the program.
+4. Develop the skills or experience that need support.
+5. Check the requirements of the next cycle, and make sure the program still fits your qualifications.
+6. Look for other opportunities at different universities or in different countries.
+
+Don't assume every rejection is due to a personal weakness in your abilities; competition may be high, seats may be limited, or there may be evaluation factors the body doesn't share details about.
+
+Also, don't send an appeal unless the program's rules allow it or there was a procedural error worth reviewing.
+
+## 6. Scholarship Readiness Checklist
+
+Use the following list to see what you have completed and what still needs work.
+
+### Defining the Goal
+- Choose your major and study level.
+- Select possible countries and universities.
+- Know your available budget.
+- Identify programs that match your qualifications.
+
+### Language and Development
+- Know your current language level.
+- Prepare a regular learning plan.
+- Identify the test your university accepts.
+- Develop skills related to your major.
+
+### Documents
+- Prepare your CV.
+- Prepare your motivation letter.
+- Contact your recommenders.
+- Collect certificates and transcripts.
+- Check translation and legalization requirements.
+- Check your passport's validity.
+
+### Applying
+- Review each scholarship's requirements.
+- Confirm the deadlines.
+- Prepare forms and a
   /*
   {
     
