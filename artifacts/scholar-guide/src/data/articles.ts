@@ -959,9 +959,9 @@ Use the following list to see what you have completed and what still needs work.
 - Review each scholarship's requirements.
 - Confirm the deadlines.
 - Prepare forms and a
-  /*
+
   {
-    
+    /*
     id: '1',
     slug: 'scholarships-germany',
     title: 'المنح الدراسية في ألمانيا: كيف تبحث وتتحقق وتتقدم بواقعية',
