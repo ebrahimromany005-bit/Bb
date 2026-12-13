@@ -161,7 +161,7 @@ function renderContent(content: string) {
       elements.push(
         <p
           key={key++}
-          className="text-sm md:text-base text-foreground/90 leading-relaxed my-3"
+          className="text-sm md:text-base text-foreground/90 leading-relaxed my-3 break-words"
           dangerouslySetInnerHTML={{ __html: formatInline(trimmed) }}
         />
       );
@@ -242,7 +242,7 @@ export default function BlogPost() {
             {tr.summary}
           </p>
 
-          <div className="prose-like">{renderContent(tr.content)}</div>
+          <div className="prose-like break-words overflow-hidden">{renderContent(tr.content)}</div>
 
           {tr.tags.length > 0 && (
             <div className="mt-8 pt-6 border-t flex flex-wrap gap-2">
