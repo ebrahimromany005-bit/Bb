@@ -543,6 +543,7 @@ https://www.coe.int/en/web/common-european-framework-reference-languages
 
 آخر مراجعة للمعلومات: 10 ديسمبر 2026.
 `
+        },
       en: {
       lang: "en",
       dir: "ltr",
