@@ -13,20 +13,44 @@ function formatInline(text: string): string {
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;');
 
-  // Markdown links [label](url) - allow only http(s) or relative paths
-  const withLinks = escaped.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, label, url) => {
-    const isSafeUrl =
-      url.startsWith('/') ||
-      url.startsWith('https://') ||
-      url.startsWith('http://');
-    if (!isSafeUrl) return label;
+  // Links are stashed as placeholders so they are never processed twice
+  const stash: string[] = [];
+  const keep = (html: string) => {
+    stash.push(html);
+    return `\u0000${stash.length - 1}\u0000`;
+  };
+
+  const buildLink = (rawUrl: string, label: string, bare: boolean) => {
+    // Old-style internal paths are mapped to this site's /blog/ route
+    const url = rawUrl
+      .replace(/^\/(?:ar|en)\/articles\//, '/blog/')
+      .replace(/^\/articles\//, '/blog/')
+      .replace(/"/g, '&quot;');
     const isExternal = url.startsWith('http://') || url.startsWith('https://');
+    const isSafeUrl = url.startsWith('/') || isExternal;
+    if (!isSafeUrl) return label;
     const extraAttrs = isExternal ? ' target="_blank" rel="noopener noreferrer"' : '';
-    return `<a href="${url}" class="text-primary underline underline-offset-4 hover:opacity-80"${extraAttrs}>${label}</a>`;
+    const breakClass = bare ? ' break-all' : '';
+    return `<a href="${url}" class="text-primary underline underline-offset-4 hover:opacity-80${breakClass}"${extraAttrs}>${label}</a>`;
+  };
+
+  // Markdown links [label](url) - allow only http(s) or relative paths
+  const withMdLinks = escaped.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, label, url) =>
+    keep(buildLink(url, label, false))
+  );
+
+  // Bare URLs such as https://example.com/page become clickable links
+  const withAutoLinks = withMdLinks.replace(/https?:\/\/[^\s<>"*\u0000]+/g, (match) => {
+    const parts = match.match(/^(.*?)([.,;:!?\u060C\u061B)\]]*)$/);
+    const core = parts ? parts[1] : match;
+    const trailing = parts ? parts[2] : '';
+    return keep(buildLink(core, core, true)) + trailing;
   });
 
+  const restored = withAutoLinks.replace(/\u0000(\d+)\u0000/g, (_, n) => stash[Number(n)]);
+
   // Bold **text**
-  return withLinks.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+  return restored.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
 }
 
 function renderContent(content: string) {
@@ -152,7 +176,7 @@ function renderContent(content: string) {
           className="flex gap-2 my-1.5 text-sm md:text-base text-foreground/90 list-none"
         >
           <ChevronRight className="h-4 w-4 text-primary shrink-0 mt-1" />
-          <span dangerouslySetInnerHTML={{ __html: formatInline(trimmed.slice(2)) }} />
+          <span className="min-w-0 break-words" dangerouslySetInnerHTML={{ __html: formatInline(trimmed.slice(2)) }} />
         </li>
       );
     } else if (trimmed === '---') {
@@ -303,5 +327,4 @@ export default function BlogPost() {
       </div>
     </div>
   );
-        }
-                  
+             }
