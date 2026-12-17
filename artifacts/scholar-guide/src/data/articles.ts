@@ -5512,6 +5512,769 @@ The I-901 SEVIS fee is paid through FMJfee.com, as the ICE page above explains. 
       },
     },
   },
+  {
+    id: "6",
+    slug: "work-permit-vs-permanent-residency",
+    category: "guide",
+    defaultLang: "ar",
+    publishedAt: "2026-12-17",
+    readTime: 18,
+    lastReviewedAt: "2026-12-17",
+    coverImage: "/images/work-permit-vs-permanent-residency.webp",
+    author: {
+      slug: "romany-ibrahim-aziz",
+      name: {
+        ar: "روماني إبراهيم عزيز",
+        en: "Romany Ibrahim Aziz",
+      },
+      bio: {
+        ar: "اسمي روماني إبراهيم عزيز، مؤسس الموقع، وهدفي تقديم معلومات عملية ومصادر موثوقة تساعد القراء على فهم خيارات الدراسة والمنح والعمل والهجرة.",
+        en: "My name is Romany Ibrahim Aziz. I am the founder of this website, and my goal is to provide practical information and reliable sources to help readers understand study, scholarship, work and migration options.",
+      },
+    },
+    translations: {
+      ar: {
+        lang: "ar",
+        dir: "rtl",
+        region: "دولي",
+        title:
+          "الفرق بين تصريح العمل والإقامة الدائمة: كيف تقرأ شروط أي برنامج هجرة قبل التقديم؟",
+        summary:
+          "الحصول على تصريح عمل في دولة أجنبية لا يعني أنك أصبحت مقيمًا دائمًا فيها. نشرح الفرق بين تصريح العمل والإقامة الدائمة، وحقوق كل وضع قانوني، وكيف تقرأ شروط برامج الهجرة والعمل وتتحقق من الجهة المسؤولة قبل دفع أي رسوم أو اتخاذ قرار السفر، مع أمثلة رسمية من كندا وبريطانيا والاتحاد الأوروبي.",
+        tags: [
+          "تصريح العمل",
+          "الإقامة الدائمة",
+          "الهجرة والعمل بالخارج",
+          "برامج الهجرة",
+          "شروط الهجرة",
+          "تأشيرات العمل",
+          "الهجرة إلى كندا",
+          "الهجرة إلى أوروبا",
+          "الهجرة إلى بريطانيا",
+        ],
+        coverImageAlt:
+          "رسم توضيحي يقارن بين تصريح العمل المؤقت والإقامة الدائمة في الخارج",
+        content: `عندما يبحث شخص عن فرصة للعمل خارج بلده، قد يصادف إعلانًا عن تصريح عمل لمدة عامين، أو تأشيرة تسمح بالعمل والإقامة، أو برنامج هجرة للعمال المهرة يتيح التقدم للإقامة الدائمة. هذه المصطلحات تبدو متشابهة في بعض الإعلانات، لكنها قد تشير إلى أوضاع قانونية مختلفة تمامًا.
+
+ومن هنا يبدأ أحد أكثر الأخطاء شيوعًا: الاعتقاد بأن الحصول على وظيفة في الخارج أو استخراج تصريح عمل يعني تلقائيًا امتلاك حق الإقامة الدائمة. الحقيقة أن الوضعين مختلفان، ولا يؤدي أحدهما بالضرورة إلى الآخر. فقد تسمح لك دولة بالعمل لفترة محددة دون مسار مباشر للاستقرار، وقد تتيح دولة أخرى لبعض الفئات الانتقال من إقامة مؤقتة إلى دائمة بشروط إضافية.
+
+لذلك لا يكفي أن تعرف اسم البرنامج أو الراتب المعروض. الأهم أن تفهم ما الذي ستحصل عليه قانونيًا بعد الموافقة، وما الحقوق التي يمنحها هذا الوضع، وماذا سيحدث عند انتهاء مدة التصريح. في هذا الدليل نشرح الفروق، ثم نضع أمامك منهجًا لفحص شروط أي برنامج عمل أو هجرة.
+
+> **ملاحظة منهجية:** قوانين الهجرة تختلف من دولة إلى أخرى، وبين أنواع التأشيرات داخل الدولة نفسها، وقد تتغير بسرعة. الأمثلة هنا للتوضيح، ويجب الرجوع إلى الشروط الرسمية السارية وقت التقديم.
+
+## أولًا: ما المقصود بتصريح العمل؟
+
+تصريح العمل إذن قانوني يسمح لأجنبي بممارسة عمل معين داخل دولة لا يحمل جنسيتها، وفق الشروط والقيود التي تحددها الجهة الحكومية المختصة. بمعنى أبسط: الدولة تسمح لك بالعمل على أراضيها، لكنها لا تمنحك بالضرورة حق الإقامة الدائمة أو الاستقرار غير المحدود.
+
+وتختلف طبيعته حسب الدولة والبرنامج. فقد يكون:
+
+- مرتبطًا بصاحب عمل محدد.
+- مسموحًا به لدى أكثر من صاحب عمل وفق شروط معينة.
+- مفتوحًا لا يرتبط بصاحب عمل واحد، إذا كان القانون يسمح بذلك.
+- مرتبطًا بوظيفة أو قطاع مهني أو مشروع محدد.
+- مؤقتًا ينتهي في تاريخ محدد أو عند تحقق شرط قانوني.
+
+لا تفترض أن كل تصاريح العمل تمنح الحقوق نفسها. في كندا مثلًا، تشرح الحكومة أن تصريح العمل وثيقة تسمح لمن ليس مواطنًا أو مقيمًا دائمًا بالعمل في كندا، وأن بعض التصاريح مرتبطة بصاحب عمل معين وبعضها مفتوح ضمن قيود قانونية. والمهم أن التصريح يمنح حق العمل وفق شروطه، ولا يعني وحده الإقامة الدائمة.
+
+## ثانيًا: ما المقصود بالإقامة الدائمة؟
+
+الإقامة الدائمة وضع قانوني تمنحه دولة لأجنبي يسمح له بالعيش فيها على المدى الطويل دون الارتباط بتصريح عمل مؤقت بالطريقة نفسها. وتكون حقوقها عادةً أوسع من تصريح العمل المؤقت، لكن التفاصيل تختلف من دولة لأخرى. وقد تشمل بحسب القانون المحلي:
+
+- الإقامة دون ارتباط مستمر بصاحب عمل واحد.
+- العمل لدى جهات مختلفة وفق القواعد المطبقة.
+- تغيير الوظيفة دون الحاجة إلى تصريح جديد من النوع نفسه.
+- الاستفادة من بعض الخدمات والحقوق الاجتماعية وفق شروط الأهلية.
+- التقدم للجنسية لاحقًا إذا استوفى الشخص شروط التجنس.
+
+لكن الإقامة الدائمة لا تعني الجنسية تلقائيًا، ولا تعفي صاحبها من قوانين الدولة أو من شروط الحفاظ على وضعه. فبعض الدول تضع شروطًا تتعلق بالوجود الفعلي داخلها أو فترات الغياب أو الالتزام بالقانون، وقد يؤدي الإخلال بها إلى فقدان الوضع.
+
+### هل الإقامة الدائمة تعني أنك أصبحت مواطنًا؟
+
+لا. المقيم الدائم يحتفظ بجنسية بلده الأصلية ويحمل حق الإقامة في الدولة المضيفة وفق قانونها. أما المواطن فيحمل جنسية الدولة وما يرتبط بها من حقوق سياسية ومدنية. وقد تسمح بعض الدول للمقيم الدائم بالتقدم للجنسية بعد شروط معينة، لكن الإقامة الدائمة ليست جنسية ولا ضمانًا لها.
+
+## ثالثًا: الفرق بين تصريح العمل والإقامة الدائمة
+
+| نقطة المقارنة | تصريح العمل | الإقامة الدائمة |
+| --- | --- | --- |
+| الهدف الأساسي | السماح بالعمل وفق شروط محددة | منح حق الإقامة طويلة الأجل |
+| المدة | غالبًا محددة أو مرتبطة بشروط التصريح | طويلة الأجل، مع شروط للحفاظ على الوضع |
+| الارتباط بصاحب العمل | قد يكون مرتبطًا بصاحب عمل معين | لا يكون عادةً مرتبطًا بصاحب عمل واحد |
+| تغيير الوظيفة | قد يتطلب موافقة أو تصريحًا جديدًا | أوسع وفق القانون المحلي |
+| انتهاء الوضع | عند انتهاء التصريح أو فقدان شروطه | لا ينتهي بالطريقة نفسها، لكن قد يُفقد لأسباب قانونية |
+| العمل | وفق نطاق الإذن الممنوح | غالبًا أوسع من التصريح المؤقت |
+| الجنسية | لا يمنح الجنسية | قد يتيح التقدم لها لاحقًا وفق الشروط |
+| التجديد | يخضع لنوع التصريح وإجراءات التمديد | يخضع لقواعد الحفاظ على الإقامة وتجديد الوثائق |
+
+هذه المقارنة توضيحية وليست بديلًا عن قانون دولة بعينها.
+
+### مثال يوضح الفرق
+
+شخص حصل على عرض عمل في دولة أجنبية وتقدم لتصريح عمل لمدة محددة، وبعد الموافقة أصبح يعمل بصورة قانونية. ماذا يحدث عند انتهاء المدة؟ يعتمد ذلك على قانون الدولة ونوع الإقامة:
+
+1. قد يستطيع طلب تمديد إذا ظل مستوفيًا للشروط.
+2. قد يستطيع تغيير صاحب العمل بعد استيفاء إجراءات معينة.
+3. قد يكون مؤهلًا لبرنامج آخر للإقامة الدائمة.
+4. قد يضطر إلى المغادرة إذا انتهى حق إقامته ولم يحصل على وضع قانوني آخر.
+
+إذن لا يصح اعتبار العمل لعدة سنوات حقًا مكتسبًا في الإقامة الدائمة. والسؤال الصحيح ليس «كم سنة سأعمل؟» بل: **هل يسمح نوع التصريح الذي سأحصل عليه باحتساب هذه الفترة ضمن مسار الإقامة الدائمة، وما الشروط الأخرى؟**
+
+## رابعًا: هل يمكن أن يتحول تصريح العمل إلى إقامة دائمة؟
+
+نعم في بعض الدول والبرامج، لكن ليس تلقائيًا ولا مضمونًا. قد تكون الخبرة داخل الدولة أحد عناصر الأهلية، لكنها ليست العنصر الوحيد. ومن الشروط التي قد تدخل في التقييم:
+
+- مدة الإقامة القانونية السابقة ونوع الإذن الذي كان يحمله الشخص.
+- طبيعة الوظيفة وتصنيفها المهني، وسنوات الخبرة المقبولة.
+- المستوى التعليمي، وإتقان اللغة المطلوبة.
+- الدخل أو القدرة المالية.
+- الالتزام بشروط الإقامة وعدم تجاوز مدد الغياب المسموحة.
+- الفحص الطبي والأمني عند طلبهما.
+- عرض عمل أو ترشيح من جهة مختصة إن اشترطه البرنامج.
+
+ليس مطلوبًا أن تجتمع كلها في كل برنامج، ووجود شرط في برنامج لا يعني وجوده في آخر.
+
+### مثال 1: كندا
+
+تضم كندا برامج إقامة دائمة متعددة، منها برامج العمال المهرة ضمن نظام Express Entry. وتوضح الحكومة الكندية أن [برنامج العمال المهرة الفيدرالي (FSWP)](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html) موجه لمن لديهم خبرة عمل ماهرة، ويمكن أن تكون هذه الخبرة **داخل كندا أو خارجها**، بشرط أن تكون في مهنة ضمن فئات TEER 0 أو 1 أو 2 أو 3، وأن تكون مدفوعة الأجر، وخلال آخر 10 سنوات، وبما لا يقل عن سنة متصلة (أو 1,560 ساعة)، وأن تطابق المهام المنصوص عليها في وصف المهنة (NOC).
+
+وفي هذا المثال نظامان للنقاط لا يجوز الخلط بينهما:
+
+- **شرط الـ67 نقطة من 100:** يُحسب وفق عوامل اختيار البرنامج (اللغة والتعليم والخبرة والعمر والتوظيف المرتب والتكيف). ومن يحصل على أقل من 67 نقطة لا يتأهل للبرنامج. وتؤكد الحكومة أن هذه النقاط مختلفة عن نقاط ترتيب الملفات.
+- **نقاط CRS:** تُستخدم لترتيب الملفات داخل مجموعة Express Entry بعد التأهل، وهي التي تتحكم في فرص الحصول على دعوة للتقدم.
+
+وهنا خمس نقاط مهمة:
+
+- الحصول على تصريح عمل مؤقت في كندا ليس هو التقدم لبرنامج FSWP؛ فهما مساران مختلفان.
+- إنشاء ملف في Express Entry لا يعني الحصول على دعوة للتقديم، ولا الموافقة النهائية على الإقامة الدائمة.
+- **عرض العمل ليس شرطًا عامًا لكل متقدم في FSWP.** من لا يملك عرضًا صالحًا يلزمه إثبات توفر أموال كافية، أما من يعمل بصورة قانونية في كندا ولديه عرض صالح فلا يُطلب منه إثبات الأموال. وقد يمنح العرض الصالح نقاطًا ضمن عامل «التوظيف المرتب» في نظام الـ100 نقطة (حتى 10 نقاط). وهو شرط في بعض البرامج أو الحالات الأخرى: ففي برنامج العمال الحرفيين الفيدرالي (FSTP) يُقبل عرض عمل صالح أو شهادة تأهيل في الحرفة، وبعض برامج ترشيح المقاطعات قد تشترط عرضًا صالحًا بحسب كل برنامج.
+- **تعديلات 3 نوفمبر 2026:** لم يعد تقييم أثر سوق العمل (LMIA) مطلوبًا لكي يُقبل عرض العمل في Express Entry، ولم يعد وجود LMIA يمنح نقاط CRS إضافية أو أولوية للملف. ويظل الموظف المختص يقيّم ما إذا كان العرض حقيقيًا.
+- **فرّق بين شرط العرض وشرط LMIA:** ما تغيّر هو اشتراط LMIA، وليس وجود شرط عرض العمل في البرامج التي تتطلبه. أما نقاط CRS، فقد أُعيدت نقاط عرض العمل ضمن عامل جديد اسمه Labour Market Integration، لكنها تُمنح فقط لعرض صالح في وظيفة ضمن قائمة الأجور المرتفعة (100 أو 70 أو 50 نقطة بحسب مستوى الأجر)، ولا تُجمع مع نقاط الخبرة الكندية. أما أهلية FSWP وFSTP نفسها فلا تقتصر عروضها على الأجور المرتفعة، بل يكفي عرض في وظيفة مؤهلة ضمن TEER 0 إلى 3 (أو الفئات المحددة لكل برنامج). فلا تفترض أن «عروض العمل لم تعد تمنح نقاطًا»: ما زالت تمنحها بالشروط المذكورة.
+
+راجع صفحة [شروط عروض العمل في Express Entry](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/job-offer.html) وصفحة «ما الذي تغيّر» الرسمية قبل بناء أي خطة، لأن القواعد قد تتغير مرة أخرى.
+
+المصادر الرسمية:
+
+- [برنامج العمال المهرة الفيدرالي](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html)
+- [شروط عروض العمل في Express Entry](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/job-offer.html)
+- [تعديلات 2026 على Express Entry](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/changes.html)
+
+### مثال 2: بريطانيا (وهنا تغيير مهم)
+
+تسمح [تأشيرة Skilled Worker](https://www.gov.uk/skilled-worker-visa) بالعمل في بريطانيا لدى جهة عمل معتمدة، بشرط استيفاء متطلبات التأشيرة، ومنها الوظيفة المؤهلة والراتب والرعاية الوظيفية والمتطلبات اللغوية وفق القواعد المطبقة. لكنها لا تعني أنك حصلت مباشرة على الإقامة الدائمة، المعروفة هناك بـ Indefinite Leave to Remain (ILR).
+
+**لماذا لا يجوز الاعتماد على مقالات قديمة هنا؟** لأن مدة التأهل للـ ILR كانت تُذكر عادةً خمس سنوات لحاملي Skilled Worker، لكن النظام يتغير. فقد قدمت وزارة الداخلية في 10 ديسمبر 2026 التعديلات المعروفة بـ [HC 791](https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026-accessible)، وتشرح [المذكرة التفسيرية](https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/explanatory-memorandum-to-the-statement-of-changes-in-immigration-rules-hc-791-10-december-2026-accessible) أنها تبدأ تنفيذ إطار «earned settlement» الجديد. وبحسب هذه الوثائق، **تبدأ من 27 يناير 2027** قاعدة جديدة تجعل المسار المعتاد لحاملي Skilled Worker عشر سنوات بدلًا من خمس. أي أن هذه القواعد لم تبدأ بعد وقت نشر هذا المقال (17 ديسمبر 2026)، لكنها قريبة، ولذلك يجب أن يخطط لها من يفكر في هذا المسار.
+
+وفي المقابل، لا تُعرض مسارات الخمس سنوات كاستثناء واحد ينطبق على الجميع. فهناك أربع حالات مختلفة، لكل منها شروطها:
+
+1. **أصحاب الرواتب المرتفعة:** من يتقاضى من جهة الرعاية الوظيفية راتبًا لا يقل عن 50,271 جنيهًا إسترلينيًا في السنة قد يستمر في التأهل بعد خمس سنوات. ويشترط نص القواعد كذلك أن يبلغ الراتب معدل الأجر (going rate) المطلوب للوظيفة، إضافة إلى بقية شروط التسوية، ومنها بقاء جهة الرعاية معتمدة وتأكيدها حاجتها إلى الموظف. وهذا المسار متاح على أساس «فرصة لمرة واحدة»، وعلى المتقدم أن يقدم طلبه خلال 28 يومًا من إتمام الخمس سنوات.
+2. **وظائف الخدمات العامة المؤهلة:** بعض الوظائف عند مستوى RQF 6 (درجة البكالوريوس) فأعلى المدرجة في الجدول 3 من Appendix Skilled Occupations قد تبقى ضمن مسار الخمس سنوات، لأن ذلك مرتبط بطبيعة المهنة لا بالراتب وقت التقديم. ولا تنطبق عليها قاعدة «الفرصة لمرة واحدة» ولا مهلة الـ28 يومًا الخاصة بمسار الراتب.
+3. **الترتيبات الانتقالية:** هناك حماية انتقالية موجهة لفئات محددة من العاملين في الرعاية (care workers) ووظائف صحية وتعليمية محددة تقل عن RQF 6، لمن قدموا للدخول إلى المسار أو التحول إليه قبل نشر الورقة البيضاء للهجرة في مايو 2025 (ويحدد نص القواعد تاريخ 12 مايو 2025). ويشترط على عمال الرعاية الذين يعتمدون عليها إثبات دخل لا يقل عن 25,000 جنيه عن الأشهر الاثني عشر السابقة، مع مرونة في حالات الغياب المسموح به كإجازات الأمومة والمرض. وتتبع هذه الترتيبات أيضًا قاعدة «الفرصة لمرة واحدة» ومهلة الـ28 يومًا.
+4. **من يحمل إذن إقامة ساريًا لمدة تتجاوز الخمس سنوات:** من كان عند بدء التغييرات يحمل إذنًا يمتد بعد انتهاء فترة الخمس سنوات، أو أتم فعلًا الخمس سنوات قبل 27 يناير 2027، تنطبق عليه أحكام خاصة تتيح له التقديم قبل انتهاء إذنه الساري.
+
+والنتيجة العملية: لا تحسب موعد استقرارك في بريطانيا على أساس «خمس سنوات» دون التأكد من وضعك. تحقق أولًا من فئتك: هل أنت ضمن الراتب المرتفع، أم وظيفة خدمة عامة مدرجة، أم ترتيب انتقالي، أم حالة إذن ساري؟ ولا تعمم مهلة الـ28 يومًا على كل من يعمل في وظيفة RQF 6 فأعلى. ثم تابع الصفحات الحكومية، لأن تفاصيل التطبيق وإرشاداته ستُنشر عند بدء سريان القواعد.
+
+المصادر:
+
+- [نص التعديلات HC 791، موقع الحكومة البريطانية](https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026-accessible)
+- [المذكرة التفسيرية لـ HC 791، موقع الحكومة البريطانية](https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/explanatory-memorandum-to-the-statement-of-changes-in-immigration-rules-hc-791-10-december-2026-accessible)
+- [تأشيرة العامل الماهر، موقع الحكومة البريطانية](https://www.gov.uk/skilled-worker-visa)
+- [تقرير مكتبة مجلس العموم: تغييرات قواعد التأشيرة والتسوية بعد الورقة البيضاء](https://commonslibrary.parliament.uk/research-briefings/cbp-10267/)
+
+### مثال 3: الاتحاد الأوروبي
+
+توضح المفوضية الأوروبية أن من أقام بصورة قانونية ومتواصلة خمس سنوات في دولة عضو **قد يستحق** الحصول على وضع «المقيم طويل الأجل» (long-term resident). والتقدم ممكن بعد هذه المدة، لكنه ليس تلقائيًا: فعلى المتقدم أن يثبت موارد مالية مستقرة ومنتظمة وكافية، وأن يملك تأمينًا صحيًا. وقد تطلب الدولة المعنية شروط اندماج، كاختبارات اللغة والمعرفة بتاريخ البلد، وقد تطلب إثبات سكن مناسب. ويحق للدولة رفض الطلب إذا لم تتوفر الشروط أو إذا رأت في المتقدم تهديدًا للنظام أو الأمن العام. وتحتسب فترات الغياب القصيرة (أقل من ستة أشهر متتالية وبما لا يزيد على عشرة أشهر إجمالًا خلال الخمس سنوات) دون أن تقطع مدة الإقامة، لكن قد يُفقد الوضع إذا غاب صاحبه عن أراضي الاتحاد أكثر من 12 شهرًا متتالية.
+
+ويسري هذا الإطار في **25 دولة من أصل 27 دولة** في الاتحاد الأوروبي، ولا يشمل الدنمارك وأيرلندا، فلا تعمم القاعدة. كما أن المفوضية اقترحت إعادة صياغة التوجيه المنظم لهذا الوضع (recast)، فتابع صفحتها الرسمية لمعرفة أي تعديل.
+
+ومن الخطأ اعتبار ذلك إقامة دائمة تلقائية بعد خمس سنوات في أي دولة أوروبية. فالتفاصيل الوطنية وطريقة حساب المدة والاستثناءات تختلف. ووضع المقيم طويل الأجل ليس الجنسية الأوروبية، وهو يمنح حقوقًا مماثلة لحقوق مواطني الدولة المضيفة في مجالات محددة، لا حقوق المواطن كاملة. كما لا يمنح حرية الانتقال والعمل بلا قيود في جميع دول الاتحاد: فمن أراد الإقامة والعمل في دولة ثانية فعليه أن يتقدم بطلب ويحصل على تصريح إقامة فيها، وقد تفرض تلك الدولة حصصًا أو تفحص سوق العمل قبل السماح بالعمل.
+
+المصادر الرسمية:
+
+- [المفوضية الأوروبية: هل أنت مقيم بالفعل في الاتحاد الأوروبي؟](https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/already-eu_en)
+- [المفوضية الأوروبية: المقيمون طويلو الأجل](https://home-affairs.ec.europa.eu/policies/migration-and-asylum/migrant-integration/eu-long-term-residence_en)
+
+## خامسًا: كيف تقرأ شروط أي برنامج هجرة أو عمل؟
+
+كثيرون يقرأون عنوان البرنامج ثم ينتقلون مباشرة إلى الراتب والمزايا وموعد التقديم. الأسلم قراءة البرنامج من الداخل وفهم العلاقة بين الشروط والوضع القانوني الذي ستحصل عليه. اتبع هذه الخطوات.
+
+### الخطوة 1: حدد نوع البرنامج بدقة
+
+اسأل: هل يمنح تصريح عمل مؤقتًا، أم تأشيرة إقامة مرتبطة بالعمل، أم يتيح التقدم للإقامة الدائمة مباشرة؟ وابحث في الصفحة الرسمية عن المصطلح القانوني المستخدم:
+
+| المصطلح | المعنى |
+| --- | --- |
+| Work Permit | تصريح عمل |
+| Temporary Work Visa | تأشيرة عمل مؤقتة |
+| Temporary Residence Permit | تصريح إقامة مؤقتة |
+| Permanent Residence / Permanent Resident | الإقامة الدائمة / مقيم دائم |
+| Settlement | الاستقرار القانوني الدائم في بعض الأنظمة |
+| Indefinite Leave to Remain | الإقامة غير محددة المدة في بريطانيا |
+| Long-Term Resident | مقيم طويل الأجل |
+| Employer-Specific Work Permit | تصريح مرتبط بصاحب عمل محدد |
+| Open Work Permit | تصريح عمل مفتوح ضمن شروطه |
+| Sponsorship | رعاية صاحب العمل وفق النظام المعني |
+| Pathway to Permanent Residence | مسار محتمل للإقامة الدائمة |
+
+لا تعتمد على الترجمة وحدها؛ فقد يحمل المصطلح دلالة قانونية خاصة في دولة بعينها.
+
+### الخطوة 2: اعرف الجهة التي تصدر الموافقة
+
+هل هي وزارة الهجرة؟ أم إدارة حكومية مختصة؟ أم جهة توظيف أو شركة خاصة؟ وجود شركة توظيف في الصورة لا يعني أنها تملك سلطة منح التأشيرات أو الإقامة. ففي كندا تتولى وزارة الهجرة واللاجئين والمواطنة إجراءات الهجرة التابعة لاختصاصها، وفي بريطانيا تتولى وزارة الداخلية (Home Office) نظام الهجرة والتأشيرات، أما المفوضية الأوروبية فتشرح الإطار العام لكن الإجراءات الوطنية تحتاج مراجعة الجهات الحكومية لكل دولة.
+
+**قاعدة مهمة: إعلان الشركة ليس بديلًا عن قرار الجهة الحكومية.**
+
+### الخطوة 3: افهم شرط صاحب العمل
+
+إذا كان البرنامج يعتمد على عرض عمل، فتحقق من:
+
+1. هل صاحب العمل معتمد أو مؤهل لتوظيف أجانب ضمن البرنامج؟
+2. هل الوظيفة نفسها مؤهلة؟
+3. هل يوجد عقد أو عرض عمل مكتوب؟
+4. هل المسمى الوظيفي يطابق المهام الفعلية؟
+5. هل يوجد حد أدنى للأجر؟
+6. هل هناك متطلبات خاصة بساعات العمل أو طبيعة العقد؟
+7. هل يجب أن يقدم صاحب العمل إجراءً حكوميًا قبل طلب العامل؟
+
+في بعض الأنظمة لا يكفي أن تكون الشركة قائمة، بل يجب أن تكون معتمدة ضمن نظام الهجرة المعني. وتوضح إرشادات Skilled Worker البريطانية أهمية صاحب العمل المعتمد وشهادة الرعاية والوظيفة المؤهلة ومتطلبات الأجر.
+
+### الخطوة 4: اقرأ شروط الأهلية بندًا بندًا
+
+لا تكتفِ بعبارة «مناسب للعمال المهرة». افحص المعايير:
+
+- **العمر:** هل توجد حدود؟ وهل يحسب العمر عند التسجيل أم التقديم أم القرار؟
+- **التعليم:** هل يشترط مؤهل جامعي؟ وهل يلزم تقييم الشهادة من جهة معترف بها؟
+- **الخبرة:** هل يجب أن تكون مدفوعة؟ في مجال محدد؟ وهل تقبل الخبرة خارج الدولة؟
+- **اللغة:** أي اختبار معتمد؟ وما الحد الأدنى لكل مهارة؟
+- **المهنة:** هل هي مدرجة ضمن المهن المؤهلة؟
+- **القدرة المالية:** هل يلزم إثبات أموال؟ وهل يختلف المبلغ بعدد أفراد الأسرة؟
+- **الفحص الطبي والأمني:** هل تُطلب شهادات صحية أو حسن سيرة؟
+
+لا تفترض أن استيفاء معظم الشروط يكفي. بعض الشروط إلزامية، وفقدان شرط أساسي واحد قد يؤدي إلى الرفض.
+
+### الخطوة 5: افهم معنى كل مدة زمنية
+
+قد يشير رقم السنوات في الإعلان إلى: مدة صلاحية التصريح، أو مدة التأشيرة، أو مدة الإقامة المطلوبة للتقدم للإقامة الدائمة، أو سنوات الخبرة المطلوبة، أو مدة معالجة الطلب، أو صلاحية اختبار اللغة. هذه مدد مختلفة ولا يجوز الخلط بينها. فتصريح العمل الصالح لثلاث سنوات لا يعني أن صاحبه يحصل على الإقامة الدائمة بعد ثلاث سنوات، وقد تحتسب بعض أنواع الإقامة ضمن المدة المطلوبة وبعضها لا. واسأل دائمًا: **ما نوع الإقامة التي يجب أن أحملها خلال الفترة المطلوبة حتى تُحتسب قانونيًا؟** وكما رأينا في المثال البريطاني، قد تتغير المدة نفسها بقرار حكومي.
+
+### الخطوة 6: ابحث عن القيود التي لا تظهر في العنوان
+
+اقرأ الشروط المتعلقة بـ:
+
+- إمكانية تغيير صاحب العمل أو الوظيفة، أو العمل لدى أكثر من جهة.
+- السماح بالعمل الحر.
+- إمكانية اصطحاب الزوج أو الزوجة والأبناء، وحقوقهم في العمل أو الدراسة.
+- إمكانية تمديد التصريح، وحالات إلغائه.
+- الحد المسموح للغياب خارج الدولة.
+- شروط الانتقال إلى نوع إقامة آخر.
+
+السماح لك بالعمل لا يعني أن أسرتك تملك الحقوق نفسها تلقائيًا؛ فقد يحتاج كل فرد إلى طلب مستقل. لذلك اجعل شروط الأسرة جزءًا من تقييم البرنامج، لا تفصيلًا يؤجل إلى ما بعد السفر.
+
+## سادسًا: كيف تعرف أن البرنامج يمنح مسارًا حقيقيًا للإقامة الدائمة؟
+
+عبارة مثل «فرصة عمل مع إمكانية الإقامة الدائمة» لا تثبت وجود مسار قانوني. ابحث عن أربعة عناصر:
+
+1. **مسار قانوني منشور:** اسم البرنامج أو الفئة التي تسمح بالانتقال، في صفحة حكومية تشرح شروطه، لا في كلام وسيط أو مكتب توظيف.
+2. **شروط الانتقال:** هل يشترط قضاء مدة معينة في العمل؟ أو الاحتفاظ بصاحب العمل نفسه؟ أو ترشيحًا حكوميًا؟ أو متطلبات لغة وتعليم؟ أو طلبًا جديدًا؟ أو نظام نقاط؟
+3. **هل الانتقال مضمون أم تنافسي؟** هناك فرق كبير بين برنامج يسمح بالتقدم عند استيفاء شروط، وبرنامج يعتمد على النقاط أو الدعوات. ففي Express Entry الكندي، دخول المجموعة لا يساوي الدعوة للتقدم.
+4. **شروط الحفاظ على الإقامة بعد الحصول عليها:** كالغياب وفترات الإقامة الفعلية والالتزام بالقانون.
+
+وجود مسار لا يعني أن كل العاملين مؤهلون له.
+
+## سابعًا: علامات تحذيرية قبل دفع أي رسوم
+
+ليس كل إعلان عمل بالخارج احتياليًا، ووجود وسيط لا يعني تلقائيًا أن الفرصة غير قانونية، لكن توجد إشارات تستحق التوقف:
+
+- **ضمان الإقامة الدائمة:** اطلب اسم البرنامج الحكومي والصفحة الرسمية التي تثبت ذلك. الوعود الشفهية ليست دليلًا قانونيًا.
+- **طلب مبلغ مقابل عرض عمل دون مستندات واضحة:** تحقق من هوية الجهة والأساس القانوني للرسوم ومن المسؤول عن دفعها، وفرّق بين الرسوم الحكومية ومبالغ الوسطاء.
+- **عدم ذكر اسم التأشيرة:** عبارة مثل «عقد عمل وإقامة في أوروبا» دون تحديد الدولة والتأشيرة والجهة المسؤولة لا تكفي لاتخاذ قرار.
+- **شعارات حكومية بلا رابط رسمي:** الشعار على صورة إعلانية لا يثبت اعتماد البرنامج. انتقل إلى الموقع الحكومي بنفسك وابحث عن البرنامج.
+- **طلب مستندات حساسة قبل التحقق من الجهة:** لا ترسل جواز سفرك أو بياناتك المالية لجهة لم تتحقق منها.
+- **اختلاف الإعلان عن الموقع الرسمي:** إذا اختلف الراتب أو المدة أو الشروط، فالمرجع هو أحدث نسخة رسمية، واطلب توضيحًا مكتوبًا.
+
+## ثامنًا: قائمة مراجعة قبل التقديم
+
+| السؤال | ما الذي يجب التأكد منه؟ |
+| --- | --- |
+| ما اسم البرنامج؟ | الاسم الرسمي الكامل |
+| من المسؤول عنه؟ | الجهة الحكومية المختصة |
+| ما نوع التصريح؟ | عمل مؤقت أم إقامة دائمة أم مسار آخر |
+| هل أنا مؤهل؟ | مطابقة جميع الشروط الأساسية |
+| هل الوظيفة مؤهلة؟ | المسمى والتصنيف والمهام |
+| هل صاحب العمل معتمد؟ | وضعه ضمن البرنامج |
+| ما مدة التصريح؟ | تاريخ البداية والانتهاء |
+| هل يمكن تمديده؟ | الشروط والإجراءات |
+| هل يوجد طريق للإقامة الدائمة؟ | اسم المسار وشروطه الحالية |
+| هل يوجد نظام نقاط؟ | الحد الأدنى وآلية الاختيار |
+| ماذا عن الأسرة؟ | شروط المرافقين وحقوقهم |
+| ما الرسوم؟ | الحكومية وغيرها |
+| أين أقدم؟ | بوابة التقديم الرسمية |
+| متى حُدّثت الشروط؟ | تاريخ آخر تحديث رسمي، وهل هناك تعديلات قادمة |
+
+## تاسعًا: مثال تطبيقي لفحص عرض عمل
+
+لنفترض أنك وجدت إعلانًا يقول: «شركة في دولة أجنبية توفر عقود عمل للعمال المهرة، مع تصريح عمل وإمكانية الحصول على الإقامة الدائمة مستقبلًا». قبل إرسال سيرتك أو دفع رسوم تسجيل، اسأل:
+
+1. **ما نوع تصريح العمل؟** إن كان مرتبطًا بصاحب عمل، فتغيير الجهة قد يتطلب إجراءات إضافية.
+2. **هل الشركة معتمدة؟** المطلوب اعتمادها ضمن البرنامج، لا مجرد وجودها التجاري.
+3. **هل الوظيفة مؤهلة؟** تحقق من المسمى والمهام ومتطلبات الأجر والخبرة.
+4. **ما المقصود بإمكانية الإقامة الدائمة؟** هل يوجد برنامج حكومي يسمح بذلك، أم أنها عبارة تسويقية؟
+5. **هل أنت مؤهل لذلك البرنامج؟** قد تناسبك الوظيفة ولا تحقق شرط اللغة أو الخبرة أو التعليم في برنامج الإقامة.
+6. **ماذا يحدث إذا انتهى العقد؟** هل يمكن التمديد أو الانتقال إلى صاحب عمل آخر؟ وهل توجد مهلة للبحث عن وظيفة بديلة؟
+
+بعد الإجابة تقيّم الفرصة بناءً على وضعها القانوني الحقيقي، لا على صياغة الإعلان.
+
+## عاشرًا: الإقامة الدائمة والإقامة طويلة الأجل والجنسية
+
+- **الإقامة المؤقتة:** تسمح بالإقامة لفترة محددة أو لغرض معين، كالعمل أو الدراسة.
+- **الإقامة الدائمة:** تمنح حق الإقامة طويل الأجل وفق نظام الدولة، مع شروط للحفاظ عليه.
+- **الإقامة طويلة الأجل:** مصطلح تستخدمه بعض الأنظمة لوصف وضع مستقر بحقوق معينة، وله تعريف وشروط خاصة، وليس مرادفًا دائمًا للإقامة الدائمة.
+- **الجنسية:** تمنح صفة المواطن وما يرتبط بها من حقوق والتزامات.
+
+لذلك لا تفترض أن وضع المقيم طويل الأجل في الاتحاد الأوروبي يعني الجنسية، أو حرية العمل والانتقال دون قيود في كل دول الاتحاد. اقرأ دائمًا الحقوق المرتبطة بالوضع الذي يمنحه البرنامج نفسه.
+
+## أسئلة شائعة
+
+### هل تصريح العمل يعني أنني حصلت على الإقامة الدائمة؟
+
+لا. تصريح العمل يمنح حق العمل وفق شروط محددة، والإقامة الدائمة وضع مختلف. قد يسمح برنامج معين بالانتقال من العمل المؤقت إلى الإقامة الدائمة، لكن ذلك يتطلب استيفاء شروط مستقلة.
+
+### هل يمكنني الحصول على الإقامة الدائمة دون عرض عمل؟
+
+في بعض الدول والبرامج نعم، فبعض فئات الهجرة لا تشترط عرض عمل. ففي برنامج العمال المهرة الفيدرالي الكندي عرض العمل غير مطلوب، لكن من لا يملك عرضًا صالحًا عليه إثبات توفر أموال كافية، وقد يمنح العرض الصالح نقاطًا. وهذا يختلف من فئة لأخرى، فبعض البرامج تشترط عرضًا أو شهادة تأهيل.
+
+### هل العمل لمدة خمس سنوات يضمن الإقامة الدائمة؟
+
+لا توجد قاعدة عالمية بذلك. وفي بريطانيا مثلًا، كانت الخمس سنوات هي المدة المعتادة لحاملي Skilled Worker، لكن المسار المعتاد يصبح عشر سنوات لمعظمهم ابتداءً من 27 يناير 2027، مع مسارات خمس سنوات لفئات محددة بشروطها. ونوع التأشيرة والغياب واللغة والدخل وغيرها قد تؤثر أيضًا.
+
+### هل يمكنني تغيير صاحب العمل بعد الحصول على تصريح العمل؟
+
+يعتمد على نوع التصريح. بعض التصاريح مرتبطة بصاحب عمل معين وتتطلب موافقة أو طلبًا جديدًا عند الانتقال، وبعضها مفتوح ضمن قيود قانونية.
+
+### هل يمكنني اصطحاب أسرتي بتصريح العمل؟
+
+في بعض الدول والبرامج يمكن لأفراد الأسرة التقدم للحصول على تصاريح تابعة، لكن الحقوق والشروط تختلف. لا تفترض أن الزوج أو الزوجة والأبناء سيحصلون تلقائيًا على حق العمل أو الدراسة.
+
+### هل الإقامة الدائمة تسمح لي بالحصول على الجنسية؟
+
+قد تتيح لك التقدم بعد استيفاء شروط التجنس، لكنها لا تمنحها تلقائيًا، وتختلف الشروط من دولة لأخرى.
+
+### هل أستطيع التقديم للإقامة الدائمة وأنا خارج الدولة؟
+
+توجد برامج تسمح بذلك وبرامج تعتمد على إقامة أو خبرة سابقة داخل الدولة. ففي برنامج العمال المهرة الفيدرالي الكندي مثلًا يمكن أن تكون الخبرة المؤهلة داخل كندا أو خارجها. ارجع إلى شروط الفئة المحددة.
+
+### هل عرض العمل الرسمي يضمن التأشيرة؟
+
+لا. قد يكون عرض العمل أحد المتطلبات، لكن الموافقة من اختصاص الجهة الحكومية، ويجب أن يستوفي صاحب العمل والوظيفة والمتقدم جميع الشروط.
+
+### كيف أعرف أن مكتب التوظيف يقدم فرصة قانونية؟
+
+تحقق من تسجيل المكتب وترخيصه حيث يُطلب ذلك، ومن هوية صاحب العمل وصحة العرض، واسم برنامج الهجرة، والجهة الحكومية المسؤولة. ولا تدفع رسومًا بناءً على وعود شفهية أو مستندات لا يمكن التحقق منها.
+
+## الخلاصة
+
+الفرق بين تصريح العمل والإقامة الدائمة ليس اختلاف أسماء وثائق، بل اختلاف في الحقوق والالتزامات والاستقرار. قد يكون تصريح العمل بداية جيدة لمسارك المهني في الخارج، وقد يكون خطوة ضمن مسار هجرة أطول، لكنه لا يصبح مسارًا للإقامة الدائمة إلا إذا سمح القانون بذلك واستوفيت الشروط. وقد رأينا في المثال البريطاني أن الشروط نفسها قد تتغير في فترة قصيرة.
+
+قبل أي قرار، تأكد من اسم التصريح، والجهة التي تصدره، والوظيفة المسموح بها، ومدة الصلاحية، وإمكانية التمديد، وشروط الانتقال إلى الإقامة الدائمة بحسب القواعد الحالية. ولا تجعل عبارة «فرصة عمل مع إقامة دائمة» سببًا كافيًا للتقديم أو دفع المال: اطلب اسم البرنامج الحكومي، واقرأ شروطه بنفسك، وتحقق من كل معلومة من مصدرها الرسمي.
+
+## مقالات ذات صلة
+
+- [أفضل الدول للهجرة والعمل في 2027](/blog/best-countries-to-migrate-and-work-2027)
+- [ماذا تفعل بعد قبولك في منحة دراسية؟](/blog/what-to-do-after-scholarship-acceptance)
+- [الدراسة في أوروبا بميزانية محدودة 2027](/blog/study-in-europe-budget-2027-guide)
+
+---
+
+## المصادر الرسمية
+
+راجع هذه المصادر مجددًا قبل أي إجراء، لأن القواعد قد تتغير:
+
+- [الحكومة الكندية: برنامج العمال المهرة الفيدرالي](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html)
+- [الحكومة الكندية: شروط عروض العمل في Express Entry](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/job-offer.html)
+- [الحكومة الكندية: تعديلات 2026 على Express Entry](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/changes.html)
+- [الحكومة الكندية: Express Entry](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html)
+- [الحكومة البريطانية: نص التعديلات HC 791](https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026-accessible)
+- [الحكومة البريطانية: المذكرة التفسيرية لـ HC 791](https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/explanatory-memorandum-to-the-statement-of-changes-in-immigration-rules-hc-791-10-december-2026-accessible)
+- [الحكومة البريطانية: تأشيرة العامل الماهر](https://www.gov.uk/skilled-worker-visa)
+- [مكتبة مجلس العموم البريطاني: تغييرات قواعد التأشيرة والتسوية](https://commonslibrary.parliament.uk/research-briefings/cbp-10267/)
+- [المفوضية الأوروبية: هل أنت مقيم بالفعل في الاتحاد الأوروبي؟](https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/already-eu_en)
+- [المفوضية الأوروبية: المقيمون طويلو الأجل](https://home-affairs.ec.europa.eu/policies/migration-and-asylum/migrant-integration/eu-long-term-residence_en)
+
+## تنويه قانوني وتحريري
+
+هذا المقال دليل معلوماتي عام، وليس استشارة قانونية ولا قرارًا بشأن أهلية أي شخص للهجرة أو العمل في دولة معينة. تخضع التأشيرات وتصاريح العمل والإقامة الدائمة لقوانين وتعليمات رسمية قد تتغير، لذا راجع الموقع الحكومي المختص قبل التقديم أو دفع أي رسوم أو اتخاذ قرارات تتعلق بالسفر والعمل.
+
+تاريخ آخر مراجعة تحريرية: 17 ديسمبر 2026.`,
+      },
+      en: {
+        lang: "en",
+        dir: "ltr",
+        region: "International",
+        title:
+          "Work Permit vs. Permanent Residency: How to Read Any Immigration Program's Requirements Before You Apply",
+        summary:
+          "Getting a work permit in a foreign country does not mean you have become a permanent resident there. This guide explains the difference between a work permit and permanent residency, the rights each status carries, and how to read the requirements of immigration and work programs and verify the responsible authority before paying any fee or making travel decisions, with official examples from Canada, the United Kingdom, and the European Union.",
+        tags: [
+          "work permit",
+          "permanent residency",
+          "immigration and working abroad",
+          "immigration programs",
+          "immigration requirements",
+          "work visas",
+          "immigrating to Canada",
+          "immigrating to Europe",
+          "immigrating to the UK",
+        ],
+        coverImageAlt:
+          "Illustration comparing a temporary work permit with permanent residency abroad",
+        content: `When someone looks for a job abroad, they may come across an ad for a two-year work permit, a visa that allows work and residence, or an immigration program for skilled workers that lets them apply for permanent residency. These terms can look alike in some ads, but they may refer to completely different legal statuses.
+
+This is where one of the most common mistakes begins: believing that getting a job abroad, or obtaining a work permit, automatically means you hold the right to permanent residency. In fact, the two statuses are different, and one does not necessarily lead to the other. A country may let you work for a fixed period with no direct path to settlement, while another may allow certain categories to move from temporary to permanent residence under additional conditions.
+
+So it is not enough to know a program's name or the salary on offer. What matters is understanding what you will legally receive once approved, what rights that status gives you, and what happens when the permit expires. In this guide we explain the differences, then give you a method for examining the requirements of any work or immigration program.
+
+> **Methodological note:** Immigration laws differ from one country to another, and between visa types within the same country, and they can change quickly. The examples here are illustrative; always refer to the official requirements in force when you apply.
+
+## 1. What is a work permit?
+
+A work permit is a legal authorization that allows a foreign national to carry out specific work in a country whose citizenship they do not hold, under the conditions and restrictions set by the competent government authority. Put simply: the country lets you work on its territory, but it does not necessarily give you the right to permanent residence or unlimited settlement.
+
+Its nature varies by country and program. It may be:
+
+- Tied to a specific employer.
+- Valid with more than one employer under certain conditions.
+- Open, not tied to a single employer, where the law allows it.
+- Tied to a specific job, professional sector, or project.
+- Temporary, ending on a fixed date or when a legal condition is met.
+
+Do not assume that all work permits carry the same rights. In Canada, for example, the government explains that a work permit is a document that allows someone who is not a citizen or permanent resident to work in Canada, and that some permits are tied to a specific employer while others are open within legal limits. The key point is that the permit grants the right to work under its terms, and does not by itself mean permanent residency.
+
+## 2. What is permanent residency?
+
+Permanent residency is a legal status a country grants to a foreign national that allows them to live there long term without being bound to a temporary work permit in the same way. Its rights are usually broader than those of a temporary work permit, but the details differ from country to country. Depending on local law, they may include:
+
+- Living in the country without a continuing tie to a single employer.
+- Working for different employers under the applicable rules.
+- Changing jobs without needing a new permit of the same kind.
+- Benefiting from certain services and social rights, subject to eligibility conditions.
+- Applying for citizenship later if the person meets naturalization requirements.
+
+But permanent residency does not automatically mean citizenship, and it does not exempt its holder from the country's laws or from the conditions for keeping the status. Some countries set conditions on physical presence, periods of absence, or compliance with the law, and breaching them can lead to losing the status.
+
+### Does permanent residency mean you have become a citizen?
+
+No. A permanent resident keeps the citizenship of their home country and holds the right of residence in the host country under its law. A citizen holds the country's nationality and the political and civil rights that come with it. Some countries allow permanent residents to apply for citizenship after certain conditions, but permanent residency is neither citizenship nor a guarantee of it.
+
+## 3. The difference between a work permit and permanent residency
+
+| Point of comparison | Work permit | Permanent residency |
+| --- | --- | --- |
+| Main purpose | Allows work under specific conditions | Grants a long-term right of residence |
+| Duration | Usually fixed or tied to the permit's conditions | Long term, with conditions to maintain the status |
+| Tie to employer | May be tied to a specific employer | Usually not tied to a single employer |
+| Changing jobs | May require approval or a new permit | Broader, according to local law |
+| Ending of status | When the permit expires or its conditions are no longer met | Does not end in the same way, but can be lost for legal reasons |
+| Work | Within the scope of the permission granted | Often broader than a temporary permit |
+| Citizenship | Does not grant citizenship | May allow applying for it later, subject to conditions |
+| Renewal | Depends on the permit type and extension procedures | Subject to rules for maintaining residence and renewing documents |
+
+This comparison is illustrative and is not a substitute for the law of a specific country.
+
+### An example that shows the difference
+
+Someone receives a job offer in a foreign country and applies for a work permit for a fixed period. Once approved, they work legally. What happens when the period ends? It depends on the country's law and the type of residence:
+
+1. They may be able to request an extension if they still meet the conditions.
+2. They may be able to change employers after completing certain procedures.
+3. They may qualify for another program leading to permanent residency.
+4. They may have to leave if their right of residence has ended and they have no other legal status.
+
+So working for several years should not be treated as an acquired right to permanent residency. The right question is not "how many years will I work?" but: **does the type of permit I will receive allow this period to count toward a path to permanent residency, and what other conditions apply?**
+
+## 4. Can a work permit turn into permanent residency?
+
+Yes, in some countries and programs, but not automatically and not with a guarantee. Experience inside the country may be one element of eligibility, but it is not the only one. Conditions that may be assessed include:
+
+- The length of prior legal residence and the type of permission the person held.
+- The nature of the job, its occupational classification, and the accepted years of experience.
+- Education level and the required language proficiency.
+- Income or financial capacity.
+- Compliance with residence conditions and not exceeding permitted periods of absence.
+- Medical and security checks when requested.
+- A job offer or nomination from a competent body, if the program requires it.
+
+Not all of these are required in every program, and a condition in one program does not mean it exists in another.
+
+### Example 1: Canada
+
+Canada has several permanent residence programs, including skilled worker programs under the Express Entry system. The Canadian government explains that the [Federal Skilled Worker Program (FSWP)](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html) is for people with skilled work experience, and that this experience can be **inside or outside Canada**, provided it is in an occupation in TEER categories 0, 1, 2 or 3, is paid, was gained within the last 10 years, amounts to at least one year of continuous work (or 1,560 hours), and matches the duties set out in the occupation's National Occupational Classification (NOC) description.
+
+This example involves two points systems that must not be confused:
+
+- **The 67-out-of-100 requirement:** calculated from the program's selection factors (language, education, experience, age, arranged employment, and adaptability). Someone who scores below 67 does not qualify for the program. The government stresses that these points are different from the points used to rank profiles.
+- **CRS points:** used to rank profiles inside the Express Entry pool after eligibility, and they drive the chance of receiving an invitation to apply.
+
+Here are five important points:
+
+- Getting a temporary work permit in Canada is not the same as applying to the FSWP; they are two different paths.
+- Creating an Express Entry profile does not mean receiving an invitation to apply, nor final approval of permanent residence.
+- **A job offer is not a general requirement for every FSWP applicant.** Someone without a valid offer must show they have enough funds, while someone who is legally working in Canada and has a valid offer does not need to show proof of funds. A valid offer may earn points under the "arranged employment" factor in the 100-point grid (up to 10 points). It is a requirement in some other programs or cases: under the Federal Skilled Trades Program (FSTP), either a valid job offer or a certificate of qualification in the trade is accepted, and some Provincial Nominee Program streams may require a valid offer, depending on the program.
+- **The November 3, 2026 changes:** a Labour Market Impact Assessment (LMIA) is no longer needed for a job offer to be accepted under Express Entry, and having an LMIA no longer gives extra CRS points or priority to a profile. An officer still assesses whether the offer is genuine.
+- **Distinguish the job offer requirement from the LMIA requirement:** what changed is the LMIA requirement, not the existence of a job offer requirement in the programs that have one. As for CRS points, job offer points were reintroduced under a new factor called Labour Market Integration, but they are awarded only for a valid offer in an occupation on the high-wage list (100, 70, or 50 points depending on the wage level), and they are not combined with points for Canadian work experience. Eligibility for the FSWP and FSTP themselves is not limited to high-wage offers; an offer in an eligible job in TEER 0 to 3 (or the categories set for each program) is enough. So do not assume that "job offers no longer earn points": they still do, under the conditions described.
+
+Check the [Express Entry job offer requirements](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/job-offer.html) and the official "What has changed" page before building any plan, because the rules may change again.
+
+Official sources:
+
+- [Federal Skilled Worker Program](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html)
+- [Express Entry job offer requirements](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/job-offer.html)
+- [2026 changes to Express Entry](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/changes.html)
+
+### Example 2: The United Kingdom (an important change)
+
+The [Skilled Worker visa](https://www.gov.uk/skilled-worker-visa) lets you work in the UK for an approved employer, provided you meet the visa requirements, including an eligible job, salary, sponsorship, and language requirements under the applicable rules. But it does not mean you have directly obtained permanent residence, known there as Indefinite Leave to Remain (ILR).
+
+**Why you should not rely on old articles here:** the qualifying period for ILR used to be stated as five years for Skilled Worker holders, but the system is changing. On 10 December 2026 the Home Office laid the changes known as [HC 791](https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026-accessible), and the [explanatory memorandum](https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/explanatory-memorandum-to-the-statement-of-changes-in-immigration-rules-hc-791-10-december-2026-accessible) explains that they begin implementing the new "earned settlement" framework. According to these documents, **from 27 January 2027** a new rule makes the normal pathway for Skilled Worker holders ten years instead of five. That means these rules have not yet started as of this article's publication date (17 December 2026), but they are close, so anyone considering this route should plan for them.
+
+At the same time, five-year pathways should not be presented as a single exception that applies to everyone. There are four different cases, each with its own conditions:
+
+1. **Higher earners:** someone paid at least £50,271 a year by their sponsor may continue to qualify for settlement after five years. The rule text also requires the salary to meet the going rate for the job, in addition to the other settlement requirements, including that the sponsor is still approved and confirms it still needs the worker. This pathway is available on a "one-off opportunity" basis, and the applicant must apply within 28 days of completing the five years.
+2. **Eligible public service jobs:** some jobs at RQF level 6 (bachelor's degree level) or above listed in Table 3 of Appendix Skilled Occupations may remain on the five-year pathway, because this reflects the nature of the occupation rather than salary at the time of applying. The "one-off opportunity" rule and the 28-day window that apply to the salary route do not apply to them.
+3. **Transitional arrangements:** there is transitional protection aimed at specific categories of care workers and specified health and education jobs below RQF 6, for those who applied to enter or switch into the route before the publication of the Immigration White Paper in May 2025 (the rule text specifies 12 May 2025). Care workers relying on it must show earnings of at least £25,000 over the preceding 12 months, with flexibility for permitted absences such as maternity or sick leave. These arrangements also follow the "one-off opportunity" rule and the 28-day window.
+4. **People holding permission that runs beyond five years:** someone who, when the changes begin, holds permission extending beyond their five-year period, or who has already completed five years before 27 January 2027, is covered by special provisions that let them apply before their existing permission expires.
+
+The practical result: do not calculate your settlement date in the UK on a "five years" basis without checking your own status. First work out your category: are you a higher earner, in a listed public service job, under a transitional arrangement, or holding existing permission? And do not generalize the 28-day window to everyone working in an RQF 6 or above job. Then keep following the government pages, because implementation details and guidance will be published when the rules take effect.
+
+Sources:
+
+- [The HC 791 statement of changes, UK Government](https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026-accessible)
+- [Explanatory memorandum to HC 791, UK Government](https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/explanatory-memorandum-to-the-statement-of-changes-in-immigration-rules-hc-791-10-december-2026-accessible)
+- [Skilled Worker visa, UK Government](https://www.gov.uk/skilled-worker-visa)
+- [House of Commons Library: visa and settlement rule changes after the White Paper](https://commonslibrary.parliament.uk/research-briefings/cbp-10267/)
+
+### Example 3: The European Union
+
+The European Commission explains that someone who has resided legally and continuously for five years in a Member State **may be entitled** to "long-term resident" status. Applying becomes possible after this period, but it is not automatic: the applicant must show stable, regular and sufficient financial resources and have health insurance. The country concerned may also require integration conditions, such as tests of language and knowledge of the country's history, and may require proof of appropriate accommodation. The country may refuse the application if the conditions are not met or if it considers the applicant a threat to public policy or public security. Short absences (under six months in a row and no more than ten months in total during the five years) do not interrupt the residence period, but the status can be lost if its holder is absent from EU territory for more than 12 months in a row.
+
+This framework applies in **25 of the 27 EU countries**, and does not include Denmark and Ireland, so the rule should not be generalized. The Commission has also proposed a recast of the directive governing this status, so follow its official page for any amendment.
+
+It is a mistake to treat this as automatic permanent residence after five years in any European country. National details, the way the period is calculated, and exceptions differ. Long-term resident status is not European citizenship, and it gives rights comparable to those of nationals of the host country in specified areas, not the full rights of a citizen. Nor does it grant unrestricted freedom to move and work across all EU countries: someone who wants to live and work in a second country must apply for and obtain a residence permit there, and that country may set quotas or examine the labor market before allowing work.
+
+Official sources:
+
+- [European Commission: Already in the EU?](https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/already-eu_en)
+- [European Commission: EU long-term residence](https://home-affairs.ec.europa.eu/policies/migration-and-asylum/migrant-integration/eu-long-term-residence_en)
+
+## 5. How to read the requirements of any immigration or work program
+
+Many people read the program's title and then jump straight to the salary, benefits, and application date. It is safer to read the program from the inside and understand the relationship between its conditions and the legal status you will receive. Follow these steps.
+
+### Step 1: Identify the program type precisely
+
+Ask: does it grant a temporary work permit, a work-related residence visa, or direct access to apply for permanent residency? And look on the official page for the legal term used:
+
+| Term | Meaning |
+| --- | --- |
+| Work Permit | Authorization to work |
+| Temporary Work Visa | A temporary work visa |
+| Temporary Residence Permit | A temporary residence permit |
+| Permanent Residence / Permanent Resident | Permanent residency / a permanent resident |
+| Settlement | Permanent legal settlement in some systems |
+| Indefinite Leave to Remain | Residence with no time limit in the UK |
+| Long-Term Resident | A long-term resident |
+| Employer-Specific Work Permit | A permit tied to a specific employer |
+| Open Work Permit | A work permit that is open within its conditions |
+| Sponsorship | Employer sponsorship under the relevant system |
+| Pathway to Permanent Residence | A possible path to permanent residency |
+
+Do not rely on translation alone; a term may carry a special legal meaning in a particular country.
+
+### Step 2: Know which authority issues the approval
+
+Is it the immigration ministry? A specialized government department? A recruitment agency or a private company? A recruitment agency in the picture does not mean it has the authority to grant visas or residence. In Canada, Immigration, Refugees and Citizenship Canada handles the immigration procedures within its remit; in the UK the Home Office runs the immigration and visa system; and the European Commission explains the general framework, but national procedures require checking with each country's government authorities.
+
+**An important rule: a company's advertisement is not a substitute for the decision of the government authority.**
+
+### Step 3: Understand the employer requirement
+
+If the program depends on a job offer, check:
+
+1. Is the employer approved or eligible to hire foreign nationals under the program?
+2. Is the job itself eligible?
+3. Is there a written contract or job offer?
+4. Does the job title match the actual duties?
+5. Is there a minimum wage?
+6. Are there special requirements on working hours or the nature of the contract?
+7. Must the employer complete a government procedure before the worker applies?
+
+In some systems it is not enough for the company to exist; it must be approved under the relevant immigration system. The UK's Skilled Worker guidance stresses the importance of an approved employer, a certificate of sponsorship, an eligible job, and salary requirements.
+
+### Step 4: Read the eligibility conditions item by item
+
+Do not settle for the phrase "suitable for skilled workers". Check the criteria:
+
+- **Age:** Are there limits? Is age counted at registration, application, or decision?
+- **Education:** Is a university degree required? Must the credential be assessed by a recognized body?
+- **Experience:** Must it be paid? In a specific field? Is experience outside the country accepted?
+- **Language:** Which approved test? What is the minimum for each skill?
+- **Occupation:** Is it on the list of eligible occupations?
+- **Financial capacity:** Is proof of funds needed? Does the amount vary with family size?
+- **Medical and security checks:** Are health certificates or police certificates required?
+
+Do not assume that meeting most conditions is enough. Some conditions are mandatory, and missing one essential condition can lead to refusal.
+
+### Step 5: Understand what each time period means
+
+A number of years in an ad may refer to: the validity of the permit, the length of the visa, the residence period required to apply for permanent residency, the years of experience required, the processing time, or the validity of the language test. These are different periods and must not be confused. A work permit valid for three years does not mean its holder gets permanent residency after three years, and some types of residence count toward the required period while others do not. Always ask: **what type of residence must I hold during the required period for it to count legally?** And as the UK example showed, the period itself can change by government decision.
+
+### Step 6: Look for restrictions that do not appear in the title
+
+Read the conditions on:
+
+- Whether you can change employer or job, or work for more than one employer.
+- Whether self-employment is allowed.
+- Whether you can bring a spouse and children, and their rights to work or study.
+- Whether the permit can be extended, and the cases in which it can be cancelled.
+- The permitted limit of absence outside the country.
+- The conditions for moving to another type of residence.
+
+Being allowed to work does not mean your family automatically has the same rights; each person may need a separate application. So make family conditions part of your assessment of the program, not a detail postponed until after travel.
+
+## 6. How do you know a program gives a real path to permanent residency?
+
+A phrase like "a job opportunity with the possibility of permanent residency" does not prove that a legal path exists. Look for four elements:
+
+1. **A published legal path:** the name of the program or category that allows the transition, on a government page explaining its conditions, not in the words of an intermediary or a recruitment office.
+2. **Conditions for transition:** does it require a certain period of work? Keeping the same employer? A government nomination? Language and education requirements? A new application? A points system?
+3. **Is the transition guaranteed or competitive?** There is a big difference between a program that lets you apply once you meet the conditions and one that relies on points or invitations. In Canada's Express Entry, entering the pool does not equal an invitation to apply.
+4. **Conditions for keeping residence after obtaining it:** such as absences, actual periods of residence, and compliance with the law.
+
+The existence of a path does not mean every worker is eligible for it.
+
+## 7. Warning signs before paying any fee
+
+Not every job ad abroad is fraudulent, and the presence of an intermediary does not automatically mean the opportunity is illegal, but some signals deserve a pause:
+
+- **A guarantee of permanent residency:** ask for the name of the government program and the official page that proves it. Verbal promises are not legal evidence.
+- **A request for money in exchange for a job offer without clear documents:** verify the identity of the party, the legal basis for the fees, and who is responsible for paying them, and distinguish government fees from intermediaries' charges.
+- **No visa name given:** a phrase like "work contract and residence in Europe" without specifying the country, the visa, and the responsible authority is not enough to make a decision.
+- **Government logos with no official link:** a logo on an advertising image does not prove the program is approved. Go to the government website yourself and look for the program.
+- **A request for sensitive documents before verifying the party:** do not send your passport or financial information to a party you have not verified.
+- **The ad differs from the official website:** if the salary, duration, or conditions differ, the reference is the latest official version; ask for a written clarification.
+
+## 8. A checklist before applying
+
+| Question | What to confirm |
+| --- | --- |
+| What is the program's name? | The full official name |
+| Who is responsible for it? | The competent government authority |
+| What type of permit is it? | Temporary work, permanent residency, or another path |
+| Am I eligible? | Matching all the basic conditions |
+| Is the job eligible? | Title, classification, and duties |
+| Is the employer approved? | Their status under the program |
+| How long is the permit? | Start and end dates |
+| Can it be extended? | Conditions and procedures |
+| Is there a path to permanent residency? | The path's name and its current conditions |
+| Is there a points system? | The minimum and the selection mechanism |
+| What about family? | Conditions and rights of accompanying members |
+| What are the fees? | Government and other |
+| Where do I apply? | The official application portal |
+| When were the conditions last updated? | The date of the last official update, and whether changes are coming |
+
+## 9. A practical example: vetting a job offer
+
+Suppose you find an ad saying: "A company in a foreign country offers work contracts for skilled workers, with a work permit and the possibility of permanent residency in the future." Before sending your CV or paying a registration fee, ask:
+
+1. **What type of work permit is it?** If it is tied to an employer, changing employers may require extra procedures.
+2. **Is the company approved?** What matters is approval under the program, not just its commercial existence.
+3. **Is the job eligible?** Check the title, duties, and salary and experience requirements.
+4. **What does "the possibility of permanent residency" mean?** Is there a government program that allows it, or is it a marketing phrase?
+5. **Are you eligible for that program?** The job may suit you while you do not meet the language, experience, or education condition of the residency program.
+6. **What happens if the contract ends?** Can it be extended or moved to another employer? Is there a grace period to look for a replacement job?
+
+After answering, you assess the opportunity by its real legal status, not by the wording of the ad.
+
+## 10. Permanent residence, long-term residence, and citizenship
+
+- **Temporary residence:** allows residence for a fixed period or a specific purpose, such as work or study.
+- **Permanent residence:** grants the right of long-term residence under the country's system, with conditions to maintain it.
+- **Long-term residence:** a term used by some systems to describe a stable status with certain rights, with its own definition and conditions; it is not always a synonym for permanent residence.
+- **Citizenship:** grants the status of citizen and the rights and obligations that go with it.
+
+So do not assume that long-term resident status in the European Union means citizenship, or unrestricted freedom to work and move in all EU countries. Always read the rights attached to the status the program itself grants.
+
+## Frequently asked questions
+
+### Does a work permit mean I have obtained permanent residency?
+
+No. A work permit grants the right to work under specific conditions, and permanent residency is a different status. A particular program may allow a move from temporary work to permanent residency, but that requires meeting separate conditions.
+
+### Can I get permanent residency without a job offer?
+
+In some countries and programs, yes; some immigration categories do not require a job offer. In Canada's Federal Skilled Worker Program a job offer is not required, but someone without a valid offer must show proof of sufficient funds, and a valid offer may earn points. This varies from one category to another, as some programs require an offer or a certificate of qualification.
+
+### Does working for five years guarantee permanent residency?
+
+There is no universal rule to that effect. In the UK, for example, five years was the usual period for Skilled Worker holders, but the normal pathway becomes ten years for most of them from 27 January 2027, with five-year pathways for specific categories under their own conditions. Visa type, absences, language, income, and other factors may also matter.
+
+### Can I change employers after getting a work permit?
+
+It depends on the type of permit. Some permits are tied to a specific employer and require approval or a new application when moving, and some are open within legal limits.
+
+### Can I bring my family with a work permit?
+
+In some countries and programs, family members can apply for dependent permits, but the rights and conditions differ. Do not assume that a spouse and children will automatically get the right to work or study.
+
+### Does permanent residency let me obtain citizenship?
+
+It may allow you to apply after meeting naturalization conditions, but it does not grant citizenship automatically, and the conditions differ from country to country.
+
+### Can I apply for permanent residency while outside the country?
+
+Some programs allow it and others rely on prior residence or experience inside the country. In Canada's Federal Skilled Worker Program, for example, qualifying experience can be inside or outside Canada. Refer to the conditions of the specific category.
+
+### Does an official job offer guarantee a visa?
+
+No. A job offer may be one of the requirements, but approval is up to the government authority, and the employer, the job, and the applicant must all meet every condition.
+
+### How do I know whether a recruitment office is offering a legal opportunity?
+
+Check the office's registration and licensing where required, the employer's identity and the validity of the offer, the name of the immigration program, and the responsible government authority. And do not pay fees based on verbal promises or documents that cannot be verified.
+
+## Conclusion
+
+The difference between a work permit and permanent residency is not a difference in the names of documents, but in rights, obligations, and stability. A work permit may be a good start to your career abroad, and it may be a step within a longer immigration path, but it becomes a path to permanent residency only if the law allows it and you meet the conditions. As the UK example showed, the conditions themselves can change in a short time.
+
+Before any decision, confirm the name of the permit, the authority that issues it, the job it allows, its validity period, whether it can be extended, and the conditions for moving to permanent residency under the current rules. And do not let the phrase "a job opportunity with permanent residency" be reason enough to apply or pay money: ask for the name of the government program, read its conditions yourself, and verify every piece of information from its official source.
+
+## Related Articles
+
+- [Best Countries to Migrate and Work in 2027](/blog/best-countries-to-migrate-and-work-2027)
+- [What to Do After a Scholarship Acceptance](/blog/what-to-do-after-scholarship-acceptance)
+- [Study in Europe on a Budget 2027](/blog/study-in-europe-budget-2027-guide)
+
+---
+
+## Official sources
+
+Review these sources again before any step, because rules may change:
+
+- [Government of Canada: Federal Skilled Worker Program](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html)
+- [Government of Canada: Express Entry job offer requirements](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/job-offer.html)
+- [Government of Canada: 2026 changes to Express Entry](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/changes.html)
+- [Government of Canada: Express Entry](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html)
+- [UK Government: HC 791 statement of changes](https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026-accessible)
+- [UK Government: explanatory memorandum to HC 791](https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/explanatory-memorandum-to-the-statement-of-changes-in-immigration-rules-hc-791-10-december-2026-accessible)
+- [UK Government: Skilled Worker visa](https://www.gov.uk/skilled-worker-visa)
+- [House of Commons Library: visa and settlement rule changes](https://commonslibrary.parliament.uk/research-briefings/cbp-10267/)
+- [European Commission: Already in the EU?](https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/already-eu_en)
+- [European Commission: EU long-term residence](https://home-affairs.ec.europa.eu/policies/migration-and-asylum/migrant-integration/eu-long-term-residence_en)
+
+## Legal and editorial disclaimer
+
+This article is a general informational guide, not legal advice and not a determination of any person's eligibility to immigrate or work in a particular country. Visas, work permits, and permanent residency are governed by official laws and instructions that may change, so consult the competent government website before applying, paying any fee, or making decisions about travel and work.
+
+Date of last editorial review: December 17, 2026.`,
+      },
+    },
+  },
 
   
 /*
