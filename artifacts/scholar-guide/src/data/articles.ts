@@ -7350,7 +7350,1565 @@ For the latest requirements, deadlines and application forms, use the following 
     },
   },
 },
-  
+ const author = {
+  slug: "romany-ibrahim-aziz",
+  name: {
+    ar: "روماني إبراهيم عزيز",
+    en: "Romany Ibrahim Aziz",
+  },
+  bio: {
+    ar: "اسمي روماني إبراهيم عزيز، مؤسس الموقع، وهدفي تقديم معلومات عملية ومصادر موثوقة تساعد القراء على فهم خيارات الدراسة والمنح والعمل والهجرة.",
+    en: "My name is Romany Ibrahim Aziz. I am the founder of this website, and my goal is to provide practical information and reliable sources to help readers understand study, scholarship, work and migration options.",
+  },
+};
+
+export const articles = [
+  {
+    id: "9",
+    slug: "sweden-scholarships-2027-2028-si-skovde-guide",
+    category: "europe",
+    defaultLang: "ar",
+    publishedAt: "2026-12-25",
+    lastReviewedAt: "2026-12-25",
+    readTime: 9,
+    coverImage: "/images/sweden-scholarships-2027-2028.webp",
+    author,
+    translations: {
+      ar: {
+        lang: "ar",
+        dir: "rtl",
+        region: "أوروبا – السويد",
+        title: "منح السويد 2027–2028: منحة SI وخصم جامعة Skövde وشروط التقديم للمصريين",
+        summary:
+          "دليل عملي يشرح شروط منحة SI، وساعات الخبرة العملية، ومواعيد التقديم، ومنحة جامعة Skövde الجزئية، وتكاليف الدراسة والإقامة في السويد.",
+        tags: [
+          "منح السويد",
+          "منحة SI",
+          "الدراسة في السويد",
+          "منح الماجستير",
+          "جامعة Skövde",
+        ],
+        coverImageAlt: "دليل منح الماجستير في السويد لعام 2027–2028",
+        content: `## هل يمكن للطلاب المصريين الحصول على منحة في السويد؟
+
+نعم. توجد فرص للطلاب المصريين الراغبين في دراسة الماجستير في السويد خلال العام الأكاديمي 2027–2028، لكن شروط التمويل والأهلية تختلف من منحة إلى أخرى.
+
+يركز هذا الدليل على خيارين:
+
+1. **Swedish Institute Scholarship for Global Professionals (SI):** منحة حكومية تستهدف المتقدمين الذين لديهم خبرة عملية وخبرة قيادية.
+2. **University of Skövde Master's Scholarships:** خصم جزئي من الرسوم الدراسية، وليس تمويلًا كاملًا للمعيشة.
+
+الفرق مهم؛ فقد تكون مؤهلًا لخصم جامعة Skövde دون استيفاء شرط الخبرة المطلوب لمنحة SI.
+
+## أولًا: منحة المعهد السويدي SI لعام 2027–2028
+
+منحة SI Scholarship for Global Professionals مخصصة لدراسة برامج ماجستير مؤهلة باللغة الإنجليزية في جامعات سويدية مشاركة.
+
+المنحة ليست مخصصة للبكالوريوس، ولا تناسب عادةً الخريج الجديد الذي لا يمتلك خبرة عملية كافية.
+
+### ماذا تغطي المنحة؟
+
+تشمل المزايا الأساسية المعلنة:
+
+- تغطية الرسوم الدراسية بالكامل، وتُدفع مباشرة إلى الجامعة.
+- مخصصًا شهريًا قدره 12,000 كرونة سويدية لتكاليف المعيشة خلال فترة الدراسة.
+- منحة سفر لمرة واحدة قدرها 15,000 كرونة سويدية لمعظم الجنسيات المؤهلة.
+- إمكانية الانضمام إلى شبكة المعهد السويدي للمهنيين العالميين.
+
+لا ينبغي اعتبار المنحة تغطية لكل مصروفات الطالب. فهي لا تعني تلقائيًا دفع رسم طلب القبول الجامعي أو جميع المصروفات الشخصية أو نفقات الأسرة المرافقة.
+
+راجع صفحة SI الرسمية لمعرفة تفاصيل المزايا والاستثناءات قبل اتخاذ قرار مالي.
+
+### من يمكنه التقديم من مصر؟
+
+مصر من الدول المؤهلة لمنحة SI في دورة 2027–2028. لكن الجنسية وحدها لا تكفي؛ إذ توجد شروط تتعلق بالخبرة العملية والقيادة والقبول الجامعي.
+
+### 1. شرط الخبرة العملية: 3000 ساعة
+
+يحتاج المتقدمون من مصر إلى إثبات ما لا يقل عن **3000 ساعة من الخبرة العملية** وفق متطلبات الدورة.
+
+يمكن تجميع الخبرة من أكثر من جهة عمل، بحد أقصى ثلاث جهات عمل وفق تعليمات SI.
+
+قد تشمل الخبرة العمل بدوام كامل أو جزئي، والعمل الحر أو إدارة مشروع، بشرط أن تكون قابلة للإثبات وفق النماذج الرسمية.
+
+لا يكفي ذكر الخبرة في السيرة الذاتية فقط؛ يجب تقديم مستندات تثبت طبيعة العمل ومدته وساعاته بالطريقة المطلوبة.
+
+### 2. الخبرة القيادية
+
+إلى جانب الخبرة العملية، يجب إثبات خبرة قيادية فعلية.
+
+من الأمثلة التي يمكن أن توضح هذه الخبرة:
+
+- الإشراف على فريق أو توزيع المهام.
+- المشاركة في اتخاذ قرارات داخل مؤسسة.
+- المساهمة في تطوير استراتيجية أو نشاط.
+- قيادة مبادرة داخل مؤسسة مدنية أو مجتمعية.
+- إدارة مشروع أو نشاط يتطلب مسؤولية واضحة.
+
+المشاركة العادية في نشاط تطوعي لا تعني تلقائيًا امتلاك خبرة قيادية. المهم توضيح المسؤولية الفعلية والنتائج التي حققتها.
+
+### 3. القبول الجامعي
+
+يجب اختيار برنامج ماجستير موجود ضمن قائمة البرامج المؤهلة لمنحة SI.
+
+ليس كل برنامج ماجستير في السويد مؤهلًا للمنحة، حتى لو كان يدرّس باللغة الإنجليزية.
+
+كما يجب استيفاء شروط القبول الأكاديمية واللغوية للبرنامج المختار.
+
+## مواعيد التقديم لمنحة SI
+
+توجد مرحلتان منفصلتان: طلب القبول الجامعي، ثم طلب المنحة.
+
+| الخطوة | الموعد |
+| --- | --- |
+| التقديم لبرامج الماجستير | 16 أكتوبر 2026 – 15 يناير 2027 |
+| آخر موعد للمستندات ودفع رسم القبول | 1 فبراير 2027 |
+| طلب منحة SI | 8 – 24 فبراير 2027 |
+| إعلان نتائج القبول الجامعي | 1 أبريل 2027 |
+| إعلان نتائج SI | 22 أبريل 2027 |
+
+تقديم طلب الجامعة لا يعني أنك قدمت على منحة SI. المنحة لها طلب منفصل ونماذج ومستندات خاصة بها.
+
+راجع الموقع الرسمي قبل الإرسال للتأكد من المواعيد النهائية والمنطقة الزمنية وأي تحديثات على تعليمات الدورة.
+
+## المستندات التي ينبغي الاستعداد لها
+
+قد تشمل المستندات المطلوبة، وفق تعليمات الدورة والبرنامج:
+
+1. جواز سفر ساري أو إثبات الهوية المقبول.
+2. شهادة البكالوريوس والسجل الأكاديمي.
+3. السيرة الذاتية باستخدام نموذج SI المعتمد.
+4. إثبات الخبرة العملية باستخدام النماذج الرسمية.
+5. إثبات الخبرة القيادية.
+6. خطابي توصية وفق النموذج المطلوب.
+7. مستندات القبول الجامعي.
+8. أي مستندات إضافية تطلبها الجامعة أو المنحة.
+
+استخدم نماذج دورة 2027–2028، ولا تفترض أن نموذج سنة سابقة سيُقبل. التزم بتعليمات التوقيع والختم والترجمة ورفع الملفات.
+
+## ثانيًا: منحة جامعة Skövde لعام 2027
+
+إذا لم تكن لديك 3000 ساعة عمل، فقد يكون من المفيد النظر إلى منحة جامعة Skövde.
+
+تقدم الجامعة خصمًا جزئيًا للطلاب الدوليين الذين يدفعون الرسوم الدراسية، ومن بينهم الطلاب المصريون المستوفون للشروط.
+
+### قيمة المنحة
+
+تغطي المنحة **50% من الرسوم الدراسية**.
+
+وهذا يعني أنك ستحتاج إلى دفع النصف المتبقي من الرسوم، بالإضافة إلى تكاليف المعيشة والسكن والطعام والمواصلات والتأمين والمصروفات الأخرى.
+
+تُمنح المنحة لفصل دراسي واحد، ويمكن تمديدها للفصول التالية إذا حقق الطالب النتائج الأكاديمية المطلوبة.
+
+المنحة ليست راتبًا شهريًا ولا تمويلًا كاملًا.
+
+### شروط التقديم
+
+تشمل الشروط الأساسية:
+
+- أن تكون مواطنًا من دولة خارج الاتحاد الأوروبي والمنطقة الاقتصادية الأوروبية وسويسرا.
+- أن تكون مطالبًا بدفع الرسوم الدراسية.
+- أن تتقدم إلى برنامج ماجستير في جامعة Skövde.
+- أن تستوفي شروط القبول الأكاديمية.
+- أن يكون البرنامج حضوريًا داخل الحرم الجامعي.
+- أن تختار برنامج الجامعة عادةً كاختيارك الأول في طلب University Admissions.
+- أن تستكمل طلب القبول والمستندات ودفع الرسوم المطلوبة في المواعيد المحددة.
+
+### هل يوجد فيديو مطلوب؟
+
+نعم. تطلب الجامعة من المتقدم إعداد فيديو مدته **دقيقتان** يشرح فيه:
+
+- لماذا اختار برنامج الماجستير في جامعة Skövde؟
+- كيف سيستخدم المعرفة التي سيكتسبها من البرنامج؟
+
+يجب رفع الفيديو إلى موقع أو مساحة تخزين يمكن للجنة المنحة مشاهدتها من خلال الرابط المقدم في نموذج الطلب. وتوضح الجامعة أنها لن تقوم بتنزيل الفيديو؛ لذلك يجب أن يكون الرابط قابلًا للمشاهدة.
+
+كما يجب كتابة نص تحفيزي قصير يوضح سبب اختيار البرنامج ولماذا يستحق المتقدم الحصول على المنحة.
+
+### مواعيد جامعة Skövde
+
+| الخطوة | الموعد |
+| --- | --- |
+| بداية التقديم الجامعي | 16 أكتوبر 2026 |
+| آخر موعد لترتيب اختيارات البرامج | 15 يناير 2027 |
+| آخر موعد للمستندات ودفع رسم الطلب | 1 فبراير 2027 |
+| آخر موعد لطلب منحة Skövde | 15 فبراير 2027 |
+| نتيجة القبول الجامعي | 1 أبريل 2027 |
+| نتيجة المنحة | 2 أبريل 2027 |
+
+تُقدم المنحة قبل إعلان نتائج القبول الجامعي، ولذلك لا تنتظر ظهور نتيجة القبول حتى تبدأ طلب المنحة.
+
+## ثالثًا: الإقامة وتكاليف المعيشة والعمل في السويد
+
+الحصول على منحة أو قبول جامعي لا يعفي الطالب تلقائيًا من متطلبات تصريح الإقامة.
+
+### متطلبات تصريح الإقامة
+
+من المتطلبات الأساسية التي تذكرها مصلحة الهجرة السويدية:
+
+- جواز سفر ساري.
+- قبول بدراسة بدوام كامل.
+- دفع الرسوم الدراسية المطلوبة، إذا كانت مطلوبة.
+- تأمين صحي شامل في الحالات التي تستلزم ذلك.
+- إثبات القدرة المالية على تغطية فترة الإقامة.
+
+### كم تحتاج من المال؟
+
+تذكر مصلحة الهجرة أن الحد المالي للمتقدمين الذين قدموا في عام 2026 هو **10,656 كرونة سويدية شهريًا**.
+
+هذا الرقم خاص بطلبات 2026، ولا ينبغي افتراض أنه سيظل كما هو في 2027. تحقق من المبلغ الرسمي وقت تقديم طلب الإقامة.
+
+إذا حصلت على منحة SI التي تغطي المعيشة، فقد تُستخدم وثائق المنحة لإثبات القدرة المالية وفق تقييم مصلحة الهجرة.
+
+أما من يحصل على خصم Skövde بنسبة 50% فقط، فعليه ترتيب تمويل باقي الرسوم والمعيشة بصورة مستقلة.
+
+### هل يستطيع الطالب العمل؟
+
+توجد قواعد جديدة للعمل أثناء الدراسة في السويد دخلت حيز التطبيق في 11 يونيو 2026، وتشمل حدًا أقصى يبلغ 15 ساعة أسبوعيًا خلال فترات الدراسة للطلاب الذين تنطبق عليهم القواعد، مع استثناءات محددة.
+
+لا تعتمد على العمل الجزئي باعتباره مصدر التمويل الأساسي للسفر أو دفع الرسوم. راجع مصلحة الهجرة السويدية لمعرفة كيفية تطبيق القواعد على حالتك.
+
+## أي المنحتين تناسبك؟
+
+| وضعك | الخيار الذي يستحق البحث |
+| --- | --- |
+| لديك 3000 ساعة عمل وخبرة قيادية | منحة SI |
+| خريج جديد دون خبرة عملية كافية | منحة Skövde أو منح جامعية أخرى |
+| تريد تمويل الرسوم والمعيشة | SI أقرب إلى هذا الهدف |
+| تستطيع دفع نصف الرسوم وتكاليف المعيشة | Skövde قد تكون خيارًا مناسبًا |
+| تبحث عن بكالوريوس | ابحث عن منح البكالوريوس؛ المنحتان المذكورتان هنا للماجستير |
+
+## أخطاء تجنبها قبل التقديم
+
+1. التقديم على منحة SI دون إثبات ساعات العمل المطلوبة.
+2. اختيار برنامج غير موجود في قائمة برامج SI المؤهلة.
+3. استخدام نموذج خبرة أو توصية من دورة سابقة.
+4. الخلط بين القبول الجامعي وطلب المنحة.
+5. اعتبار خصم Skövde تمويلًا كاملًا.
+6. الاعتماد على العمل الجزئي لتغطية جميع المصروفات.
+7. استخدام رقم متطلبات مالية قديم عند التقديم على الإقامة.
+
+## المصادر الرسمية
+
+- [منحة المعهد السويدي SI](https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/)
+- [منح الماجستير في جامعة Skövde](https://www.his.se/en/education/admission/bachelor-master-programme-students/scholarships/masters-scholarships/)
+- [نموذج التقديم على منحة Skövde](https://www.his.se/en/education/admission/bachelor-master-programme-students/scholarships/masters-scholarships/application-masters-scholarships/)
+- [بوابة التقديم للجامعات السويدية](https://www.universityadmissions.se/)
+- [مصلحة الهجرة السويدية – تصريح إقامة الدراسة](https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html)
+
+## مقالات ذات صلة
+
+- [كيف تستعد للحصول على منحة دراسية خلال 12 شهرًا؟](/blog/prepare-scholarship-12-months)
+- [ماذا تفعل بعد قبولك في منحة دراسية؟](/blog/what-to-do-after-scholarship-acceptance)
+- [الدراسة في أوروبا بميزانية محدودة 2027](/blog/study-in-europe-budget-2027-guide)
+
+*إخلاء مسؤولية: هذا الدليل إرشادي، وليس إعلانًا رسميًا أو ضمانًا للقبول. الشروط والمبالغ والمواعيد قابلة للتغيير. راجع المصادر الرسمية قبل اتخاذ أي إجراء أو إرسال طلبك.*`,
+      },
+      en: {
+        lang: "en",
+        dir: "ltr",
+        region: "Europe – Sweden",
+        title: "Sweden Scholarships 2027–2028: SI Funding and the University of Skövde Tuition Waiver",
+        summary:
+          "A practical guide for Egyptian applicants covering SI eligibility, work experience, deadlines, partial tuition funding and residence requirements.",
+        tags: [
+          "Sweden Scholarships",
+          "SI Scholarship",
+          "Study in Sweden",
+          "Master's Funding",
+          "University of Skövde",
+        ],
+        coverImageAlt: "Sweden master's scholarships for 2027–2028",
+        content: `## Which Swedish scholarships can Egyptian students consider?
+
+Egyptian applicants can explore two different funding options for master's studies in Sweden in 2027–2028:
+
+1. **Swedish Institute Scholarship for Global Professionals (SI):** a government scholarship for applicants with relevant work and leadership experience.
+2. **University of Skövde Master's Scholarship:** a partial tuition fee waiver for eligible fee-paying international students.
+
+These awards are not equivalent. SI includes tuition and a living allowance, while Skövde's award covers only part of the tuition fee.
+
+## 1. Swedish Institute Scholarship for Global Professionals
+
+The SI Scholarship for Global Professionals supports eligible international applicants admitted to selected English-taught master's programmes in Sweden.
+
+It is not a bachelor's scholarship and is generally unsuitable for a recent graduate who cannot demonstrate the required work experience.
+
+### What does SI cover?
+
+The announced benefits include:
+
+- Full tuition fee coverage, paid directly to the university.
+- A monthly living allowance of SEK 12,000 during the scholarship period.
+- A one-time travel grant of SEK 15,000 for most eligible nationalities.
+- Access to the SI Network for Global Professionals.
+
+The award should not be treated as a budget covering every possible expense. It does not automatically pay the University Admissions application fee or cover every personal expense.
+
+### Eligibility for Egyptian applicants
+
+Egypt is among the eligible countries for the 2027–2028 scholarship cycle. However, nationality alone is not sufficient.
+
+Applicants must also meet the work, leadership, programme and admission requirements.
+
+#### Work experience: 3,000 hours
+
+Applicants from Egypt must demonstrate at least **3,000 hours of work experience** under the published cycle requirements.
+
+The hours may be accumulated across more than one employer, from a maximum of three employers.
+
+Qualifying experience may include full-time or part-time employment, freelancing or entrepreneurship, provided that it can be documented using the required evidence.
+
+A CV alone should not be treated as proof. Applicants should follow the official SI templates and instructions.
+
+#### Leadership experience
+
+Applicants must also demonstrate leadership experience. Examples may include:
+
+- Supervising colleagues or a team.
+- Allocating tasks and coordinating work.
+- Influencing organisational decisions or strategy.
+- Leading a civil society initiative.
+- Managing a project or business activity.
+
+Simply participating in a volunteer activity does not automatically demonstrate leadership. Applicants should explain their actual responsibilities and results.
+
+#### Eligible master's programmes
+
+Not every master's programme in Sweden qualifies for SI funding.
+
+Applicants must select a programme included in the SI list for the relevant academic year and meet the university's academic and language requirements.
+
+### SI application timeline
+
+There are two separate application stages: the university application and the SI scholarship application.
+
+| Step | Date |
+| --- | --- |
+| Master's programme application | 16 October 2026 – 15 January 2027 |
+| Supporting documents and application fee | 1 February 2027 |
+| SI scholarship application | 8–24 February 2027 |
+| University admission results | 1 April 2027 |
+| SI scholarship results | 22 April 2027 |
+
+Submitting a university application does not automatically submit an SI scholarship application. The scholarship has a separate process and its own documentation.
+
+Applicants should confirm the final portal dates and time zone on the SI website before submitting.
+
+### Documents to prepare
+
+Depending on the programme and the official instructions, applicants may need:
+
+1. A valid passport or accepted identity document.
+2. Bachelor's degree certificate and academic transcripts.
+3. CV using the SI template for the relevant cycle.
+4. Work experience documentation using SI's official forms.
+5. Evidence of leadership experience.
+6. Two reference letters from different referees, following the required format.
+7. University application and admission information.
+8. Any additional documents requested by the university or scholarship authority.
+
+Use the 2027–2028 templates rather than forms from previous years. Follow the instructions on signatures, stamps, translations, file formats and uploading.
+
+## 2. University of Skövde Master's Scholarships
+
+Applicants who do not meet SI's work-experience requirement may consider the University of Skövde's partial tuition scholarship.
+
+The university welcomes eligible applicants from non-EU/EEA countries who are required to pay tuition fees.
+
+### Funding amount
+
+The scholarship covers **50% of the tuition fee**.
+
+It does not cover the remaining half of the tuition fee or the student's living expenses.
+
+The award is initially granted for one academic semester and may be extended to subsequent semesters if the student achieves satisfactory academic results.
+
+### Eligibility requirements
+
+Applicants should generally:
+
+- Be citizens of countries outside the EU/EEA and Switzerland.
+- Be liable to pay tuition fees.
+- Apply for a master's programme at the University of Skövde.
+- Meet the academic entry requirements.
+- Apply for an on-campus programme.
+- Generally rank the University of Skövde programme as their first choice on University Admissions.
+- Complete the university application and meet the relevant document and fee deadlines.
+
+### The two-minute video requirement
+
+The university requires applicants to record a **two-minute video** explaining:
+
+- Why they want to study their chosen master's programme.
+- How they intend to use the knowledge gained during the programme.
+
+The video must be uploaded to a website or cloud storage service where the scholarship committee can view it through the link submitted in the application form.
+
+The university states that it will not download the video. Applicants must provide a working link that allows the committee to view it.
+
+Applicants must also provide a short motivation text explaining why they selected the programme and why they should receive the award.
+
+### Skövde deadlines
+
+| Step | Date |
+| --- | --- |
+| University application opens | 16 October 2026 |
+| Programme ranking deadline | 15 January 2027 |
+| Documents and application fee deadline | 1 February 2027 |
+| Scholarship application deadline | 15 February 2027 |
+| University admission results | 1 April 2027 |
+| Scholarship results | 2 April 2027 |
+
+The scholarship application is submitted before university admission results are published. Applicants should not wait for the admission decision before applying.
+
+## 3. Swedish residence permits and living costs
+
+A university admission offer or tuition discount does not automatically grant a residence permit.
+
+The Swedish Migration Agency requires applicants to meet the relevant immigration conditions.
+
+These include:
+
+- A valid passport.
+- Admission to full-time studies.
+- Payment of required tuition fees, where applicable.
+- Appropriate health insurance when required.
+- Evidence of sufficient financial resources.
+
+### Financial maintenance requirement
+
+The Swedish Migration Agency lists a maintenance requirement of **SEK 10,656 per month for applications submitted in 2026**.
+
+This is a 2026 figure. Applicants submitting in 2027 must check the updated amount rather than assuming that the 2026 requirement remains unchanged.
+
+An SI scholarship may be considered as evidence of financial support, subject to the Migration Agency's assessment.
+
+A 50% tuition waiver from Skövde does not by itself cover living costs.
+
+### Can international students work?
+
+New Swedish rules effective from 11 June 2026 include a limit of 15 working hours per week during semesters for students covered by the rules, with specified exceptions.
+
+Applicants should check the Swedish Migration Agency's current guidance to understand how the rules apply to their circumstances.
+
+Part-time work should not be treated as the main source of funding for tuition or living expenses.
+
+## Which option is more suitable?
+
+| Applicant profile | Option to investigate |
+| --- | --- |
+| At least 3,000 documented work hours and leadership experience | SI Scholarship |
+| Recent graduate without sufficient work experience | Skövde and other university awards |
+| Needs tuition and living-cost support | SI is more comprehensive |
+| Can pay half the tuition and all living expenses | Skövde may be an option |
+| Looking for bachelor's funding | Search for a separate bachelor's scholarship |
+
+## Common mistakes to avoid
+
+1. Applying to SI without documented work experience.
+2. Choosing a master's programme that is not on the SI eligible list.
+3. Using an outdated SI form.
+4. Confusing the university application with the scholarship application.
+5. Treating Skövde's 50% waiver as full funding.
+6. Depending on part-time work to cover all expenses.
+7. Using an old maintenance requirement when applying for a residence permit.
+
+## Official sources
+
+- [Swedish Institute Scholarship](https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/)
+- [University of Skövde Master's Scholarships](https://www.his.se/en/education/admission/bachelor-master-programme-students/scholarships/masters-scholarships/)
+- [Skövde scholarship application](https://www.his.se/en/education/admission/bachelor-master-programme-students/scholarships/masters-scholarships/application-masters-scholarships/)
+- [University Admissions Sweden](https://www.universityadmissions.se/)
+- [Swedish Migration Agency](https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html)
+
+## Related Articles
+
+- [How to Prepare for a Scholarship in 12 Months](/blog/prepare-scholarship-12-months)
+- [What to Do After a Scholarship Acceptance](/blog/what-to-do-after-scholarship-acceptance)
+- [Study in Europe on a Budget 2027](/blog/study-in-europe-budget-2027-guide)
+
+*Disclaimer: This guide is for informational purposes only and does not guarantee admission, a scholarship or a residence permit. Requirements, amounts and deadlines may change. Always check official sources before taking action or submitting an application.*`,
+      },
+    },
+  },
+  {
+    id: "10",
+    slug: "spain-scholarships-2027-2028-ujaen-uc3m",
+    category: "europe",
+    defaultLang: "ar",
+    publishedAt: "2026-12-25",
+    lastReviewedAt: "2026-12-25",
+    readTime: 9,
+    coverImage: "/images/spain-scholarships-2027-2028.webp",
+    author,
+    translations: {
+      ar: {
+        lang: "ar",
+        dir: "rtl",
+        region: "أوروبا – إسبانيا",
+        title: "منح إسبانيا 2027–2028: جامعة خاين وCarlos III وشروط التقديم للمصريين",
+        summary:
+          "دليل عملي لمنح البكالوريوس والماجستير في جامعة خاين ومساعدات الرسوم في Carlos III، مع توضيح الترشيح والتغطية المالية واللغة.",
+        tags: [
+          "منح إسبانيا",
+          "جامعة خاين",
+          "Carlos III",
+          "منح الماجستير",
+          "الدراسة في إسبانيا",
+        ],
+        coverImageAlt: "دليل منح الدراسة في إسبانيا للعام 2027–2028",
+        content: `## هل توجد منح دراسية في إسبانيا لعام 2027–2028؟
+
+نعم، توجد فرص تمويل جامعية في إسبانيا للطلاب الدوليين، لكن لا توجد منحة واحدة تشمل جميع الجامعات والتخصصات.
+
+يركز هذا الدليل على ثلاثة مسارات محددة:
+
+1. منح جذب المواهب للبكالوريوس في جامعة خاين.
+2. منح الماجستير في جامعة خاين.
+3. مساعدات الرسوم الدراسية في جامعة Carlos III de Madrid.
+
+من المهم التفريق بين منحة تغطي الرسوم الدراسية ومنحة توفر أيضًا مبلغًا للمعيشة؛ فبعض الفرص المذكورة هنا لا تغطي تكاليف السكن والطعام.
+
+## أولًا: منح البكالوريوس في جامعة خاين 2027–2028
+
+أعلنت جامعة خاين عن 65 منحة لجذب الطلاب الدوليين إلى برامج البكالوريوس.
+
+لكن توجد نقطة أساسية: **هذه المنحة لا تعتمد على تقديم فردي مباشر من الطالب إلى الجامعة بالطريقة المعتادة.**
+
+يشترط الإعلان أن يكون الطالب مرشحًا من جهة محددة، مثل:
+
+- وزارة التعليم الإقليمية المختصة.
+- مكتب الملحق الثقافي أو التعليمي الإسباني.
+- السفارة الإسبانية المعنية.
+
+### هل يستطيع الطالب المصري التقديم؟
+
+لا تظهر مصر ضمن الدول والجهات المحددة لها مقاعد في توزيع منحة جامعة خاين للبكالوريوس لدورة 2027–2028.
+
+لكن هذا لا يكفي وحده للجزم باستبعاد جميع الطلاب المصريين نهائيًا؛ إذ يوضح الإعلان أن الترشيح يتم عن طريق جهات محددة، كما يتضمن أحكامًا لإعادة توزيع المقاعد الشاغرة.
+
+**الخطوة العملية للطالب المصري:** تواصل مع السفارة الإسبانية أو الجهة التعليمية المختصة واسأل كتابةً عما إذا كانت تستطيع ترشيح طلاب مصريين لهذه الدورة.
+
+لا تتعامل مع المنحة باعتبارها فرصة مفتوحة للتقديم الفردي ما لم تحصل على تأكيد رسمي بوجود جهة تستطيع ترشيحك.
+
+آخر موعد لدى الجهات المرشحة لإرسال قوائم الطلاب إلى الجامعة هو **2 أبريل 2027**. وهذا الموعد ليس بالضرورة موعد تقديم فردي مفتوح للطلاب.
+
+### عدد المنح والتغطية
+
+| النوع | عدد المنح | التغطية الأساسية |
+| --- | ---: | --- |
+| Type A | 47 | الرسوم الدراسية المحددة، والرسوم الإدارية والتأمين المدرسي، ومبلغ 2,390 يورو سنويًا |
+| Type B | 18 | الرسوم الدراسية المحددة والرسوم الإدارية، دون المبلغ السنوي المخصص للمعيشة في Type A |
+
+قد تشمل بعض المزايا دورات اللغة الإسبانية وفق نوع المنحة وشروط الإعلان.
+
+### هل مبلغ 2,390 يورو يكفي للمعيشة؟
+
+لا ينبغي اعتبار هذا المبلغ تمويلًا كاملًا للمعيشة.
+
+الجامعة توضح أن المبلغ السنوي مرتبط بفترة عشرة أشهر. وإذا قسمنا المبلغ على عشرة أشهر، فالمتوسط الحسابي يقارب 239 يورو شهريًا.
+
+هذا مبلغ محدود مقارنة بتكاليف السكن والطعام والمواصلات في إسبانيا، لذلك يجب ترتيب ميزانية إضافية قبل السفر.
+
+### الشروط الأكاديمية الأساسية
+
+تتضمن الشروط المنشورة للدورة:
+
+- أن يكون المتقدم أجنبيًا.
+- أن يكون قد أنهى أو على وشك إنهاء دراسة تؤهله لدخول برامج البكالوريوس في إسبانيا.
+- أن يكون المعدل الإرشادي 8 من 10 وفق طريقة التحويل المعتمدة في الإعلان، مع مراعاة الحالات الاستثنائية التي تحددها الجهة المرشحة.
+- أن يبلغ المتقدم 18 عامًا على الأقل بحلول 1 سبتمبر 2027.
+
+توجد أيضًا متطلبات تتعلق بإثبات الكفاءة اللغوية والقبول في البرنامج. راجع ملحق البرنامج المختار بدل افتراض أن جميع التخصصات لها المتطلبات نفسها.
+
+### البرامج المتاحة
+
+تتضمن قائمة الجامعة برامج في مجالات مثل:
+
+- إدارة الأعمال والإدارة.
+- الدراسات الإنجليزية.
+- الإحصاء والأعمال.
+- السياحة.
+- العلوم البيئية.
+- الكيمياء.
+- الهندسة المدنية والميكانيكية والكهربائية.
+- هندسة الاتصالات.
+- العمل الاجتماعي.
+
+بعض البرامج لها مسارات أو متطلبات لغوية خاصة. راجع القائمة الرسمية للتخصصات وعدد المنح المتاح لكل تخصص قبل اختيار البرنامج.
+
+## ثانيًا: منح الماجستير في جامعة خاين 2027–2028
+
+تقدم جامعة خاين 30 منحة للطلاب الدوليين الراغبين في بدء دراسة الماجستير.
+
+تنقسم المنح إلى نوعين:
+
+| النوع | العدد | التمويل |
+| --- | ---: | --- |
+| Type A | 18 | تغطية الرسوم الدراسية المحددة والرسوم الإدارية والتأمين المدرسي، بالإضافة إلى 2,390 يورو سنويًا |
+| Type B | 12 | تغطية الرسوم الدراسية المحددة والرسوم الإدارية، دون المبلغ السنوي |
+
+**ملاحظة مهمة:** لا تخلط بين التأمين المدرسي المذكور ضمن مزايا Type A والتأمين الصحي المطلوب للإقامة. قد تكون هناك متطلبات تأمين صحي منفصلة يجب استيفاؤها.
+
+### آخر موعد للتقديم
+
+آخر موعد مذكور في إعلان الماجستير هو:
+
+**15 فبراير 2027، الساعة 23:59 بتوقيت إسبانيا.**
+
+لا تنتظر اليوم الأخير، خاصة إذا كانت مستنداتك تحتاج إلى ترجمة أو معادلة أو تصديق.
+
+### اللغة المطلوبة
+
+الدراسة باللغة الإسبانية في البرامج المشمولة، باستثناء ماجستير هندسة الاتصالات الذي يختلف في لغة التدريس وفق الإعلان.
+
+**يشترط إثبات مستوى B2 في اللغة الإسبانية بشهادة رسمية للمتقدمين من دول غير ناطقة بالإسبانية، ما لم تكن دراستك السابقة قد تمت باللغة الإسبانية وفق ما يقبله إعلان الجامعة.**
+
+هذا يعني أن شهادة الإنجليزية وحدها لا تكفي عادةً للتقدم إلى ماجستير جامعة خاين، حتى إذا كان معدلك مرتفعًا.
+
+توجد أولوية للمتقدمين الذين يقدمون إثباتًا لمستوى الإنجليزية B2 وفق شروط المفاضلة المنشورة، لكن هذه الأولوية لا تلغي شرط اللغة الإسبانية.
+
+تحقق من متطلبات اللغة الخاصة بالبرنامج نفسه قبل التقديم، خصوصًا إذا كنت تتقدم إلى ماجستير هندسة الاتصالات.
+
+### المعدل الأكاديمي
+
+يشترط الإعلان حدًا أدنى للمعدل يعادل 8 من 10 وفق النظام الإسباني.
+
+إذا كانت شهادتك صادرة من خارج إسبانيا، فلا تقارن المعدل مباشرةً دون اتباع طريقة التحويل أو المعادلة التي تطلبها الجامعة.
+
+### المستندات المطلوبة
+
+قد تشمل المستندات المطلوبة وفق الإعلان:
+
+1. نسخة جواز السفر.
+2. السجل الأكاديمي الرسمي.
+3. شهادة التخرج أو مستند يثبت وضعك الأكاديمي وفق الشروط.
+4. مستند معادلة المعدل أو التصريح المطلوب من الجهة الإسبانية المختصة.
+5. شهادات اللغة المطلوبة.
+6. أي مستند إضافي يطلبه البرنامج أو الجامعة.
+
+### انتبه إلى شروط سنة التخرج والعمر
+
+توجد في نص إعلان الجامعة إشارات إلى تواريخ مرتبطة بالتخرج والعمر.
+
+إذا كنت ستتخرج في عام 2027 أو كان وضعك الأكاديمي غير معتاد، فلا تفترض أنك مؤهل أو مستبعد بناءً على قراءة مختصرة. اطلب تأكيدًا كتابيًا من الجامعة قبل إعداد طلبك.
+
+يمكن التواصل مع الجامعة عبر:
+talento@ujaen.es
+
+## ثالثًا: منح جامعة Carlos III de Madrid لعام 2027–2028
+
+تقدم جامعة Carlos III de Madrid مساعدات مالية لطلاب بعض برامج الماجستير.
+
+هذه المساعدات تختلف حسب البرنامج، وهي في الأساس مساعدات لتغطية صافي الرسوم الدراسية، وليست بالضرورة منحًا شهرية للمعيشة.
+
+### 1. ماجستير Big Data Analytics
+
+تتضمن المساعدة المعلنة:
+
+- حد أقصى 4 مساعدات.
+- قيمة كل مساعدة 1,500 يورو.
+- آخر موعد للتقديم على المساعدة: 19 أبريل 2027.
+- إعلان القرارات ابتداءً من 4 مايو 2027.
+
+يجب أن يكون الطالب قد استكمل طلب القبول في برنامج الماجستير حتى يتمكن من التقدم للمساعدة.
+
+### 2. ماجستير Applied Artificial Intelligence
+
+تتضمن المساعدة المعلنة:
+
+- حدًا أقصى 3 مساعدات.
+- قيمة كل مساعدة 4,500 يورو.
+- آخر موعد للتقديم: 19 أبريل 2027.
+- إعلان القرارات ابتداءً من 4 مايو 2027.
+
+هذه المساعدة مرتبطة بالرسوم الدراسية، ولا ينبغي اعتبارها تمويلًا كاملًا للسكن أو الطعام.
+
+### 3. ماجستير MBA
+
+أعلنت الجامعة عن مساعدات رسوم دراسية للعام 2027–2028، تشمل للطلاب من خارج الاتحاد الأوروبي:
+
+| عدد المساعدات | قيمة المساعدة |
+| ---: | ---: |
+| 8 | 6,300 يورو |
+| 2 | 12,600 يورو |
+
+آخر موعد للتقديم على هذه المساعدات هو 19 أبريل 2027.
+
+تختلف قيمة المساعدة حسب قرار الجامعة وفئة الطالب، وقد لا تُمنح جميع المساعدات إذا لم تستوفِ الطلبات معايير الاختيار.
+
+### هل تغطي مساعدات Carlos III جميع التكاليف؟
+
+لا.
+
+يجب أن تضع في ميزانيتك:
+
+- الرسوم المتبقية بعد الخصم.
+- السكن.
+- الطعام.
+- المواصلات.
+- التأمين الصحي.
+- مصاريف الإقامة والوثائق.
+- تكاليف السفر.
+
+لا تتخذ قرار الالتحاق بالبرنامج بناءً على قيمة المنحة وحدها. قارن قيمة المساعدة مع الرسوم الفعلية للبرنامج.
+
+## مقارنة سريعة بين الفرص
+
+| الفرصة | المرحلة | طبيعة التمويل | نقطة مهمة |
+| --- | --- | --- | --- |
+| خاين للبكالوريوس | بكالوريوس | رسوم ومبلغ سنوي لبعض الفئات | يحتاج إلى ترشيح رسمي |
+| خاين للماجستير | ماجستير | رسوم ومبلغ سنوي لبعض الفئات | شرط المعدل واللغة |
+| Carlos III | ماجستير | مساعدات رسوم تختلف حسب البرنامج | لا تعني تمويل المعيشة |
+
+## كيف تختار المنحة المناسبة؟
+
+إذا كنت تبحث عن بكالوريوس، فابدأ بالتأكد من إمكانية الحصول على ترشيح رسمي إلى منحة خاين.
+
+إذا كنت خريج جامعة وتملك معدلًا مرتفعًا وتستطيع الدراسة بالإسبانية، فقد يكون ماجستير خاين خيارًا يستحق البحث.
+
+أما إذا كنت تبحث عن برامج ماجستير باللغة الإنجليزية، فراجع برامج Carlos III وشروط كل برنامج، لكن احسب تكلفة المعيشة والرسوم المتبقية قبل التقديم.
+
+## ماذا عن التأشيرة الإسبانية؟
+
+القبول الجامعي أو الحصول على منحة لا يغني عن إجراءات تأشيرة الدراسة.
+
+يجب مراجعة متطلبات القنصلية أو السفارة الإسبانية المختصة بمكان إقامتك، خصوصًا ما يتعلق بـ:
+
+- خطاب القبول.
+- إثبات القدرة المالية.
+- التأمين الصحي.
+- السكن.
+- الشهادات والترجمات والتصديقات.
+- المواعيد والإجراءات القنصلية.
+
+لا تستخدم مبلغًا ماليًا أو قائمة مستندات من مقال قديم باعتبارها قاعدة ثابتة؛ فقد تختلف المتطلبات حسب نوع الدراسة ومدة الإقامة وتاريخ التقديم.
+
+## أخطاء يجب تجنبها
+
+1. اعتبار منحة خاين للبكالوريوس طلبًا فرديًا مباشرًا.
+2. افتراض أن مصر لديها حصة مضمونة دون تأكيد رسمي.
+3. اعتبار مبلغ 2,390 يورو تمويلًا كاملًا للمعيشة.
+4. الخلط بين مساعدات رسوم Carlos III والمنح الممولة بالكامل.
+5. تجاهل لغة التدريس الفعلية للبرنامج.
+6. إرسال مستندات دون التحقق من شروط المعادلة والترجمة.
+7. الاعتماد على قبول المنحة باعتباره ضمانًا للحصول على التأشيرة.
+
+## المصادر الرسمية
+
+- [منح البكالوريوس في جامعة خاين 2027–2028](https://www.ujaen.es/internacional/en/international-calls/talent-attraction-scholarship-programme-undergraduate-studies-20272028)
+- [منح الماجستير في جامعة خاين 2027–2028](https://www.ujaen.es/internacional/en/international-calls/talent-attraction-scholarships-masters-degrees-202728)
+- [ماجستير Big Data Analytics – Carlos III](https://www.uc3m.es/master/big-data-analytics)
+- [ماجستير Applied Artificial Intelligence – Carlos III](https://www.uc3m.es/master/applied-artificial-intelligence)
+- [ماجستير MBA – Carlos III](https://www.uc3m.es/master/mba)
+
+## مقالات ذات صلة
+
+- [كيف تستعد للحصول على منحة دراسية خلال 12 شهرًا؟](/blog/prepare-scholarship-12-months)
+- [ماذا تفعل بعد قبولك في منحة دراسية؟](/blog/what-to-do-after-scholarship-acceptance)
+- [الدراسة في أوروبا بميزانية محدودة 2027](/blog/study-in-europe-budget-2027-guide)
+
+*إخلاء مسؤولية: هذا الدليل إرشادي، وليس إعلانًا رسميًا أو ضمانًا للقبول. الشروط والمبالغ والمواعيد قابلة للتغيير. راجع المصادر الرسمية قبل اتخاذ أي إجراء أو إرسال طلبك.*`,
+      },
+      en: {
+        lang: "en",
+        dir: "ltr",
+        region: "Europe – Spain",
+        title: "Spain Scholarships 2027–2028: Jaén University Awards and Carlos III Tuition Grants",
+        summary:
+          "A practical guide to undergraduate nomination, master's scholarships, tuition grants, language requirements and funding for international students.",
+        tags: [
+          "Spain Scholarships",
+          "University of Jaén",
+          "Carlos III",
+          "Master's Funding",
+          "Study in Spain",
+        ],
+        coverImageAlt: "Spain scholarships for international students in 2027–2028",
+        content: `## Can international students receive scholarships in Spain in 2027–2028?
+
+Yes. Spanish universities offer several funding opportunities for international students, but eligibility and funding vary by university and programme.
+
+This guide focuses on three opportunities:
+
+1. University of Jaén undergraduate Talent Attraction Scholarships.
+2. University of Jaén master's scholarships.
+3. Carlos III University of Madrid tuition grants.
+
+The most important distinction is between a scholarship that includes a living allowance and a tuition grant that only reduces the cost of a degree.
+
+## 1. University of Jaén undergraduate scholarships
+
+The University of Jaén has announced 65 undergraduate scholarships for the 2027–2028 academic year.
+
+However, this is not a standard direct application open to every student.
+
+The call requires candidates to be nominated by an eligible body, such as:
+
+- The relevant regional Ministry of Education.
+- A Spanish education or cultural attaché office.
+- The relevant Spanish Embassy.
+
+### Can Egyptian students apply?
+
+Egypt does not appear among the countries and authorities assigned specific places in the published undergraduate allocation for 2027–2028.
+
+However, this alone does not justify claiming that every Egyptian applicant is permanently excluded. The call also describes procedures for reallocating vacant places.
+
+Egyptian applicants should contact the Spanish Embassy or relevant education office and ask whether it can nominate candidates for this call.
+
+Do not treat the scholarship as an open individual application unless an eligible authority confirms that it can nominate you.
+
+The deadline for nominating bodies to submit their lists to the university is **2 April 2027**. This is not necessarily an individual student application deadline.
+
+### Number of awards and funding
+
+| Type | Number | Main coverage |
+| --- | ---: | --- |
+| Type A | 47 | Specified tuition fees, administrative fees, school insurance and €2,390 per year |
+| Type B | 18 | Specified tuition fees and administrative fees, without the Type A annual allowance |
+
+Spanish-language courses may also be included under the conditions stated in the call.
+
+### Is €2,390 enough for living costs?
+
+No. Applicants should not treat this amount as full living-cost funding.
+
+The university describes the allowance as an annual amount associated with a ten-month period. Dividing €2,390 by ten gives an approximate monthly average of €239.
+
+That is a limited amount compared with accommodation, food and transport expenses in Spain. Applicants should arrange additional funding before travelling.
+
+### Academic requirements
+
+The published call includes requirements such as:
+
+- Being a foreign national.
+- Having completed, or being on track to complete, studies that qualify the applicant for undergraduate admission in Spain.
+- Having an indicative average of at least 8 out of 10 under the Spanish grading system, subject to the exceptions described in the call.
+- Being at least 18 years old by 1 September 2027.
+
+Applicants should check the programme annex for language and admission requirements rather than assuming that every degree has identical conditions.
+
+### Available fields
+
+The published programme list includes areas such as:
+
+- Business Administration and Management.
+- English Studies.
+- Statistics and Business.
+- Tourism.
+- Environmental Sciences.
+- Chemistry.
+- Civil, Mechanical and Electrical Engineering.
+- Telecommunications Engineering.
+- Social Work.
+
+The language and admission conditions may vary by degree.
+
+## 2. University of Jaén master's scholarships
+
+The University of Jaén has announced 30 scholarships for international students starting master's studies.
+
+| Type | Number | Main funding |
+| --- | ---: | --- |
+| Type A | 18 | Specified tuition fees, administrative fees, school insurance and €2,390 per year |
+| Type B | 12 | Specified tuition fees and administrative fees, without the annual allowance |
+
+**Important:** Do not confuse the school insurance listed under Type A with health insurance requirements for residence. Separate health insurance requirements may apply.
+
+### Application deadline
+
+The published deadline is:
+
+**15 February 2027 at 23:59 Spanish time.**
+
+Applicants should prepare translations, academic records and any required equivalency documents well before the deadline.
+
+### Language of instruction
+
+The programmes covered by the call are taught in Spanish, with the stated exception of the Telecommunications Engineering master's programme.
+
+**Applicants from non-Spanish-speaking countries must provide an official certificate proving B2-level Spanish, unless their previous studies were completed in Spanish under the conditions accepted in the university call.**
+
+This means that an English certificate alone is not usually sufficient to apply for a University of Jaén master's scholarship, even with a strong academic record.
+
+The call gives priority in the selection process to applicants who provide evidence of English proficiency at B2 level, subject to the published conditions. This priority does not remove the Spanish-language requirement.
+
+Applicants must verify the actual teaching language and admission requirements of their selected programme, especially if they are applying to the Telecommunications Engineering master's programme.
+
+### Academic average
+
+The call specifies a minimum average equivalent to 8 out of 10 under the Spanish grading system.
+
+Applicants with foreign qualifications should follow the university's required grade conversion or equivalency procedure. A direct comparison between grading systems may be misleading.
+
+### Documents to prepare
+
+Depending on the applicant's circumstances and the programme requirements, the documents may include:
+
+1. Passport copy.
+2. Official academic transcript.
+3. Graduation certificate or an accepted document showing academic status.
+4. Required grade equivalency declaration.
+5. Language certificates.
+6. Additional documents requested by the programme or university.
+
+### Age and graduation conditions
+
+The university call includes dates relating to age and graduation.
+
+Applicants who expect to graduate in 2027, or whose academic status does not clearly match the published wording, should ask the university for written clarification before submitting an application.
+
+Contact:
+talento@ujaen.es
+
+## 3. Carlos III University of Madrid tuition grants
+
+Carlos III University of Madrid offers tuition assistance for selected master's programmes.
+
+These grants are generally intended to reduce tuition fees. They should not automatically be treated as monthly living allowances.
+
+### Big Data Analytics
+
+The announced 2027–2028 grant includes:
+
+- Up to four awards.
+- €1,500 per award.
+- Application deadline: 19 April 2027.
+- Decisions from 4 May 2027.
+
+Applicants must have formalised their master's admission application before applying for the grant.
+
+### Applied Artificial Intelligence
+
+The announced funding includes:
+
+- Up to three awards.
+- €4,500 per award.
+- Application deadline: 19 April 2027.
+- Decisions from 4 May 2027.
+
+This is tuition assistance, not a full living-cost scholarship.
+
+### MBA
+
+The university has announced tuition grants for 2027–2028, including the following awards for non-EU students:
+
+| Number of awards | Amount |
+| ---: | ---: |
+| 8 | €6,300 |
+| 2 | €12,600 |
+
+The deadline is 19 April 2027.
+
+The number and value of grants may vary depending on the applications and the selection committee's assessment. Not every announced award is guaranteed to be granted.
+
+### Do these grants cover all study expenses?
+
+No. Applicants should budget for:
+
+- Any remaining tuition fees.
+- Accommodation.
+- Food.
+- Transport.
+- Health insurance.
+- Residence and document costs.
+- Travel expenses.
+
+Compare the actual tuition fee with the grant amount before accepting an offer.
+
+## Comparing the opportunities
+
+| Opportunity | Study level | Funding type | Important condition |
+| --- | --- | --- | --- |
+| Jaén undergraduate | Bachelor's | Tuition and annual allowance for some awards | Requires official nomination |
+| Jaén master's | Master's | Tuition and annual allowance for some awards | Academic and language requirements |
+| Carlos III | Master's | Programme-specific tuition grants | Does not automatically cover living costs |
+
+## How should you choose?
+
+If you are looking for a bachelor's degree, first establish whether an eligible Spanish authority can nominate you for the Jaén undergraduate call.
+
+If you are a university graduate with a strong academic record and can study in Spanish, the Jaén master's scholarship may be worth investigating.
+
+If you prefer an English-taught master's programme, review the relevant Carlos III programme and its admission conditions. Calculate the remaining tuition and living expenses before making a decision.
+
+## Spanish student visa considerations
+
+A university admission or scholarship award does not automatically guarantee a student visa.
+
+Applicants should check the requirements of the Spanish diplomatic mission responsible for their place of residence.
+
+These may include:
+
+- Admission documentation.
+- Evidence of financial means.
+- Health insurance.
+- Accommodation arrangements.
+- Academic documents and certified translations.
+- Legalisation requirements.
+- Appointment and application procedures.
+
+Do not rely on financial figures or document lists from old articles without checking the current official instructions.
+
+## Common mistakes to avoid
+
+1. Treating the Jaén undergraduate award as a direct individual application.
+2. Assuming Egypt has a guaranteed allocation without written confirmation.
+3. Treating €2,390 as full living-cost funding.
+4. Confusing Carlos III tuition grants with fully funded scholarships.
+5. Ignoring the actual language of instruction.
+6. Submitting academic documents without checking equivalency and translation requirements.
+7. Assuming that a scholarship guarantees a visa.
+
+## Official sources
+
+- [Jaén undergraduate scholarships 2027–2028](https://www.ujaen.es/internacional/en/international-calls/talent-attraction-scholarship-programme-undergraduate-studies-20272028)
+- [Jaén master's scholarships 2027–2028](https://www.ujaen.es/internacional/en/international-calls/talent-attraction-scholarships-masters-degrees-202728)
+- [Big Data Analytics – Carlos III](https://www.uc3m.es/master/big-data-analytics)
+- [Applied Artificial Intelligence – Carlos III](https://www.uc3m.es/master/applied-artificial-intelligence)
+- [MBA – Carlos III](https://www.uc3m.es/master/mba)
+
+## Related Articles
+
+- [How to Prepare for a Scholarship in 12 Months](/blog/prepare-scholarship-12-months)
+- [What to Do After a Scholarship Acceptance](/blog/what-to-do-after-scholarship-acceptance)
+- [Study in Europe on a Budget 2027](/blog/study-in-europe-budget-2027-guide)
+
+*Disclaimer: This guide is for informational purposes only and does not guarantee admission, a scholarship or a visa. Requirements, amounts and deadlines may change. Always check official sources before taking action or submitting an application.*`,
+      },
+    },
+  },
+  {
+    id: "11",
+    slug: "south-korea-gks-scholarship-2027-2028-egyptians",
+    category: "asia",
+    defaultLang: "ar",
+    publishedAt: "2026-12-25",
+    lastReviewedAt: "2026-12-25",
+    readTime: 7,
+    coverImage: "/images/south-korea-scholarships-2027-2028.webp",
+    author,
+    translations: {
+      ar: {
+        lang: "ar",
+        dir: "rtl",
+        region: "آسيا – كوريا الجنوبية",
+        title: "منحة كوريا GKS للمصريين: دورة البكالوريوس 2027 أُغلقت، فكيف تستعد للقادمة؟",
+        summary:
+          "دليل للطلاب المصريين يشرح حصة GKS 2027، ومواعيد التقديم المنتهية، وشروط البكالوريوس، ومسارات المنحة والاستعداد للدورة القادمة.",
+        tags: [
+          "منح كوريا",
+          "منحة GKS",
+          "الدراسة في كوريا",
+          "منح آسيا",
+          "منح البكالوريوس",
+        ],
+        coverImageAlt: "دليل منحة الحكومة الكورية GKS للطلاب الدوليين",
+        content: `## هل التقديم على منحة كوريا 2027 ما زال مفتوحًا؟
+
+إذا كنت تريد التقديم على منحة الحكومة الكورية GKS للبكالوريوس من خلال السفارة الكورية في مصر، فيجب أن تعرف أن **التقديم لدورة 2027 انتهى بالفعل**.
+
+كان آخر موعد للتقديم عبر مسار السفارة يوم 30 سبتمبر 2026 الساعة 12 ظهرًا بتوقيت مصر.
+
+لذلك لا تتعامل مع الدورة الحالية باعتبارها فرصة مفتوحة، ولا تدفع لأي وسيط يدّعي أنه يستطيع إعادة فتح طلب انتهى موعده.
+
+هذا الدليل يوضح ما حدث في دورة 2027 وكيف تستعد للدورة التالية، مع التمييز بين البكالوريوس والدراسات العليا.
+
+## أولًا: ما هي منحة GKS؟
+
+Global Korea Scholarship هي منحة حكومية تقدمها كوريا الجنوبية للطلاب الدوليين، وتشرف عليها المؤسسة الوطنية للتعليم الدولي NIIED.
+
+تهدف المنحة إلى جذب الطلاب من مختلف الدول للدراسة في الجامعات الكورية، وتشمل مسارات للبكالوريوس والدراسات العليا.
+
+تختلف الشروط والمواعيد وعدد المقاعد بحسب المرحلة الدراسية ومسار التقديم والدولة.
+
+## ثانيًا: حصة مصر في بكالوريوس GKS 2027
+
+أعلنت السفارة الكورية في مصر عن المقاعد التالية ضمن مسار السفارة:
+
+| المسار | عدد المقاعد |
+| --- | ---: |
+| General | 2 |
+| R-GKS | 1 |
+| الإجمالي | 3 |
+
+هذه الحصة تخص الإعلان المنشور لدورة البكالوريوس 2027 عبر مسار السفارة، ولا ينبغي اعتبارها عددًا ثابتًا لكل سنة أو لكل مسارات المنحة.
+
+كما أن المتقدم يختار المسار المسموح له وفق التعليمات، ولا يجوز افتراض إمكانية التقديم المتزامن في مسارات متعارضة.
+
+## ثالثًا: مواعيد دورة البكالوريوس 2027
+
+وفق إعلان السفارة الكورية في مصر، كانت المواعيد كالتالي:
+
+| المرحلة | التاريخ |
+| --- | --- |
+| بداية التقديم الإلكتروني | 15 سبتمبر 2026 |
+| نهاية التقديم بتوقيت مصر | 30 سبتمبر 2026 الساعة 12 ظهرًا |
+| إعلان نتيجة الفرز الأولي | 7 أكتوبر 2026 |
+| المقابلة | 11 أكتوبر 2026 |
+| إعلان نتيجة السفارة | 12 أكتوبر 2026 |
+| تسليم المستندات الأصلية للمقبولين مبدئيًا | 19 أكتوبر 2026 |
+
+**هذه المواعيد انتهت.** وهي مفيدة لفهم طبيعة الجدول الزمني فقط، وليست مواعيد دورة 2028.
+
+## رابعًا: شروط البكالوريوس في دورة 2027
+
+الشروط التالية مأخوذة من دورة 2027، وقد تتغير عند صدور الدليل الجديد.
+
+### 1. شرط العمر
+
+كان يجب أن يكون المتقدم أقل من 25 عامًا وفق تاريخ الميلاد المحدد في دليل الدورة.
+
+لا تستخدم هذا الشرط وحده لتحديد أهليتك للدورة القادمة؛ راجع تاريخ الميلاد المقبول في الإعلان الجديد.
+
+### 2. الجنسية
+
+يشترط أن يكون المتقدم ووالداه غير حاملين للجنسية الكورية، وفق تفاصيل دليل المنحة.
+
+يجب أن تتطابق بيانات الجنسية والاسم وتاريخ الميلاد في طلب التقديم مع جواز السفر والمستندات الرسمية.
+
+### 3. المؤهل الدراسي
+
+تتطلب المنحة مؤهلًا دراسيًا يسمح بالتقدم إلى مرحلة البكالوريوس وفق قواعد الدورة.
+
+يجب مراجعة دليل NIIED لمعرفة المؤهلات المقبولة، وحالة الطلاب المتوقع تخرجهم، والمستندات التي تثبت التخرج.
+
+### 4. المعدل الدراسي
+
+من شروط دورة 2027 أن يحقق المتقدم الحد الأدنى المطلوب في المعدل، والذي يتضمن عادةً 80% أو أعلى، أو أن يكون ضمن أعلى 20% من دفعته، أو أن يستوفي معادلة المعدل التراكمي المحددة في الدليل.
+
+لا تحوّل النسبة بنفسك بطريقة عشوائية؛ اتبع طريقة الحساب وإثبات المعدل الموضحة في الدليل الرسمي.
+
+## خامسًا: ما الفرق بين Embassy Track وUniversity Track؟
+
+يوجد مساران رئيسيان للتقديم على GKS، لكن طريقة التقديم وعدد الاختيارات وشروط الجامعات تختلف حسب المرحلة والدورة.
+
+### Embassy Track
+
+يتم التقديم من خلال السفارة الكورية في بلد المتقدم.
+
+تراجع السفارة الطلبات وفق الإجراءات المعلنة، ثم تُحال الطلبات التي تجتاز المرحلة الأولى إلى الجهات المختصة في كوريا.
+
+يجب على المتقدم اتباع إعلان السفارة في مصر، لأنه يحدد طريقة التقديم والمواعيد والمستندات المحلية.
+
+### University Track
+
+يتم التقديم من خلال الجامعة الكورية المشاركة وفق تعليمات الدورة.
+
+لا يعني ذلك أن الطالب يستطيع إرسال طلب عشوائي لأي جامعة كورية؛ يجب اختيار جامعة وتخصص موجودين ضمن قائمة الجامعات والبرامج المؤهلة.
+
+كما أن التقديم من خلال الجامعة لا يعني بالضرورة أن عدد المقاعد أو المنافسة مماثل لمسار السفارة.
+
+## سادسًا: ماذا تغطي منحة GKS؟
+
+تتضمن المنحة الحكومية الكورية عادةً مجموعة من المزايا التي تختلف تفاصيلها حسب المرحلة والدليل السنوي، وقد تشمل:
+
+- دعمًا لتكاليف الدراسة وفق قواعد المنحة.
+- برنامجًا لتعلم اللغة الكورية قبل الدراسة الأكاديمية عندما يكون مطلوبًا.
+- مخصصات معيشة وفق جدول المنحة.
+- تذاكر سفر وفق الشروط المعتمدة.
+- تأمينًا صحيًا أو دعمًا صحيًا وفق نظام الدورة.
+- مزايا أخرى منصوصًا عليها في دليل NIIED.
+
+لا تعتمد على رقم موحد للمخصص الشهري أو تكاليف السفر دون الرجوع إلى دليل السنة والمرحلة؛ لأن المبالغ والتفاصيل قد تتغير.
+
+## سابعًا: هل يمكن التقديم على ماجستير أو دكتوراه؟
+
+نعم. توجد دورة منفصلة لمنح الدراسات العليا ضمن برنامج GKS Graduate.
+
+لكنها ليست نفس إعلان البكالوريوس، ولا يجوز استخدام مواعيد أو شروط البكالوريوس لتحديد أهلية المتقدم للدراسات العليا.
+
+### شروط عامة ينبغي الانتباه إليها
+
+تتضمن شروط الدراسات العليا عادةً:
+
+- الماجستير: الحصول على درجة البكالوريوس أو استيفاء شروط التخرج المحددة في الدليل.
+- الدكتوراه: الحصول على درجة الماجستير أو استيفاء شروط التخرج المحددة.
+- شرط العمر المحدد للدورة.
+- شرط الجنسية.
+- الحد الأدنى للمعدل أو أحد معايير المعدل البديلة المقبولة.
+- متطلبات الجامعة والتخصص المختار.
+
+### هل إعلان الدراسات العليا لعام 2027 متاح؟
+
+حتى تاريخ مراجعة هذا المقال، لم يتم تأكيد دليل دورة الدراسات العليا 2027 في المصادر التي اعتمد عليها هذا المقال.
+
+لذلك لا ينبغي اعتبار مواعيد فبراير أو مارس مواعيد رسمية مؤكدة للدورة الجديدة لمجرد أنها ظهرت في دورات سابقة.
+
+تابع إعلان السفارة الكورية في مصر وصفحة GKS الرسمية عند نشر الدليل الجديد.
+
+## ثامنًا: كيف تستعد للدورة القادمة؟
+
+إذا فاتتك دورة البكالوريوس 2027، يمكنك استخدام الأشهر القادمة للتحضير بدل انتظار فتح باب التقديم.
+
+### الخطوة الأولى: راجع أهليتك
+
+تحقق من:
+
+- تاريخ ميلادك.
+- جنسيتك وجنسية والديك.
+- مؤهلك الدراسي.
+- معدلك وطريقة تحويله.
+- التخصصات التي ترغب في دراستها.
+
+### الخطوة الثانية: اختر التخصص والجامعة
+
+لا تبدأ باختيار الجامعة بناءً على شهرتها فقط.
+
+راجع التخصصات المتاحة للمنحة، ولغة الدراسة، وشروط القبول الإضافية، وموقع الجامعة، والمواد التي ستدرسها، ومدى توافق التخصص مع خلفيتك الدراسية.
+
+### الخطوة الثالثة: جهز خطاب الدافع
+
+ينبغي أن يوضح خطاب الدافع:
+
+1. خلفيتك الأكاديمية.
+2. سبب اختيار كوريا الجنوبية.
+3. سبب اختيار التخصص.
+4. ما الذي يجعلك مناسبًا للمنحة؟
+5. كيف ستستخدم ما تتعلمه بعد التخرج؟
+
+تجنب كتابة خطاب عام يصلح لأي جامعة أو دولة.
+
+### الخطوة الرابعة: جهز خطة الدراسة
+
+خطة الدراسة يجب أن تكون واقعية ومتصلة بالتخصص.
+
+اشرح ما الذي تريد تعلمه، وكيف ستستفيد من السنة اللغوية إذا كانت مطلوبة، وما أهدافك الأكاديمية خلال البرنامج.
+
+### الخطوة الخامسة: جهز المستندات والتصديقات
+
+قد تحتاج إلى تجهيز:
+
+- جواز السفر.
+- الشهادات الدراسية.
+- كشف الدرجات.
+- خطابات التوصية.
+- خطاب الدافع.
+- خطة الدراسة.
+- الشهادات اللغوية إن وجدت أو طُلبت.
+- الترجمات الرسمية.
+- التصديقات أو الأبوستيل وفق دليل الدورة.
+
+لا تبدأ تصديق جميع المستندات دون مراجعة الدليل؛ فقد تختلف طريقة اعتماد الأوراق بين مرحلة التقديم الأولي ومرحلة تسليم الأصول.
+
+## تاسعًا: هل تحتاج إلى شهادة TOPIK أو IELTS؟
+
+ليس من الصحيح افتراض أن كل المتقدمين يجب أن يقدموا شهادة TOPIK أو IELTS في جميع الحالات.
+
+تختلف متطلبات اللغة حسب الجامعة والتخصص ومسار المنحة.
+
+قد تكون بعض البرامج باللغة الإنجليزية، وقد تتطلب برامج أخرى اللغة الكورية أو سنة لتعلمها.
+
+قبل التقديم:
+
+1. افتح قائمة الجامعات والتخصصات المؤهلة.
+2. راجع لغة البرنامج.
+3. راجع شروط الجامعة نفسها.
+4. تحقق مما إذا كانت شهادة اللغة مطلوبة أو تمنحك ميزة إضافية.
+
+لا تقدم شهادة غير مطلوبة على أنها شرط عام لكل برامج GKS.
+
+## عاشرًا: هل يمكن العمل أثناء الدراسة في كوريا؟
+
+قد يتمكن الطلاب الدوليون من العمل الجزئي وفق شروط تصريح الإقامة وقواعد الهجرة الكورية.
+
+لكن لا ينبغي افتراض أن العمل متاح تلقائيًا أو أن كل طالب يستطيع العمل بعدد ساعات موحد.
+
+تعتمد الأهلية على نوع التأشيرة ومستوى الدراسة واللغة والموافقة المطلوبة واللوائح السارية.
+
+راجع مكتب شؤون الطلاب الدوليين في الجامعة وموقع الهجرة الكورية قبل الاعتماد على دخل العمل الجزئي.
+
+## أسئلة شائعة
+
+### هل منحة GKS متاحة للبكالوريوس في 2027 الآن؟
+
+لا. التقديم عبر السفارة الكورية في مصر لدورة 2027 انتهى في 30 سبتمبر 2026.
+
+### هل يوجد مقعد مضمون للطلاب المصريين؟
+
+لا. حصة مصر المعلنة لمسار السفارة كانت ثلاثة مقاعد في دورة البكالوريوس 2027، والمنافسة والاختيار يخضعان للتقييم الرسمي.
+
+### هل تشمل GKS الماجستير والدكتوراه؟
+
+نعم، توجد دورة منفصلة للدراسات العليا تشمل الماجستير والدكتوراه وفق شروطها وإعلانها السنوي.
+
+## المصادر الرسمية
+
+- [إعلان السفارة الكورية في مصر – GKS Undergraduate 2027](https://www.mofa.go.kr/eg-ar/brd/m_11448/view.do?seq=760705)
+- [إعلان السفارة الكورية باللغة الكورية](https://www.mofa.go.kr/eg-ko/brd/m_11508/view.do?seq=1343967)
+- [Study in Korea – الموقع الرسمي للدراسة في كوريا](https://www.studyinkorea.go.kr/)
+- [NIIED – المؤسسة الوطنية للتعليم الدولي](https://www.niied.go.kr/)
+
+## مقالات ذات صلة
+
+- [كيف تستعد للحصول على منحة دراسية خلال 12 شهرًا؟](/blog/prepare-scholarship-12-months)
+- [ماذا تفعل بعد قبولك في منحة دراسية؟](/blog/what-to-do-after-scholarship-acceptance)
+- [المنح الدراسية في اليابان 2027: دليل MEXT وJASSO](/blog/japan-scholarships-2027-2028-mext-jasso-guide)
+
+*إخلاء مسؤولية: هذا الدليل إرشادي، وليس إعلانًا رسميًا أو ضمانًا للقبول. الشروط والمقاعد والمواعيد قابلة للتغيير في كل دورة. راجع المصادر الرسمية قبل اتخاذ أي إجراء أو إرسال طلبك.*`,
+      },
+      en: {
+        lang: "en",
+        dir: "ltr",
+        region: "Asia – South Korea",
+        title: "GKS South Korea Scholarship 2027–2028: Guide for Egyptian Applicants",
+        summary:
+          "Egypt's 2027 undergraduate quota, the closed application period, eligibility rules, application tracks and preparation for future undergraduate and graduate rounds.",
+        tags: [
+          "Korea Scholarships",
+          "Global Korea Scholarship",
+          "Study in Korea",
+          "Asia Scholarships",
+          "Undergraduate Scholarships",
+        ],
+        coverImageAlt: "Global Korea Scholarship guide for international students",
+        content: `## Is the 2027 GKS application still open?
+
+Egyptian applicants should know that the **2027 undergraduate Embassy Track application has already closed**.
+
+The Korean Embassy in Egypt listed 30 September 2026 at 12:00 noon Egypt time as the application deadline.
+
+This article explains the published 2027 round and how applicants can prepare for future opportunities. It does not present the closed round as an open scholarship.
+
+## 1. What is the Global Korea Scholarship?
+
+The Global Korea Scholarship (GKS) is a Korean government scholarship programme administered by the National Institute for International Education (NIIED).
+
+It supports international students who wish to study at participating Korean universities.
+
+The programme has separate routes for undergraduate and graduate studies. Eligibility, quotas, application periods and university options depend on the annual guidelines.
+
+## 2. Egypt's undergraduate quota for 2027
+
+The Korean Embassy in Egypt announced the following Embassy Track places:
+
+| Track | Places |
+| --- | ---: |
+| General | 2 |
+| R-GKS | 1 |
+| Total | 3 |
+
+This quota refers to the published 2027 undergraduate Embassy Track announcement. It should not be treated as a permanent annual quota or as the total number of places available through every GKS route.
+
+Applicants must follow the route restrictions in the official guidelines. They should not assume that they can submit overlapping applications through different routes.
+
+## 3. The 2027 undergraduate timeline
+
+The embassy's published schedule was:
+
+| Stage | Date |
+| --- | --- |
+| Online application opens | 15 September 2026 |
+| Egypt-time deadline | 30 September 2026, 12:00 noon |
+| Initial screening results | 7 October 2026 |
+| Interview | 11 October 2026 |
+| Embassy-stage results | 12 October 2026 |
+| Original documents deadline for selected applicants | 19 October 2026 |
+
+These dates have passed. They are included to explain the previous cycle, not as deadlines for the next application round.
+
+## 4. Undergraduate eligibility in the 2027 round
+
+The following points are based on the 2027 guidelines and may change in future cycles.
+
+### Age
+
+Applicants had to meet the age limit stated in the 2027 guidelines, which required them to be under 25 according to the specified birth-date cutoff.
+
+Applicants should check the next annual guide for the exact date rather than reusing the previous year's cutoff.
+
+### Nationality
+
+The applicant and both parents must meet the nationality conditions in the GKS guidelines, including the rule concerning Korean citizenship.
+
+Names, dates of birth and nationality information must match the passport and supporting documents.
+
+### Education
+
+Applicants must hold, or be expected to complete, an educational qualification that allows admission to the relevant undergraduate programme.
+
+The official guidelines define accepted qualifications and the evidence required for applicants who have not yet graduated.
+
+### Academic performance
+
+The 2027 requirements included an academic performance threshold, generally expressed as at least 80%, placement within the top 20% of the class, or an accepted equivalent cumulative GPA.
+
+Applicants should use the calculation method in the official guidelines. They should not convert their grades using an arbitrary formula.
+
+## 5. Embassy Track and University Track
+
+GKS has two main application routes. Their procedures, available universities and selection arrangements vary by programme and annual guidelines.
+
+### Embassy Track
+
+Applicants apply through the Korean Embassy in their country.
+
+The embassy conducts the initial selection according to the published local announcement. Applications that pass the first stage proceed to further review in Korea.
+
+Applicants in Egypt should follow the embassy's own instructions for deadlines, interviews, documents and submission methods.
+
+### University Track
+
+Applicants apply through a participating Korean university under the relevant GKS guidelines.
+
+This does not mean that students can apply to any Korean university. They must select an eligible university and programme from the official university information list.
+
+The available places and competition may differ from those of the Embassy Track.
+
+## 6. What does GKS cover?
+
+The scholarship generally provides a package of benefits that may include:
+
+- Support for tuition fees under the programme rules.
+- Korean language training when required.
+- Living allowances under the applicable annual schedule.
+- Travel support subject to the scholarship conditions.
+- Health insurance or health-related support under the relevant guidelines.
+- Other benefits specified in the annual NIIED notice.
+
+Applicants should avoid relying on a single monthly allowance figure copied from an older cycle. The official annual guidelines determine the applicable amounts and conditions.
+
+## 7. Graduate scholarships: master's and PhD
+
+GKS also has a separate graduate programme for international students applying to master's and doctoral degrees.
+
+It is not the same announcement as the undergraduate round, and undergraduate dates and requirements should not be used to assess graduate eligibility.
+
+### General points to check
+
+Graduate requirements usually include:
+
+- For a master's degree: a bachelor's degree, or expected graduation under the conditions in the guidelines.
+- For a doctoral degree: a master's degree, or expected graduation under the conditions in the guidelines.
+- The age limit for the relevant cycle.
+- The nationality conditions.
+- The minimum academic performance threshold or an accepted alternative.
+- The requirements of the selected university and programme.
+
+### Is the 2027 graduate announcement available?
+
+At the time this article was reviewed, the 2027 graduate guidelines had not been confirmed in the sources used for this guide.
+
+February or March dates from previous cycles should not be treated as confirmed official deadlines for the new round.
+
+Follow the Korean Embassy in Egypt and the official GKS pages when the new guidelines are published.
+
+## 8. How to prepare for the next round
+
+If you missed the 2027 undergraduate round, use the coming months to prepare instead of waiting for applications to open.
+
+### Check your eligibility
+
+Review:
+
+- Your date of birth.
+- Your nationality and your parents' nationality.
+- Your educational qualification.
+- Your grades and how they are calculated.
+- The programmes you want to study.
+
+### Choose a programme and university
+
+Do not choose a university only because it is well known.
+
+Check the eligible programmes, teaching language, additional admission requirements, university location, course content and how the programme matches your academic background.
+
+### Prepare your personal statement
+
+Your statement should explain:
+
+1. Your academic background.
+2. Why you chose South Korea.
+3. Why you chose the programme.
+4. Why you are suitable for the scholarship.
+5. How you will use what you learn after graduating.
+
+Avoid a generic statement that could apply to any university or country.
+
+### Prepare your study plan
+
+Your study plan should be realistic and connected to your programme.
+
+Explain what you want to learn, how you will use the Korean language year if it is required, and what your academic goals are during the programme.
+
+### Prepare documents and legalisation
+
+You may need:
+
+- Passport.
+- Academic certificates.
+- Transcripts.
+- Recommendation letters.
+- Personal statement.
+- Study plan.
+- Language certificates, if available or required.
+- Official translations.
+- Legalisation or apostille, according to the guidelines.
+
+Do not legalise every document before checking the guidelines. The required method may differ between the initial application and the original-documents stage.
+
+## 9. Do you need TOPIK or IELTS?
+
+It is not correct to assume that every applicant must submit TOPIK or IELTS in every case.
+
+Language requirements depend on the university, programme and scholarship track.
+
+Some programmes are taught in English. Others require Korean or include a Korean language year.
+
+Before applying:
+
+1. Open the list of eligible universities and programmes.
+2. Check the teaching language.
+3. Check the university's own requirements.
+4. Confirm whether a language certificate is required or only gives an advantage.
+
+Do not present an optional certificate as a general requirement for every GKS programme.
+
+## 10. Can you work while studying in Korea?
+
+International students may be able to work part-time under residence permit and Korean immigration rules.
+
+However, work should not be assumed to be automatic, and there is no single number of hours that applies to every student.
+
+Eligibility depends on visa type, study level, language ability, required approval and the rules in force.
+
+Check your university's international student office and the Korean immigration authorities before relying on part-time income.
+
+## Frequently Asked Questions
+
+### Is GKS undergraduate funding for 2027 still open?
+
+No. The Embassy Track application in Egypt for the 2027 round closed on 30 September 2026.
+
+### Is there a guaranteed place for Egyptian students?
+
+No. Egypt's published Embassy Track quota was three places in the 2027 undergraduate round, and selection is competitive.
+
+### Does GKS include master's and PhD study?
+
+Yes. There is a separate graduate round for master's and doctoral study, with its own requirements and annual announcement.
+
+## Official Sources
+
+- [Korean Embassy in Egypt – GKS Undergraduate 2027](https://www.mofa.go.kr/eg-ar/brd/m_11448/view.do?seq=760705)
+- [Korean Embassy announcement in Korean](https://www.mofa.go.kr/eg-ko/brd/m_11508/view.do?seq=1343967)
+- [Study in Korea](https://www.studyinkorea.go.kr/)
+- [NIIED](https://www.niied.go.kr/)
+
+## Related Articles
+
+- [How to Prepare for a Scholarship in 12 Months](/blog/prepare-scholarship-12-months)
+- [What to Do After a Scholarship Acceptance](/blog/what-to-do-after-scholarship-acceptance)
+- [Japan Scholarships 2027: MEXT and JASSO Guide](/blog/japan-scholarships-2027-2028-mext-jasso-guide)
+
+*Disclaimer: This guide is for informational purposes only and does not guarantee admission or a scholarship. Requirements, quotas and deadlines may change in each cycle. Always check official sources before taking action or submitting an application.*`,
+      },
+    },
+  },
+];
+ 
 /*
   {
   
