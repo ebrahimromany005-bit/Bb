@@ -6275,6 +6275,297 @@ Date of last editorial review: December 17, 2026.`,
       },
     },
   },
+  {
+    id: "7",
+    slug: "how-to-study-in-us-for-free-financial-aid",
+    category: "americas-oceania",
+    defaultLang: "ar",
+    publishedAt: "2026-12-24",
+    lastReviewedAt: "2026-12-24",
+    readTime: 7,
+    coverImage: "/images/study-in-us-financial-aid.webp",
+    author: {
+      slug: "romany-ibrahim-aziz",
+      name: {
+        ar: "روماني إبراهيم عزيز",
+        en: "Romany Ibrahim Aziz",
+      },
+      bio: {
+        ar: "اسمي روماني إبراهيم عزيز، مؤسس الموقع، وهدفي تقديم معلومات عملية ومصادر موثوقة تساعد القراء على فهم خيارات الدراسة والمنح والعمل والهجرة.",
+        en: "My name is Romany Ibrahim Aziz. I am the founder of this website, and my goal is to provide practical information and reliable sources to help readers understand study, scholarship, work and migration options.",
+      },
+    },
+    translations: {
+      ar: {
+        lang: "ar",
+        dir: "rtl",
+        region: "أمريكا وأوقيانوسيا",
+        title: "كيف تدرس في أمريكا مجاناً أو بتكلفة منخفضة؟ دليل المساعدات المالية 2027",
+        summary: "دليل للطلاب الدوليين المتقدمين للسنة الأولى من البكالوريوس في خريف 2027: جامعات بمساعدات مالية كبيرة، وسياسات Need-Blind وFull Demonstrated Need، وتحديث CSS Profile، ومواعيد التقديم والوثائق المطلوبة، مع تنبيه إلى قيود التأشيرات.",
+        tags: ["الدراسة في أمريكا", "المساعدات المالية", "منح أمريكا", "Need-Blind", "CSS Profile", "الطلاب الدوليون"],
+        coverImageAlt: "حرم جامعي أمريكي ودليل المساعدات المالية للطلاب الدوليين",
+        content: `**آخر مراجعة: 24 ديسمبر 2026. هذا الدليل مخصص أساساً للمتقدمين لأول سنة بكالوريوس في خريف 2027 (Fall 2027) من خارج الولايات المتحدة.**
+
+بعض الجامعات الأمريكية تقدم مساعدات كبيرة للطلاب الدوليين، وقد تنخفض تكلفة الدراسة على بعض المقبولين إلى مبلغ بسيط أو إلى الصفر، حسب ظروف الأسرة وسياسة الجامعة. لا توجد منحة مضمونة، والمنافسة على هذه الجامعات شديدة، وتختلف فرص القبول من جامعة لأخرى ومن متقدم لآخر.
+
+## مصطلحات يجب أن تفرق بينها
+
+- **Need-Blind Admission:** طلبك للمساعدة المالية لا يؤثر على قرار القبول. لا تعني ضمان القبول.
+- **Need-Aware Admission:** قد تأخذ الجامعة حاجتك المالية في الاعتبار عند قرار القبول.
+- **Full Demonstrated Financial Need:** تغطية الفرق بين التكلفة المعتمدة والمبلغ الذي تحسب الجامعة أن أسرتك تستطيع دفعه. وطريقة الحساب وما يدخل في التغطية يختلفان بين الجامعات.
+- **Full Tuition Scholarship:** تغطي الرسوم الدراسية فقط، ويبقى السكن والطعام وغيرهما.
+- **Full-Ride Scholarship:** تُستخدم عادة لمنحة تغطي الرسوم والسكن والطعام، لكنه ليس تعريفاً موحداً. راجع شروط المنحة نفسها لمعرفة ما تغطيه.
+- **Institutional Financial Aid:** مساعدة تقدمها الجامعة من مواردها وبشروطها.
+- **Federal Financial Aid:** مساعدة حكومية أمريكية، وطلاب تأشيرة F-1 [غير مؤهلين لها عادة](https://studentaid.gov/understand-aid/eligibility/requirements/non-us-citizens). لكن يمكنهم التقدم للمساعدات المؤسسية.
+
+**مثال افتراضي فقط:** تكلفة سنوية 90,000 دولار، ومساهمة مقدرة للأسرة 6,000 دولار، يصبح الاحتياج 84,000 دولار. مساهمة الأسرة لا يحددها الطالب، بل تحسبها الجامعة بمنهجيتها ومن مستندات الأسرة المالية.
+
+## قيود التأشيرات: راجعها قبل التقديم
+
+يطبق [الإعلان الرئاسي 10998](https://travel.state.gov/en/newsroom/visas/2026/suspension-of-visa-issuance-to-foreign-nationals-to-protect-the-security-of-the-united-states.html) من 1 يناير 2026. وهو ينطبق على الأشخاص الموجودين خارج الولايات المتحدة في تاريخ السريان ولا يحملون تأشيرة صالحة في ذلك التاريخ. التأشيرات الصالحة الصادرة قبله لا تُلغى بموجب الإعلان وحده.
+
+| نوع القيد | الدول والفئات العربية المشمولة |
+| --- | --- |
+| تعليق كامل لإصدار التأشيرات، ومنها F-1، مع استثناءات محدودة | سوريا، السودان، ليبيا، اليمن، الصومال، ومن يسافر بوثائق صادرة أو معتمدة من السلطة الفلسطينية |
+| تعليق جزئي يشمل تأشيرات F وM وJ | موريتانيا |
+
+- القيود لا تشمل جميع العرب. مصر ليست مدرجة ضمن الدول المشمولة بقيود هذا الإعلان الرئاسي تحديداً، لكن ذلك لا يعني ضمان إصدار التأشيرة؛ إذ تظل جميع طلبات التأشيرات خاضعة لشروط وإجراءات وزارة الخارجية الأمريكية.
+- توجد استثناءات، منها بعض حالات مزدوجي الجنسية المتقدمين بجواز دولة غير مشمولة.
+- كل حالة تُراجع حسب الجنسية ووثيقة السفر ونوع التأشيرة، والقوائم قابلة للتغيير.
+- القبول الجامعي أو المنحة لا يضمنان الحصول على تأشيرة F-1.
+
+## تحديث CSS Profile
+
+تعطل النموذج بعد حادث أمني لدى College Board. وحسب تحديث 18 ديسمبر 2026 على [صفحة الحادث الرسمية](https://newsroom.collegeboard.org/securityupdate):
+
+- من المتوقع إعادة فتح [CSS Profile](https://cssprofile.collegeboard.org/) بحلول 15 يناير 2027.
+- النماذج المرسلة حتى 22 نوفمبر 2026 من المتوقع أن تصل إلى الجامعات في 4 يناير 2027.
+- النماذج الجديدة المرسلة بعد إعادة فتح النظام من المتوقع أن يبدأ تسليمها للجامعات في 19 يناير 2027.
+- أُعفي الطلاب من الرسوم حتى نهاية دورة المساعدات الحالية.
+- من بدأ النموذج ولم يرسله بحلول 22 نوفمبر قد يحتاج إلى تعبئته من جديد.
+
+هذه مواعيد متوقعة وفق تحديث College Board وليست ضماناً، وكل جامعة قد تتعامل مع التعطل بطريقة مختلفة. لا تؤخر طلب القبول، وتابع تعليمات كل جامعة وراسل مكتب المساعدات.
+
+## عشر جامعات Need-Blind للدوليين وتغطي الاحتياج المحسوب
+
+الروابط في الجدولين تقود إلى صفحات رسمية.
+
+| الجامعة | طريقة طلب المساعدة | موعد الأولوية أو الموعد المحدد لتقديم مستندات المساعدة المالية |
+| --- | --- | --- |
+| [Amherst College](https://www.amherst.edu/offices/financialaid/international_students/appleton) | CSS Profile، ويمكن طلب استمارة ISFAA عبر حساب التقديم عند الضائقة المالية الشديدة | 15 يناير 2027 مدرج لـ Regular Decision، لكن متطلبات 2027-2028 للدوليين تقتصر على من أُخطروا بقبولهم. اتبع تعليمات الجامعة |
+| [University of Notre Dame](https://financialaid.nd.edu/apply-or-renew/international-students/) | CSS Profile | يُتاح تقديمه ابتداءً من 15 يناير 2027 (Regular Decision). ليس موعداً نهائياً، والطلبات المتأخرة تُراجع |
+| [Brown University](https://admission.brown.edu/tuition-aid/financial-aid) | CSS Profile | 1 فبراير 2027 |
+| [Dartmouth College](https://financialaid.dartmouth.edu/apply-aid/international-students) | CSS Profile. توجد [استمارة ISFAA للضائقة المالية الشديدة](https://financialaid.dartmouth.edu/apply-aid/prospective-transfer-students/how-apply-aid/fee-waivers)، لكن تواصل مع مكتب المساعدات واتبع تعليمات الجامعة قبل تقديم أي نموذج بديل | 1 فبراير (Regular Decision) |
+| [Harvard University](https://college.harvard.edu/financial-aid/apply-financial-aid/prospective-students) | CSS Profile وIDOC، وتوجد [تعليمات بديلة](https://college.harvard.edu/alternate-application-financial-aid) لحالات محددة | 1 فبراير (Regular Decision، دورة 2027-2028). أعلنت أنها لن تعاقب على التأخير بسبب التعطل |
+| [Princeton University](https://admission.princeton.edu/cost-aid/how-financial-aid-works) | نموذجها المجاني PFAA | 1 فبراير |
+| [MIT](https://sfs.mit.edu/undergraduate-students/types-of-aid/apply-for-aid/) | CSS Profile ومستندات دخل الوالدين عبر IDOC | 15 فبراير |
+| [Washington and Lee University](https://www.wlu.edu/admissions/financial-aid/types-of-aid/international-student-aid) | CSS Profile، أو طلب إعفاء من رسومه عبر بوابة التقديم. من طلب الإعفاء ثم قُبل يقدم CSS Profile خلال أسبوع، سواء وُوفق على الإعفاء أم لا. راجع Financial Aid Checklist في البوابة لمعرفة كل المستندات المطلوبة | 15 فبراير 2027 (Regular Decision) |
+| [Yale University](https://finaid.yale.edu/apply/prospective) | أبدِ رغبتك في المساعدة داخل طلب القبول. [CSS Profile للدوليين عند طلب الجامعة فقط](https://finaid.yale.edu/faq)، وتابع قائمة مستنداتك في البوابة | 15 فبراير 2027 (Regular Decision، موعد أولوية) |
+| [Bowdoin College](https://www.bowdoin.edu/student-aid/apply-for-aid/international-students.html) | لا يلزم تقديم مستندات المساعدة قبل القبول؛ تُرسل التعليمات للمقبولين | خلال سبعة أيام من عرض القبول (للكنديين تعليمات مختلفة) |
+
+### مصادر السياسة الرسمية
+
+| الجامعة | Need-Blind | تغطية الاحتياج المحسوب كاملاً |
+| --- | --- | --- |
+| Amherst | [المصدر](https://www.amherst.edu/admission/apply/international) | [المصدر](https://www.amherst.edu/admission/apply/international) |
+| Notre Dame | [المصدر](https://financialaid.nd.edu/apply-or-renew/international-students/) | [المصدر](https://financialaid.nd.edu/contact/frequently-asked-questions/pathways-to-notre-dame/) |
+| Brown | [المصدر](https://admission.brown.edu/ask/international-applicants) | [المصدر](https://admission.brown.edu/ask/international-applicants) |
+| Dartmouth | [المصدر](https://financialaid.dartmouth.edu/apply-aid/international-students) | [المصدر](https://financialaid.dartmouth.edu/apply-aid/international-students) |
+| Harvard | [المصدر](https://college.harvard.edu/sites/default/files/2026-06/26_Finaid_OnePager_Website.pdf) | [المصدر](https://college.harvard.edu/sites/default/files/2026-08/2026_InternationalStudentNewsletter.pdf) |
+| Princeton | [المصدر](https://admission.princeton.edu/apply/international-students) | [المصدر](https://admission.princeton.edu/apply/international-students) |
+| MIT | [المصدر](https://catalog.mit.edu/mit/undergraduate-education/financial-aid/) | [المصدر](https://catalog.mit.edu/mit/undergraduate-education/financial-aid/) |
+| Washington and Lee | [المصدر](https://www.wlu.edu/admissions/financial-aid/types-of-aid/international-student-aid) | [المصدر](https://www.wlu.edu/admissions/financial-aid/types-of-aid/international-student-aid) |
+| Yale | [المصدر](https://admissions.yale.edu/international) | [المصدر](https://admissions.yale.edu/international) |
+| Bowdoin | [المصدر](https://www.bowdoin.edu/admissions/apply/international-students/) | [المصدر](https://www.bowdoin.edu/student-aid/apply-for-aid/international-students.html) |
+
+**تنبيه Dartmouth:** حسب [إشعار الجامعة](https://financialaid.dartmouth.edu/)، إذا احتاجت إلى نموذج أو طريقة بديلة لدورة 2027-2028 فستخطرك بالبريد الإلكتروني.
+
+هذه مواعيد مستندات المساعدة، وليست مواعيد طلب القبول. وقد تتغير بسبب تعطل CSS Profile.
+
+## أرقام Harvard: سياسة خاصة بها
+
+هذه [سياسة هارفارد](https://college.harvard.edu/financial-aid) وليست قاعدة في الجامعات الأمريكية:
+
+- الأسرة التي يقل دخلها السنوي عن 100,000 دولار ولديها أصول معتادة قد تتأهل لتغطية كاملة للمصروفات المحددة، ومنها الرسوم والسكن والطعام.
+- الأسرة التي يصل دخلها إلى 200,000 دولار مع أصول معتادة قد تتأهل لإعفاء من الرسوم الدراسية على الأقل.
+- الأصول والظروف المالية تؤثر على النتيجة، فالدخل وحده لا يضمن مساعدة محددة.
+- قد تبقى مصروفات شخصية أو ترتيبات مثل العمل داخل الجامعة، فاقرأ خطاب المساعدة.
+
+## الطلاب المحولون (Transfer)
+
+سياسات المحولين قد تختلف. مثلاً [Brown](https://admission.brown.edu/tuition-aid/financial-aid) تقبل طلاب السنة الأولى بنظام Need-Blind، لكنها تأخذ الحاجة المالية في الاعتبار عند قبول المحولين. لا تطبق مواعيد أو شروط هذا الدليل على التحويل.
+
+## الضرائب على المنح
+
+حسب [إرشادات IRS](https://irs.gov/individuals/international-taxpayers/withholding-federal-income-tax-on-scholarships-fellowships-and-grants-paid-to-nonresident-aliens):
+
+- ما يُصرف على الرسوم الدراسية والكتب والمستلزمات المطلوبة قد يكون معفى للطالب المسجل للحصول على درجة.
+- ما يغطي السكن والطعام والسفر ومصروفات أخرى غير مؤهلة قد يكون خاضعاً للضريبة.
+- قد يُستقطع 14% من الجزء الخاضع للضريبة لبعض غير المقيمين ضريبياً بتأشيرات F أو J أو M أو Q. ليس كل طالب دولي سيدفع هذه النسبة.
+- الاستقطاع مبلغ يُخصم مقدماً، وقد تختلف الضريبة النهائية حسب حالتك والاتفاقيات الضريبية.
+
+## نصائح مهمة للطلاب العرب المتقدمين من خارج الولايات المتحدة
+
+1. جهز جواز سفر سارياً.
+2. جهز شهادة الثانوية وكشف الدرجات والترجمة المطلوبة.
+3. جهز مستندات دخل الوالدين والأصول حسب طلب كل جامعة.
+4. تأكد من متطلبات الترجمة والتوثيق لكل جامعة.
+5. اطلب المساعدة المالية في الوقت المحدد. القبول لا يعني تلقائياً الحصول على منحة في كل الجامعات.
+6. راجع قيود التأشيرة حسب جنسيتك ووثيقة سفرك وحالتك.
+7. احتفظ بنسخ إلكترونية من المستندات ومراسلات مكاتب القبول والمساعدات.
+
+## أسئلة شائعة
+
+**هل طلب المساعدة يقلل فرصة القبول؟** ليس للمتقدمين للسنة الأولى في الجامعات العشر أعلاه. قد يختلف الأمر في جامعات Need-Aware.
+
+**هل ينطبق هذا على الماجستير والدكتوراه؟** لا. تمويل الدراسات العليا يختلف حسب القسم والبرنامج.
+
+## مقالات ذات صلة
+
+- [ماذا تفعل بعد قبولك في منحة دراسية؟](/blog/what-to-do-after-scholarship-acceptance)
+- [الدراسة في أوروبا بميزانية محدودة 2027](/blog/study-in-europe-budget-2027-guide)
+- [الفرق بين تصريح العمل والإقامة الدائمة](/blog/work-permit-vs-permanent-residency)
+
+---
+
+*هذا الدليل للمعلومات فقط، ولا يضمن قبولاً أو منحة أو تأشيرة. المرجع النهائي هو الجامعة والجهة الرسمية المختصة.*`,
+      },
+      en: {
+        lang: "en",
+        dir: "ltr",
+        region: "Americas & Oceania",
+        title: "How to Study in the US for Free or at Low Cost: Financial Aid Guide 2027",
+        summary: "A guide for international first-year bachelor's applicants for Fall 2027: universities with substantial financial aid, need-blind and full demonstrated need policies, the CSS Profile update, aid dates and required documents, plus a note on visa restrictions.",
+        tags: ["Study in the US", "Financial Aid", "US Scholarships", "Need-Blind", "CSS Profile", "International Students"],
+        coverImageAlt: "US university campus and international student financial aid guide",
+        content: `**Last reviewed: December 24, 2026. This guide is mainly for first-year bachelor's applicants from outside the US for Fall 2027.**
+
+Some US universities offer substantial aid to international students, and for some admitted students the cost can fall to a small amount or even zero, depending on family circumstances and university policy. No scholarship is guaranteed. Competition is intense, and chances differ between universities and applicants.
+
+## Terms You Should Tell Apart
+
+- **Need-Blind Admission:** asking for aid does not affect the admission decision. It does not guarantee admission.
+- **Need-Aware Admission:** the university may consider your financial need when deciding whether to admit you.
+- **Full Demonstrated Financial Need:** covering the gap between the university's cost and what it calculates your family can pay. Calculations and covered items differ.
+- **Full Tuition Scholarship:** covers tuition only; housing, food and other costs remain.
+- **Full-Ride Scholarship:** usually describes an award covering tuition, housing and food, but it is not a standard definition. Check the scholarship's own terms to see what it covers.
+- **Institutional Financial Aid:** aid from the university's own resources, under its rules.
+- **Federal Financial Aid:** US government aid, which F-1 students are [generally not eligible for](https://studentaid.gov/understand-aid/eligibility/requirements/non-us-citizens). They can still apply for institutional aid.
+
+**Hypothetical example only:** a $90,000 annual cost minus a $6,000 expected family contribution leaves $84,000 of need. The student does not set the family contribution; the university calculates it using its own method and the family's financial documents.
+
+## Visa Restrictions: Check Before Applying
+
+[Presidential Proclamation 10998](https://travel.state.gov/en/newsroom/visas/2026/suspension-of-visa-issuance-to-foreign-nationals-to-protect-the-security-of-the-united-states.html) has applied since January 1, 2026. It covers people who were outside the US on the effective date and did not hold a valid visa on that date. Valid visas issued earlier are not revoked by the proclamation alone.
+
+| Restriction | Arab countries and categories affected |
+| --- | --- |
+| Full suspension of visa issuance, including F-1, with limited exceptions | Syria, Sudan, Libya, Yemen, Somalia, and people travelling on documents issued or endorsed by the Palestinian Authority |
+| Partial suspension covering F, M and J visas | Mauritania |
+
+- The restrictions do not cover all Arabs. Egypt is not listed under this particular proclamation, but that does not guarantee a visa: every application remains subject to US State Department requirements and procedures.
+- Exceptions exist, including some dual nationals applying with a passport from a non-listed country.
+- Each case depends on nationality, travel document and visa type, and the lists can change.
+- University admission or a scholarship does not guarantee an F-1 visa.
+
+## CSS Profile Update
+
+The form went offline after a College Board security incident. According to the December 18, 2026 update on the [official incident page](https://newsroom.collegeboard.org/securityupdate):
+
+- [CSS Profile](https://cssprofile.collegeboard.org/) is expected to reopen by January 15, 2027.
+- Forms submitted by November 22, 2026 are expected to reach universities on January 4, 2027.
+- New forms submitted after the system reopens are expected to start reaching universities on January 19, 2027.
+- Student fees are waived through the end of the current aid cycle.
+- If you started but had not submitted by November 22, you may need to complete it again.
+
+These dates are College Board's expectations, not guarantees, and universities may handle the outage differently. Do not delay your admission application; follow each university's instructions and contact its aid office.
+
+## Ten Universities That Are Need-Blind for Internationals and Meet Calculated Need
+
+The tables link to official pages.
+
+| University | How to request aid | Priority date or set date for aid documents |
+| --- | --- | --- |
+| [Amherst College](https://www.amherst.edu/offices/financialaid/international_students/appleton) | CSS Profile; the ISFAA form can be requested through your admission account in serious financial hardship | January 15, 2027 is listed for Regular Decision, but 2027-28 international requirements are limited to applicants notified of admission. Follow the university's instructions |
+| [University of Notre Dame](https://financialaid.nd.edu/apply-or-renew/international-students/) | CSS Profile | Filing opens January 15, 2027 (Regular Decision). This is not a final deadline; late submissions are still reviewed |
+| [Brown University](https://admission.brown.edu/tuition-aid/financial-aid) | CSS Profile | February 1, 2027 |
+| [Dartmouth College](https://financialaid.dartmouth.edu/apply-aid/international-students) | CSS Profile. An [ISFAA form exists for serious financial hardship](https://financialaid.dartmouth.edu/apply-aid/prospective-transfer-students/how-apply-aid/fee-waivers), but contact the aid office and follow the university's instructions before submitting any alternative form | February 1 (Regular Decision) |
+| [Harvard University](https://college.harvard.edu/financial-aid/apply-financial-aid/prospective-students) | CSS Profile and IDOC, with [alternative instructions](https://college.harvard.edu/alternate-application-financial-aid) for specific cases | February 1 (Regular Decision, 2027-28). Harvard says it will not penalize outage delays |
+| [Princeton University](https://admission.princeton.edu/cost-aid/how-financial-aid-works) | Its free PFAA form | February 1 |
+| [MIT](https://sfs.mit.edu/undergraduate-students/types-of-aid/apply-for-aid/) | CSS Profile and parental income documents via IDOC | February 15 |
+| [Washington and Lee University](https://www.wlu.edu/admissions/financial-aid/types-of-aid/international-student-aid) | CSS Profile, or a fee waiver request through the applicant portal. Admitted students who requested a waiver must file the CSS Profile within one week, whether or not it is approved. Check the portal's Financial Aid Checklist for all required documents | February 15, 2027 (Regular Decision) |
+| [Yale University](https://finaid.yale.edu/apply/prospective) | Say on your admission application that you want aid. [International applicants file the CSS Profile only if Yale asks](https://finaid.yale.edu/faq); watch your portal checklist | February 15, 2027 (Regular Decision priority date) |
+| [Bowdoin College](https://www.bowdoin.edu/student-aid/apply-for-aid/international-students.html) | No aid documents are needed before admission; instructions are sent to admitted students | Within seven days of the admission offer (Canadians have different instructions) |
+
+### Official Policy Sources
+
+| University | Need-blind | Meets full calculated need |
+| --- | --- | --- |
+| Amherst | [Source](https://www.amherst.edu/admission/apply/international) | [Source](https://www.amherst.edu/admission/apply/international) |
+| Notre Dame | [Source](https://financialaid.nd.edu/apply-or-renew/international-students/) | [Source](https://financialaid.nd.edu/contact/frequently-asked-questions/pathways-to-notre-dame/) |
+| Brown | [Source](https://admission.brown.edu/ask/international-applicants) | [Source](https://admission.brown.edu/ask/international-applicants) |
+| Dartmouth | [Source](https://financialaid.dartmouth.edu/apply-aid/international-students) | [Source](https://financialaid.dartmouth.edu/apply-aid/international-students) |
+| Harvard | [Source](https://college.harvard.edu/sites/default/files/2026-06/26_Finaid_OnePager_Website.pdf) | [Source](https://college.harvard.edu/sites/default/files/2026-08/2026_InternationalStudentNewsletter.pdf) |
+| Princeton | [Source](https://admission.princeton.edu/apply/international-students) | [Source](https://admission.princeton.edu/apply/international-students) |
+| MIT | [Source](https://catalog.mit.edu/mit/undergraduate-education/financial-aid/) | [Source](https://catalog.mit.edu/mit/undergraduate-education/financial-aid/) |
+| Washington and Lee | [Source](https://www.wlu.edu/admissions/financial-aid/types-of-aid/international-student-aid) | [Source](https://www.wlu.edu/admissions/financial-aid/types-of-aid/international-student-aid) |
+| Yale | [Source](https://admissions.yale.edu/international) | [Source](https://admissions.yale.edu/international) |
+| Bowdoin | [Source](https://www.bowdoin.edu/admissions/apply/international-students/) | [Source](https://www.bowdoin.edu/student-aid/apply-for-aid/international-students.html) |
+
+**Dartmouth note:** according to the [university's notice](https://financialaid.dartmouth.edu/), if it needs an alternative application or method for 2027-28, it will notify you by email.
+
+These are aid document dates, not admission deadlines. They may change because of the CSS Profile outage.
+
+## Harvard's Figures: A Harvard Policy Only
+
+This is [Harvard's policy](https://college.harvard.edu/financial-aid), not a rule across US universities:
+
+- A family earning under $100,000 a year with typical assets may qualify for full coverage of the specified costs, including tuition, housing and food.
+- A family earning up to $200,000 with typical assets may qualify for at least free tuition.
+- Assets and financial circumstances affect the result, so income alone does not guarantee a particular award.
+- Personal costs or arrangements such as campus work may remain, so read your aid letter.
+
+## Transfer Students
+
+Transfer policies may differ. [Brown](https://admission.brown.edu/tuition-aid/financial-aid), for example, admits first-year students need-blind but considers financial need when admitting transfers. Do not apply this guide's dates or terms to transfer applications.
+
+## Tax on Scholarships
+
+According to [IRS guidance](https://irs.gov/individuals/international-taxpayers/withholding-federal-income-tax-on-scholarships-fellowships-and-grants-paid-to-nonresident-aliens):
+
+- Amounts for tuition and required books and supplies may be tax-free for degree candidates.
+- Amounts for housing, food, travel and other non-qualified costs may be taxable.
+- 14% may be withheld from the taxable part for some nonresidents on F, J, M or Q visas. Not every international student will pay this.
+- Withholding is deducted in advance; final tax may differ based on your situation and tax treaties.
+
+## Important Tips for Arab Students Applying From Outside the US
+
+1. Have a valid passport.
+2. Prepare your secondary school certificate, transcripts and required translations.
+3. Prepare parental income and asset documents as each university requests.
+4. Confirm each university's translation and certification rules.
+5. Request aid on time. Admission does not automatically mean a scholarship at every university.
+6. Check visa restrictions for your nationality, travel document and circumstances.
+7. Keep digital copies of documents and messages with admission and aid offices.
+
+## FAQ
+
+**Does asking for aid reduce my chances?** Not for first-year applicants at the ten universities above. It can differ at need-aware universities.
+
+**Does this apply to master's and PhD programs?** No. Graduate funding depends on the department and program.
+
+## Related Articles
+
+- [What to Do After a Scholarship Acceptance](/blog/what-to-do-after-scholarship-acceptance)
+- [Study in Europe on a Budget 2027](/blog/study-in-europe-budget-2027-guide)
+- [Work Permit vs. Permanent Residency](/blog/work-permit-vs-permanent-residency)
+
+---
+
+*This guide is for information only and does not guarantee admission, a scholarship or a visa. The university and the relevant official authority are the final reference.*`,
+      },
+    },
+  },
 
   
 /*
