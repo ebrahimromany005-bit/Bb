@@ -6566,7 +6566,790 @@ According to [IRS guidance](https://irs.gov/individuals/international-taxpayers/
       },
     },
   },
+{
+  id: "8",
+  slug: "japan-scholarships-2027-2028-mext-jasso-guide",
+  category: "asia",
+  defaultLang: "ar",
+  publishedAt: "2026-12-24",
+  lastReviewedAt: "2026-12-24",
+  readTime: 8,
+  coverImage: "/images/japan-scholarships-2027-2028.webp",
+  author: {
+    slug: "romany-ibrahim-aziz",
+    name: {
+      ar: "روماني إبراهيم عزيز",
+      en: "Romany Ibrahim Aziz",
+    },
+    bio: {
+      ar: "اسمي روماني إبراهيم عزيز، مؤسس الموقع، وهدفي تقديم معلومات عملية ومصادر موثوقة تساعد القراء على فهم خيارات الدراسة والمنح والعمل والهجرة.",
+      en: "My name is Romany Ibrahim Aziz. I am the founder of this website, and my goal is to provide practical information and reliable sources to help readers understand study, scholarship, work and migration options.",
+    },
+  },
+  translations: {
+    ar: {
+      lang: "ar",
+      dir: "rtl",
+      region: "آسيا",
+      title:
+        "المنح الدراسية في اليابان 2027: دليل MEXT وJASSO وشروط التقديم للمصريين",
+      summary:
+        "دليل منح اليابان 2027 للمصريين: مسارات MEXT المفتوحة والمغلقة، منحة تدريب المعلمين، شروط الباحثين والبكالوريوس، منحة JASSO، وروابط المصادر الرسمية.",
+      tags: [
+        "منح اليابان 2027",
+        "الدراسة الممولة في اليابان",
+        "منحة MEXT",
+        "منحة تدريب المعلمين",
+        "منح JASSO",
+        "الطلاب المصريون",
+      ],
+      coverImageAlt:
+        "دليل المنح الدراسية في اليابان 2027 للمصريين: MEXT وJASSO",
+      content: `تقدم اليابان فرص تمويل للطلاب الدوليين في مراحل مختلفة: البكالوريوس، والبحث والدراسات العليا، والدراسة التقنية، وتدريب المعلمين، إضافة إلى دعم مالي للدارسين على نفقتهم داخل اليابان. لكن لكل مسار شروطه ومواعيده، ولا يوجد طالب مؤهل لها كلها.
 
+هذا الدليل يركز على المتقدمين المصريين، ويوضح المسارات المفتوحة والمغلقة وقت آخر مراجعة في 24 ديسمبر 2026. وإذا كنت في بداية خطتك، راجع [دليل الاستعداد للمنح الدراسية خلال 12 شهرًا](/blog/prepare-scholarship-12-months).
+
+---
+
+## مواعيد منح اليابان للطلاب المصريين
+
+| المسار | الحالة | آخر تحقق |
+| --- | --- | --- |
+| MEXT Undergraduate 2027 | مغلق | 24-12-2026 |
+| MEXT Research Students 2027 | مغلق (14 مايو 2026) | 24-12-2026 |
+| MEXT College of Technology 2027 | مغلق (21 مايو 2026) | 24-12-2026 |
+| MEXT Teacher Training 2027 | يُعلن في يناير، والموعد النهائي في فبراير 2027 عبر وزارة التربية والتعليم، راجع إعلان السفارة والوزارة للتاريخ المحدد | 24-12-2026 |
+| مسارات MEXT 2028 | لم نجد إعلانًا رسميًا | 24-12-2026 |
+
+المصدر: [صفحة الدراسة في السفارة اليابانية بمصر](https://www.eg.emb-japan.go.jp/itpr_en/00_000042.html).
+
+توضح الصفحة أن مسارات البكالوريوس والباحثين وكليات التكنولوجيا تُعلن عادةً في أبريل ويكون موعد التقديم في مايو. هذا الجدول المعتاد لا يُعد إعلانًا مؤكدًا لمواعيد دورة 2028.
+
+---
+
+## كيف تعرف أي منحة يابانية تناسب حالتك؟
+
+| حالتك | المسار | أهم الشروط |
+| --- | --- | --- |
+| طالب أو خريج ثانوية | MEXT Undergraduate | السن والمجموع واختبارات القاهرة |
+| خريج جامعة | MEXT Research Students | العمر والمؤهل والمعدل والارتباط بجامعة أو مؤسسة أو شركة |
+| مدرس بخبرة 5 سنوات | Teacher Training | العمل الحالي في التدريس |
+| راغب في تخصص تقني تطبيقي | College of Technology | السن وإتمام المرحلة الدراسية المطلوبة |
+| طالب بقسم ياباني مؤهل | Japanese Studies | القيد في أحد الأقسام المحددة |
+| دارس في اليابان على نفقته | JASSO أو منح الجامعة | الإقامة الدراسية والترشيح وشروط المؤسسة |
+
+لا تفترض أن جميع مسارات MEXT العالمية متاحة للتقديم من مصر في كل دورة. راجع إعلان السفارة المصرية لمعرفة المسارات التي تستقبل طلبات المصريين في السنة المعنية.
+
+---
+
+## التمويل الكامل أم الإعفاء الجزئي؟
+
+| النوع | ماذا يغطي غالبًا؟ |
+| --- | --- |
+| منحة MEXT | الرسوم ومخصص شهري والسفر وفق شروط المسار |
+| JASSO Honors | مخصص شهري فقط |
+| الإعفاء الجامعي | كل الرسوم أو جزء منها حسب الجامعة |
+
+حتى التمويل الكامل لا يعني بالضرورة تغطية جميع المصروفات الشخصية. فقد يتحمل الطالب بعض تكاليف السكن والتنقل والسفر المحلي والتأمين والمصروفات اليومية، بحسب شروط المنحة والمخصص الشهري.
+
+---
+
+## 1. منحة الحكومة اليابانية MEXT
+
+تقدمها وزارة التعليم والثقافة والرياضة والعلوم والتكنولوجيا اليابانية.
+
+توجد عدة أنواع من منح MEXT، منها منح البكالوريوس والباحثين وتدريب المعلمين والدراسات اليابانية وكليات التكنولوجيا والمدارس المهنية وبرنامج القادة الشباب. لكن شروط التقديم والجهات المسؤولة تختلف حسب المسار والدولة.
+
+### المزايا الأساسية في إرشادات 2027
+
+- **البكالوريوس:** 117,000 ين شهريًا، مع الإعفاء من رسوم امتحان القبول والتسجيل والدراسة، وتذاكر السفر وفق الشروط. مدة المنحة عادةً 5 سنوات تشمل السنة التحضيرية، و7 سنوات للطب وطب الأسنان والطب البيطري والصيدلة ذات الست سنوات. وقد تختلف المدة عند الالتحاق المباشر بالجامعة دون السنة التحضيرية. [دليل البكالوريوس 2027](https://www.studyinjapan.go.jp/en/_mt/2026/04/2027_Guidelines_Undergraduate_E.pdf).
+- **الباحثون:** 143,000 ين للطالب غير النظامي، و144,000 ين لطلاب الماجستير، و145,000 ين لطلاب الدكتوراه، وفق فئة الدراسة. [دليل الباحثين 2027](https://www.studyinjapan.go.jp/en/_mt/2026/04/0102-2027_Research_Guidelines_E.pdf).
+
+قد تضاف علاوة إقليمية قدرها 2,000 أو 3,000 ين في مناطق محددة، وقد تتغير المبالغ وفق ميزانية كل سنة.
+
+### طرق التقديم
+
+**أولًا: التقديم عن طريق السفارة**
+
+يمر المتقدم عادةً بمراحل تشمل فحص المستندات والاختبارات والمقابلة، ثم ترشيح المرشحين الذين اجتازوا الاختيار الأولي إلى MEXT لإجراء الاختيار الثاني.
+
+اجتياز اختبارات السفارة لا يعني القبول النهائي؛ فالاختيار النهائي يخضع لإجراءات MEXT.
+
+**ثانيًا: التوصية عن طريق الجامعة**
+
+تقوم بعض الجامعات اليابانية المشاركة بترشيح الطلاب إلى MEXT. لا تشارك جميع الجامعات في هذا النظام، كما تختلف الشروط والمواعيد حسب الجامعة والتخصص.
+
+تحقق من الجامعة التي ترغب في الدراسة بها، وما إذا كانت تملك حق الترشيح، وما إذا كان التواصل مع مشرف أكاديمي مطلوبًا قبل التقديم.
+
+للتفاصيل: [MEXT Scholarships – Study in Japan](https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/).
+
+---
+
+## 2. MEXT Research Students 2027 (مغلق)
+
+هذه الشروط خاصة بإعلان [السفارة اليابانية في مصر للباحثين 2027](https://www.eg.emb-japan.go.jp/itpr_en/11_000001_00151.html)، ولا ينبغي تعميمها على جميع منح الدراسات العليا في اليابان.
+
+### شروط التقديم
+
+- أن يكون المتقدم مصري الجنسية.
+- ألا يتجاوز عمره 35 عامًا في 1 أبريل 2027، أي من مواليد 2 أبريل 1992 أو بعده.
+- أن يكون حاصلًا على بكالوريوس أو ماجستير أو دكتوراه، بمعدل لا يقل عن 75% أو GPA 3 من 4، وفق طريقة الحساب الموضحة في إعلان السفارة.
+- يشترط الإعلان احتساب جميع المقررات التي التحق بها المتقدم حتى وقت التقديم.
+- أن يكون المتقدم مرتبطًا حاليًا بجامعة أو مؤسسة بحثية أو يعمل في شركة، وأن يستمر في دراسة المجال نفسه الذي يرغب في دراسته في اليابان.
+- لا يُسمح للعاطلين أو العاملين لحسابهم الخاص بالتقديم، باستثناء الطلاب المسجلين في برامج البكالوريوس أو الماجستير أو الدكتوراه.
+
+### متطلبات اللغة
+
+توضح السفارة أن الحصول على شهادة لغة ليس شرطًا إلزاميًا موحدًا، لكنها توصي بشدة بمستويات مثل:
+
+- الإنجليزية: IELTS 6.0 أو TOEFL iBT 79 أو CEFR B2.
+- اليابانية للمتخصصين في اللغة اليابانية: JLPT N2.
+
+هذه المستويات توصيات قوية وليست شرطًا إلزاميًا للحصول على شهادة لغة في الإعلان المذكور.
+
+### مراحل الاختيار
+
+- فحص المستندات.
+- اختبارات اللغة والمقابلة في القاهرة.
+- ترشيح المرشحين الذين اجتازوا الاختيار الأولي إلى MEXT.
+- بعد ترشيح السفارة إلى MEXT، يجب على المرشح الحصول على موافقة من جامعة يابانية.
+
+الاختبارات التحريرية تُعقد في المكان المحدد بالقاهرة، ولا يوفر إعلان 2027 خيار أداء الاختبارات عبر الإنترنت.
+
+---
+
+## 3. MEXT Undergraduate 2027 (مغلق)
+
+هذه المنحة مخصصة للدراسة الجامعية في اليابان، وتختلف شروطها عن شروط منحة الباحثين.
+
+وفق [صفحة السفارة اليابانية في مصر](https://www.eg.emb-japan.go.jp/itpr_en/00_000042.html) و[دليل البكالوريوس 2027](https://www.studyinjapan.go.jp/en/_mt/2026/04/2027_Guidelines_Undergraduate_E.pdf):
+
+- الجنسية المصرية.
+- العمر فوق 18 عامًا وأقل من 25 عامًا وفق شروط دورة 2027.
+- إتمام 12 سنة من التعليم المدرسي أو ما يعادلها، أو توقع إتمامها.
+- الحصول على 90% على الأقل في الثانوية العامة، أو 85% لمدارس STEM، وفق طريقة احتساب الدرجات المذكورة في إعلان السفارة.
+- بالنسبة إلى طلاب IB وIGCSE والمدارس الأمريكية، يجب تحقيق ما يعادل 90% في الثانوية العامة المصرية.
+- بالنسبة إلى IGCSE، يجب الحصول على A أو A+ في المواد المرتبطة بالتخصص المطلوب.
+- بالنسبة إلى طلاب STEM، يجب الحصول على B+ على الأقل في المواد المرتبطة بالتخصص، مثل الرياضيات أو الكيمياء أو الفيزياء أو الأحياء.
+
+تُحدد مواد الاختبارات وفق التخصص الذي يتقدم إليه الطالب، ويجب الرجوع إلى دليل الدورة لمعرفة المواد المطلوبة بدقة.
+
+---
+
+## 4. MEXT College of Technology 2027 (مغلق)
+
+هذا المسار مخصص للدراسة التقنية والتطبيقية في كليات التكنولوجيا اليابانية المعروفة باسم KOSEN.
+
+وفق [إعلان السفارة المصرية](https://www.eg.emb-japan.go.jp/itpr_en/11_000001_00153.html) و[صفحة الشروط العامة](https://www.eg.emb-japan.go.jp/itpr_en/00_000042.html):
+
+- الجنسية المصرية.
+- من حيث المبدأ، مواليد 2 أبريل 2002 أو بعده.
+- إتمام 11 سنة من التعليم المدرسي بحلول مارس من سنة السفر.
+- استيفاء شروط الالتحاق بالسنة الثالثة في معهد التكنولوجيا الوطني الياباني KOSEN وقت التقديم.
+
+### طبيعة الدراسة
+
+- يبدأ البرنامج عادةً بدراسة تحضيرية للغة اليابانية.
+- بعد ذلك يلتحق الطالب بالسنة الثالثة في كلية التكنولوجيا.
+- تستمر الدراسة التقنية عادةً ثلاث سنوات ضمن هذا المسار.
+- يحصل الطالب على مؤهل تقني من نوع Associate، وليس درجة بكالوريوس.
+
+لا تفترض أن هذا المسار يعادل دراسة البكالوريوس التقليدية؛ تحقق من طبيعة المؤهل وإمكانيات استكمال الدراسة من المؤسسة التعليمية قبل اتخاذ قرارك.
+
+---
+
+## 5. منحة تدريب المعلمين MEXT Teacher Training 2027
+
+يُعلن عن إجراءات التقديم في يناير 2027، ويكون الموعد النهائي في فبراير 2027 عبر وزارة التربية والتعليم المصرية. راجع إعلان السفارة والوزارة لمعرفة التاريخ المحدد وإجراءات التقديم.
+
+يجب تقديم الطلبات المكتملة إلى **وزارة التربية والتعليم المصرية**، وليس إرسالها مباشرةً إلى MEXT في اليابان. لذلك يُنصح بالتواصل مع الوزارة مبكرًا لمعرفة إجراءات الاستلام والمواعيد الداخلية.
+
+### الشروط وفق دليل المعلمين 2027
+
+[دليل MEXT الرسمي لتدريب المعلمين 2027](https://www.studyinjapan.go.jp/en/_mt/2026/12/1_2027Application_Guidelines_for_Teacher_Training_Students.pdf)
+
+- الجنسية المصرية.
+- ألا يتجاوز العمر 35 عامًا في 1 أبريل 2027، أي من مواليد 2 أبريل 1992 أو بعده من حيث المبدأ.
+- التخرج من جامعة أو مؤسسة لإعداد المعلمين.
+- العمل حاليًا مدرسًا في التعليم الابتدائي أو الإعدادي أو الثانوي، أو العمل في مؤسسة لإعداد المعلمين وفق شروط الدليل.
+- امتلاك خبرة تدريس لا تقل عن خمس سنوات وفق التاريخ المحدد في دليل البرنامج.
+- أعضاء هيئة التدريس بالجامعات غير مؤهلين لهذا المسار.
+- عدم الحصول على منحة MEXT سابقًا وفق شروط الدليل.
+- الالتزام بالعودة إلى مصر واستئناف العمل في التدريس.
+
+### طبيعة البرنامج ومزاياه
+
+- البرنامج مخصص للتدريب والبحث في مجال التعليم، وليس للحصول على درجة ماجستير أو دكتوراه.
+- يحصل المشارك على شهادة إتمام من الجامعة بعد إنهاء البرنامج.
+- تبلغ المنحة الشهرية 143,000 ين.
+- قد تضاف علاوة قدرها 2,000 أو 3,000 ين في مناطق محددة.
+- تُعفى الرسوم الدراسية ورسوم التسجيل والامتحان وفق شروط المنحة.
+- توفر تذاكر السفر وفق الشروط المحددة في الدليل.
+
+تبدأ مدة المنحة في أكتوبر 2027 أو في شهر بدء الدورة التدريبية المعتمدة، وتستمر للمدة اللازمة لإكمال البرنامج، على ألا تتجاوز مارس 2029. وقد يختلف شهر البداية حسب الجامعة والدورة.
+
+### الاختيار والمستندات
+
+تشمل إجراءات الاختيار الأولي فحص المستندات والاختبارات التحريرية في اليابانية والإنجليزية والمقابلة.
+
+قد تشمل المستندات المطلوبة:
+
+- نموذج طلب المنحة.
+- استمارة تفضيل الجامعات.
+- كشوف الدرجات.
+- شهادة التخرج.
+- شهادة العمل والخبرة.
+- خطاب توصية من المدير المباشر.
+- شهادة طبية.
+
+يجب مراجعة قائمة المستندات والنماذج النهائية في الدليل الرسمي، والاستفسار من وزارة التربية والتعليم عن طريقة تسليم الطلب في مصر.
+
+---
+
+## 6. منحة Japanese Studies
+
+هذه المنحة مخصصة للطلاب المصريين المقيدين في مرحلة البكالوريوس والمتخصصين في اللغة اليابانية أو الدراسات اليابانية في الأقسام المحددة من السفارة.
+
+وفق [السفارة اليابانية في مصر](https://www.eg.emb-japan.go.jp/itpr_en/00_000042.html)، تشمل الأقسام المؤهلة:
+
+1. قسم اللغة اليابانية وآدابها، كلية الآداب، جامعة القاهرة.
+2. قسم اللغة اليابانية، كلية الألسن، جامعة عين شمس.
+3. قسم اللغات والترجمة اليابانية، كلية اللغات الأجنبية، جامعة مصر للعلوم والتكنولوجيا.
+4. قسم اللغات اليابانية، كلية اللغات الأجنبية، جامعة أسوان.
+5. قسم اللغات اليابانية، كلية اللغات الأجنبية، جامعة بنها.
+6. قسم اللغات والترجمة اليابانية، كلية اللغات الأجنبية، جامعة بنها.
+7. قسم اللغات والترجمة، كلية اللغات والترجمة، الجامعة الكندية الأهرام.
+8. قسم اللغات اليابانية، كلية اللغات والترجمة، جامعة الأزهر.
+
+المنحة ليست متاحة لجميع طلاب الجامعات؛ يجب أن يكون الطالب مسجلًا في أحد الأقسام المحددة وأن يستوفي شروط الدورة.
+
+للتقديم والتفاصيل، تواصل مع القسم أو الجامعة؛ فإجراءات الترشيح تتم من خلال المؤسسات التعليمية وفق إعلان السفارة.
+
+---
+
+## 7. منحة JASSO للدارسين على نفقتهم
+
+تقدم JASSO منحة **Monbukagakusho Honors Scholarship for Privately-Financed International Students** للطلاب الدوليين الممولين ذاتيًا، ممن لديهم سجل أكاديمي جيد ويواجهون صعوبات مالية أثناء الدراسة في اليابان.
+
+المصدر: [JASSO – Official Scholarship Information](https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/about.html).
+
+### قيمة المنحة
+
+| الفئة | المبلغ الشهري |
+| --- | --- |
+| طلاب الجامعات والدراسات العليا والفئات المؤهلة | 48,000 ين |
+| طلاب معاهد اللغة اليابانية المؤهلة | 30,000 ين |
+
+### شروط الأهلية
+
+- أن يكون المتقدم طالبًا دوليًا ممولًا ذاتيًا، ويحمل إقامة دراسية (Student) في اليابان.
+- أن يكون مسجلًا بدوام كامل في مؤسسة تعليمية مؤهلة، وفق الفئة الدراسية المحددة من JASSO.
+- استيفاء معايير الأداء الأكاديمي المحددة في إرشادات المنحة.
+- استيفاء متطلبات اللغة اليابانية أو الإنجليزية للفئات التي ينطبق عليها شرط اللغة.
+- ألا يتجاوز متوسط المخصصات المالية التي يتلقاها الطالب، باستثناء رسوم التسجيل والدراسة وما شابهها، 90,000 ين شهريًا.
+- إذا كان للطالب شخص يعوله ماليًا داخل اليابان، يجب أن يقل دخله السنوي عن 5 ملايين ين.
+- ألا يحصل الطالب على منحة أخرى لا يُسمح بجمعها مع منحة JASSO.
+- ألا يكون مستفيدًا من دعم برنامج JASSO للتبادل الطلابي.
+
+### متطلبات اللغة
+
+توضح JASSO مسارات لإثبات الكفاءة اللغوية، وتشمل:
+
+**اللغة اليابانية:**
+- JLPT N2 أو أعلى.
+- الحصول على 200 نقطة أو أكثر في قسم اللغة اليابانية كلغة أجنبية في اختبار EJU.
+- أو استيفاء مستوى آخر تعترف به JASSO.
+
+**اللغة الإنجليزية:**
+- مستوى CEFR B2 أو أعلى.
+
+لا ينطبق شرط اللغة المذكور على بعض الفئات، ومنها الطلاب في برامج اللغة اليابانية التحضيرية ومعاهد اللغة اليابانية وبرامج الإعداد الجامعي المحددة في شروط JASSO.
+
+### طريقة التقديم
+
+المنحة ليست تلقائية، ولا يتقدم الطالب إليها مباشرةً في جميع الحالات.
+
+يجب التواصل مع مكتب الطلاب الدوليين في المؤسسة التعليمية التي تدرس بها داخل اليابان، لأن الترشيحات تتم عن طريق المؤسسة، وعدد الطلاب الذين يمكن ترشيحهم محدود، وقد لا تكون المنحة متاحة في كل مؤسسة.
+
+### مدة المنحة
+
+- 12 شهرًا من أبريل إلى مارس من العام التالي.
+- أو 6 أشهر من أكتوبر إلى مارس من العام التالي.
+
+توجد أيضًا برامج حجز مسبق مرتبطة بنتائج EJU والقبول الجامعي قبل الوصول إلى اليابان. راجع التفاصيل من [موقع JASSO الرسمي](https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/about.html).
+
+---
+
+## 8. منح الجامعات والإعفاء من الرسوم
+
+تقدم بعض الجامعات اليابانية منحًا وإعفاءات مالية للطلاب الدوليين، وقد تختلف قيمتها وشروطها من مؤسسة إلى أخرى.
+
+من أشهر أشكال الدعم:
+
+- **Tuition Waiver:** إعفاء كامل أو جزئي من الرسوم الدراسية.
+- **University Scholarship:** منحة تقدمها الجامعة وقد تشمل دعم الرسوم أو مخصصًا ماليًا.
+- **Financial Aid:** مساعدات مالية تختلف حسب الجامعة وحالة الطالب.
+
+للبحث عن هذه الفرص، ادخل إلى الموقع الرسمي للجامعة وابحث عن:
+
+- Scholarships for International Students
+- Tuition Fee Exemption
+- Financial Aid for International Students
+
+لا تفترض أن الإعفاء من الرسوم يشمل تكاليف المعيشة أو السكن؛ تحقق من تفاصيل كل برنامج.
+
+---
+
+## 9. المستندات والاختبارات
+
+تختلف المستندات المطلوبة حسب نوع المنحة، لكن قد تشمل:
+
+- جواز سفر ساري.
+- شهادة الثانوية أو شهادة التخرج الجامعي حسب المسار.
+- كشوف الدرجات.
+- شهادة القيد إذا كان المتقدم طالبًا حاليًا.
+- نموذج التقديم الخاص بالسنة المطلوبة.
+- صور شخصية.
+- خطاب توصية.
+- خطة بحث للمتقدمين لمسار الباحثين.
+- شهادة طبية إذا كانت مطلوبة.
+- شهادات اللغة إن وجدت أو إذا طلبها المسار.
+
+### اختبارات MEXT للبكالوريوس
+
+تختلف مواد الاختبارات حسب المسار والتخصص. ومن أمثلتها:
+
+- العلوم الإنسانية والاجتماعية: اليابانية والإنجليزية والرياضيات.
+- العلوم الطبيعية A: اليابانية والإنجليزية والرياضيات والكيمياء والفيزياء.
+- العلوم الطبيعية B وC: اليابانية والإنجليزية والرياضيات والكيمياء والأحياء.
+
+هذه أمثلة عامة، ويجب مراجعة دليل المنحة الخاص بالسنة والتخصص للتأكد من المواد المطلوبة.
+
+يمكنك التدرب باستخدام [أسئلة امتحانات MEXT السابقة المنشورة رسميًا](https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/examination.html).
+
+---
+
+## 10. أخطاء قد تؤدي إلى استبعاد طلبك
+
+- التقديم بعد انتهاء الموعد النهائي.
+- إرسال مستندات ناقصة أو غير واضحة.
+- استخدام نموذج تقديم خاص بسنة سابقة.
+- عدم قراءة تعليمات السفارة أو الجامعة بالكامل.
+- اختيار تخصص لا يتناسب مع المؤهل أو الخلفية الأكاديمية.
+- تقديم معلومات غير صحيحة.
+- عدم الالتزام بطريقة إرسال المستندات المحددة في الإعلان.
+
+في إعلان الباحثين 2027 بمصر، اشترطت السفارة إرسال المستندات بصيغة PDF، وعدم دمج ملفات PDF، وألا يتجاوز إجمالي حجم المرفقات 10 ميجابايت. وسمحت بإرسال الملفات على رسالتين إذا تعذر تقليل الحجم، مع توضيح ذلك في البريد.
+
+بالنسبة إلى منحة تدريب المعلمين، يجب الالتزام بإجراءات وزارة التربية والتعليم المصرية، وعدم افتراض أن طريقة التقديم مماثلة لمسار البكالوريوس أو الباحثين.
+
+لا تدفع لأي وسيط يدّعي ضمان القبول، ولا تخلط بين الحصول على قبول جامعي والحصول على منحة دراسية.
+
+---
+
+## المصادر الرسمية
+
+للحصول على أحدث الشروط والمواعيد والنماذج، استخدم المصادر التالية:
+
+- [السفارة اليابانية في مصر – الدراسة والمنح](https://www.eg.emb-japan.go.jp/itpr_en/00_000042.html)
+- [MEXT – وزارة التعليم اليابانية](https://www.mext.go.jp/en/)
+- [Study in Japan – المنح الدراسية](https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/)
+- [JASSO – منح الطلاب الدوليين](https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/about.html)
+- [اختبارات MEXT السابقة](https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/examination.html)
+
+---
+
+## مقالات ذات صلة
+
+- [كيف تستعد للحصول على منحة دراسية خلال 12 شهرًا؟](/blog/prepare-scholarship-12-months)
+- [ماذا تفعل بعد قبولك في منحة دراسية؟](/blog/what-to-do-after-scholarship-acceptance)
+- [الفرق بين تصريح العمل والإقامة الدائمة](/blog/work-permit-vs-permanent-residency)
+
+*إخلاء مسؤولية: هذا الدليل إرشادي، وليس إعلانًا رسميًا أو ضمانًا للقبول. الشروط والمبالغ والمواعيد قابلة للتغيير، وقد تختلف الإجراءات حسب المسار والجامعة والسفارة. راجع المصادر الرسمية قبل اتخاذ أي إجراء أو إرسال طلبك.*`,
+    },
+
+    en: {
+      lang: "en",
+      dir: "ltr",
+      region: "Asia",
+      title:
+        "Japan Scholarships 2027: MEXT, JASSO and Requirements for Egyptian Applicants",
+      summary:
+        "A 2027 guide to Japan scholarships for Egyptians: open and closed MEXT tracks, Teacher Training, research and undergraduate requirements, JASSO support and official sources.",
+      tags: [
+        "Japan Scholarships 2027",
+        "Study in Japan",
+        "MEXT Scholarship",
+        "Teacher Training Scholarship",
+        "JASSO",
+        "Egyptian Applicants",
+      ],
+      coverImageAlt:
+        "Guide to Japan scholarships 2027 for Egyptian applicants: MEXT and JASSO",
+      content: `Japan offers funding opportunities for international students at different stages, including undergraduate study, research and graduate study, technical education and teacher training. There is also financial support for privately financed students already studying in Japan. Each route has its own requirements and deadlines, and not every applicant is eligible for every scholarship.
+
+This guide focuses on Egyptian applicants and explains which routes were open or closed at the last review on December 24, 2026. If you are just starting your scholarship preparation, see our [12-month scholarship preparation guide](/blog/prepare-scholarship-12-months).
+
+---
+
+## Japan Scholarship Dates for Egyptian Applicants
+
+| Track | Status | Last Checked |
+| --- | --- | --- |
+| MEXT Undergraduate 2027 | Closed | 2026-12-24 |
+| MEXT Research Students 2027 | Closed (May 14, 2026) | 2026-12-24 |
+| MEXT College of Technology 2027 | Closed (May 21, 2026) | 2026-12-24 |
+| MEXT Teacher Training 2027 | Announcement expected in January; the deadline is in February 2027 through the Ministry of Education. Check the embassy and Ministry announcements for the exact date. | 2026-12-24 |
+| MEXT 2028 tracks | No official announcement found | 2026-12-24 |
+
+Source: [Embassy of Japan in Egypt – Study in Japan](https://www.eg.emb-japan.go.jp/itpr_en/00_000042.html).
+
+The embassy's usual schedule lists April announcements and May deadlines for undergraduate, research and College of Technology tracks. This usual schedule does not confirm the dates for the 2028 application cycle.
+
+---
+
+## Which Japanese Scholarship Fits Your Situation?
+
+| Your Situation | Track | Key Conditions |
+| --- | --- | --- |
+| Secondary school student or graduate | MEXT Undergraduate | Age, grades and examinations in Cairo |
+| University graduate | MEXT Research Students | Age, degree, academic average and current affiliation |
+| Teacher with 5 years of experience | Teacher Training | Currently working in teaching |
+| Interested in applied technical education | College of Technology | Age and required schooling |
+| Student in an eligible Japanese department | Japanese Studies | Enrollment in a listed department |
+| Self-financed student already in Japan | JASSO or university awards | Student residence status, institutional nomination and eligibility |
+
+Do not assume that every MEXT scholarship category available internationally is open to applicants through the Egyptian embassy in every application cycle. Check the Egyptian embassy's announcement for the relevant year.
+
+---
+
+## Full Funding or a Partial Fee Waiver?
+
+| Type | What It Usually Covers |
+| --- | --- |
+| MEXT | Tuition fees, a monthly allowance and travel, subject to the track's conditions |
+| JASSO Honors | A monthly stipend only |
+| University waiver | All or part of tuition fees, depending on the university |
+
+Even a fully funded scholarship does not necessarily cover every personal expense. Students may still need to pay some housing, local transportation, travel, insurance and daily living costs, depending on the scholarship and monthly allowance.
+
+---
+
+## 1. The Japanese Government MEXT Scholarship
+
+The MEXT scholarship is offered by Japan's Ministry of Education, Culture, Sports, Science and Technology.
+
+MEXT has several scholarship categories, including undergraduate study, research students, teacher training, Japanese studies, colleges of technology, specialized training colleges and the Young Leaders Program. However, application requirements and responsible institutions differ by category and country.
+
+### Main Benefits Under the 2027 Guidelines
+
+- **Undergraduate:** 117,000 yen per month, with entrance examination, enrollment and tuition fees waived, plus airfare under the applicable conditions. The usual duration is five years, including the preparatory year, or seven years for medicine, dentistry, veterinary medicine and six-year pharmacy programs. The duration may differ for direct university placement without a preparatory year. [2027 Undergraduate Guidelines](https://www.studyinjapan.go.jp/en/_mt/2026/04/2027_Guidelines_Undergraduate_E.pdf).
+- **Research Students:** 143,000 yen for non-regular students, 144,000 yen for master's students and 145,000 yen for doctoral students, depending on the study category. [2027 Research Guidelines](https://www.studyinjapan.go.jp/en/_mt/2026/04/0102-2027_Research_Guidelines_E.pdf).
+
+An additional allowance of 2,000 or 3,000 yen may be available in designated regions. Amounts may change depending on the government's budget for each year.
+
+### Application Routes
+
+**First: Embassy Recommendation**
+
+Applicants usually go through document screening, written examinations and an interview. Candidates who pass the first screening may then be recommended to MEXT for the second screening.
+
+Passing the embassy's examinations does not guarantee final acceptance. Final selection is subject to MEXT's procedures.
+
+**Second: University Recommendation**
+
+Some participating Japanese universities can recommend students to MEXT. Not every university participates, and requirements and deadlines vary by institution.
+
+Check whether your preferred university can recommend students in your field and whether you need to contact an academic supervisor before applying.
+
+For details, visit [MEXT Scholarships – Study in Japan](https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/).
+
+---
+
+## 2. MEXT Research Students 2027 (Closed)
+
+These requirements are specific to the [Embassy of Japan in Egypt's 2027 Research Students call](https://www.eg.emb-japan.go.jp/itpr_en/11_000001_00151.html). They should not be treated as universal requirements for every graduate scholarship in Japan.
+
+### Application Requirements
+
+- Egyptian nationality.
+- Under 35 years old as of April 1, 2027, meaning applicants born on or after April 2, 1992.
+- A bachelor's, master's or doctoral degree with a minimum academic average of 75% or a GPA of 3 out of 4, calculated according to the embassy's stated method.
+- The 2027 Egyptian call specifies that all courses the applicant has enrolled in so far are included in the calculation.
+- Current affiliation with a university or research institution, or employment at a company, while continuing to study the same field the applicant intends to pursue in Japan.
+- Unemployed applicants and freelancers are not eligible, except students currently enrolled in bachelor's, master's or doctoral programs.
+
+### Language Requirements
+
+The embassy explains that obtaining a language certificate is not a compulsory uniform requirement, but strongly recommends the following levels:
+
+- English: IELTS 6.0, TOEFL iBT 79 or CEFR B2.
+- Japanese for Japanese-language majors: JLPT N2.
+
+These are strong recommendations, not a compulsory language-certificate requirement under the stated call.
+
+### Selection Process
+
+- Document screening.
+- Language examinations and an interview.
+- Recommendation of candidates who pass the first screening to MEXT.
+- After the embassy recommends a candidate to MEXT, the candidate must obtain acceptance from a Japanese university.
+
+Written examinations are held at the designated venue in Cairo. The 2027 announcement does not offer an online examination option.
+
+---
+
+## 3. MEXT Undergraduate 2027 (Closed)
+
+This scholarship is intended for undergraduate study in Japan. Its requirements differ from those of the Research Students scholarship.
+
+According to the [Embassy of Japan in Egypt](https://www.eg.emb-japan.go.jp/itpr_en/00_000042.html) and the [2027 Undergraduate Guidelines](https://www.studyinjapan.go.jp/en/_mt/2026/04/2027_Guidelines_Undergraduate_E.pdf):
+
+- Egyptian nationality.
+- Applicants must be over 18 and under 25 under the 2027 cycle's conditions.
+- Completion, or expected completion, of 12 years of school education or an equivalent qualification.
+- At least 90% in Thanaweya Amma, or 85% for STEM schools, according to the grade calculation specified by the embassy.
+- IB, IGCSE and American school applicants must achieve an overall result equivalent to 90% in Egyptian Thanaweya Amma.
+- IGCSE applicants must obtain A or A+ in subjects related to their intended field.
+- STEM applicants must obtain at least B+ in relevant subjects such as mathematics, chemistry, physics or biology.
+
+Examination subjects depend on the applicant's intended field. Always consult the relevant year's guidelines to confirm the required subjects.
+
+---
+
+## 4. MEXT College of Technology 2027 (Closed)
+
+This route is intended for technical and applied education at Japanese Colleges of Technology, known as KOSEN.
+
+According to the [Egyptian embassy announcement](https://www.eg.emb-japan.go.jp/itpr_en/11_000001_00153.html) and its [general requirements page](https://www.eg.emb-japan.go.jp/itpr_en/00_000042.html):
+
+- Egyptian nationality.
+- Applicants should, in principle, have been born on or after April 2, 2002.
+- Completion of 11 years of school education by March of the year of departure.
+- Eligibility for transfer admission to the third year of a national institute of technology (KOSEN) at the time of application.
+
+### What the Program Involves
+
+- The program usually begins with preparatory Japanese-language education.
+- Students then enter the third year of a College of Technology.
+- The technical study period under this route is generally three years.
+- The qualification is an Associate title, not a bachelor's degree.
+
+Do not assume that this route is equivalent to a conventional bachelor's program. Check the qualification and possible further-study options with the educational institution before making a decision.
+
+---
+
+## 5. MEXT Teacher Training 2027
+
+Application procedures are expected to be announced in January 2027, with the deadline in February 2027 through the Egyptian Ministry of Education. Check the embassy and Ministry announcements for the exact date and application procedures.
+
+Completed applications must be submitted to the **Egyptian Ministry of Education**, not sent directly to MEXT in Japan. Contact the Ministry early to confirm its internal procedures and submission dates.
+
+### Requirements Under the 2027 Guidelines
+
+[Official MEXT Teacher Training 2027 Guidelines](https://www.studyinjapan.go.jp/en/_mt/2026/12/1_2027Application_Guidelines_for_Teacher_Training_Students.pdf)
+
+- Egyptian nationality.
+- No older than 35 as of April 1, 2027; in principle, applicants should have been born on or after April 2, 1992.
+- Graduation from a university or teacher training institution.
+- Current employment as a teacher at a primary, preparatory or secondary school, or at an eligible teacher training institution, subject to the program guidelines.
+- At least five years of teaching experience under the date specified in the guidelines.
+- University faculty members are not eligible for this route.
+- No previous MEXT scholarship, subject to the guidelines.
+- A commitment to return to Egypt and resume teaching.
+
+### Program Structure and Benefits
+
+- The program focuses on training and research in education. It is not a master's or doctoral degree.
+- Participants receive a certificate of completion from the university after completing the program.
+- The monthly allowance is 143,000 yen.
+- An additional 2,000 or 3,000 yen may be provided in designated regions.
+- Examination, enrollment and tuition fees are waived under the scholarship conditions.
+- Airfare is provided under the applicable conditions.
+
+The scholarship period begins in October 2027 or in the month the approved training course starts. It covers the period required to complete the university's course and must not extend beyond March 2029. The starting month may differ depending on the university and course.
+
+### Selection and Documents
+
+The first screening includes document review, written examinations in Japanese and English, and an interview.
+
+Required documents may include:
+
+- Application form.
+- Placement preference form.
+- Academic transcripts.
+- Graduation certificate.
+- Employment and experience certificate.
+- Recommendation letter from the applicant's immediate supervisor.
+- Medical certificate.
+
+Always check the official guidelines for the final document list and forms, and contact the Egyptian Ministry of Education about the local submission procedure.
+
+---
+
+## 6. Japanese Studies Scholarship
+
+This scholarship is intended for Egyptian undergraduate students majoring in Japanese language or Japanese studies in departments listed by the embassy.
+
+According to the [Embassy of Japan in Egypt](https://www.eg.emb-japan.go.jp/itpr_en/00_000042.html), eligible departments include:
+
+1. Department of Japanese Language and Literature, Faculty of Arts, Cairo University.
+2. Department of Japanese Language, Faculty of Al-Alsun, Ain Shams University.
+3. Department of Japanese Languages and Translation, Faculty of Foreign Languages, Misr University for Science and Technology.
+4. Department of Japanese Languages, Faculty of Foreign Languages, Aswan University.
+5. Department of Japanese Languages, Faculty of Foreign Languages, Benha University.
+6. Department of Japanese Languages and Translation, Faculty of Foreign Languages, Benha University.
+7. Department of Japanese Languages and Translation, Faculty of Languages and Translation, Ahram Canadian University.
+8. Department of Japanese Languages, Faculty of Languages and Translation, Al-Azhar University.
+
+This scholarship is not open to all university students. Applicants must be enrolled in one of the listed departments and meet the requirements for the relevant application cycle.
+
+For application details, contact the relevant department or university, as nominations are handled through educational institutions under the embassy's announcement.
+
+---
+
+## 7. JASSO Scholarship for Privately Financed Students
+
+JASSO offers the **Monbukagakusho Honors Scholarship for Privately-Financed International Students** to privately financed international students with strong academic records who face financial difficulties while studying in Japan.
+
+Source: [JASSO – Official Scholarship Information](https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/about.html).
+
+### Monthly Allowance
+
+| Category | Monthly Amount |
+| --- | --- |
+| University, graduate and other eligible students | 48,000 yen |
+| Eligible Japanese language institute students | 30,000 yen |
+
+### Eligibility Requirements
+
+- The applicant must be a privately financed international student with Student residence status in Japan.
+- The applicant must be enrolled as a full-time student at an eligible educational institution, according to the relevant study category.
+- The applicant must meet the academic performance criteria specified in the scholarship guidelines.
+- The applicant must meet the Japanese or English language requirements for the categories to which those requirements apply.
+- The average monthly allowance received by the applicant, excluding enrollment fees, tuition fees and similar costs, must not exceed 90,000 yen.
+- If the applicant has a financial supporter in Japan, that person's annual income must be below 5 million yen.
+- The applicant must not receive another scholarship that cannot be combined with the JASSO Honors Scholarship.
+- The applicant must not receive support under JASSO's Student Exchange Support Program.
+
+### Language Requirements
+
+JASSO identifies several routes for demonstrating language ability.
+
+**Japanese:**
+- JLPT N2 or higher.
+- A score of at least 200 in the Japanese as a Foreign Language section of EJU.
+- Another language level separately recognized by JASSO.
+
+**English:**
+- CEFR B2 or higher.
+
+The stated language requirement does not apply to certain categories, including students in preparatory Japanese-language programs, university preparatory courses and Japanese-language institutes specified in JASSO's conditions.
+
+### How to Apply
+
+The scholarship is not automatic, and students cannot apply directly in every case.
+
+Contact the international student office at your educational institution in Japan. Nominations are made through the institution, the number of recommended students is limited, and the scholarship may not be available at every institution.
+
+### Scholarship Period
+
+- 12 months, from April to March of the following year.
+- Or 6 months, from October to March of the following year.
+
+There are also reservation programs linked to EJU results and pre-arrival university admission. See the [official JASSO website](https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/about.html) for details.
+
+---
+
+## 8. University Scholarships and Tuition Waivers
+
+Some Japanese universities offer scholarships and financial assistance to international students. Their values and eligibility requirements vary by institution.
+
+Common types of support include:
+
+- **Tuition Waiver:** A full or partial reduction in tuition fees.
+- **University Scholarship:** Financial support provided by the university, which may cover tuition or include a stipend.
+- **Financial Aid:** Assistance that varies according to the university and the student's circumstances.
+
+To find these opportunities, visit the university's official website and search for:
+
+- Scholarships for International Students
+- Tuition Fee Exemption
+- Financial Aid for International Students
+
+Do not assume that a tuition waiver also covers living expenses or accommodation. Check the details of each program.
+
+---
+
+## 9. Documents and Examinations
+
+Required documents vary by scholarship category, but may include:
+
+- A valid passport.
+- Secondary school or university graduation certificate, depending on the route.
+- Academic transcripts.
+- Enrollment certificate, if the applicant is currently a student.
+- Application form for the correct year.
+- Personal photographs.
+- Recommendation letter.
+- Research plan for Research Students applicants.
+- Medical certificate, if required.
+- Language certificates, if available or required by the relevant route.
+
+### MEXT Undergraduate Examinations
+
+Examination subjects depend on the applicant's field. Examples include:
+
+- Humanities and social sciences: Japanese, English and mathematics.
+- Natural Sciences A: Japanese, English, mathematics, chemistry and physics.
+- Natural Sciences B and C: Japanese, English, mathematics, chemistry and biology.
+
+These are general examples. Always check the guidelines for the relevant year and field to confirm the required subjects.
+
+You can practice using the [official MEXT past examination questions](https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/examination.html).
+
+---
+
+## 10. Common Application Mistakes
+
+- Applying after the deadline.
+- Sending incomplete or unclear documents.
+- Using an application form from a previous year.
+- Failing to read the embassy or university instructions carefully.
+- Choosing a field that does not match the applicant's academic background.
+- Providing inaccurate information.
+- Ignoring the submission method specified in the announcement.
+
+For the 2027 Research Students call in Egypt, the embassy required documents to be sent as PDF files, without combining the PDF files, and with a total attachment size below 10 MB. If the files could not be reduced sufficiently, applicants could send them in two emails and explain this in the email message.
+
+For Teacher Training, applicants must follow the Egyptian Ministry of Education's procedures. Do not assume that its application process is the same as the undergraduate or research routes.
+
+Do not pay intermediaries who promise guaranteed acceptance, and do not confuse university admission with receiving a scholarship.
+
+---
+
+## Official Sources
+
+For the latest requirements, deadlines and application forms, use the following official sources:
+
+- [Embassy of Japan in Egypt – Study and Scholarships](https://www.eg.emb-japan.go.jp/itpr_en/00_000042.html)
+- [MEXT – Japan's Ministry of Education](https://www.mext.go.jp/en/)
+- [Study in Japan – Scholarships](https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/)
+- [JASSO – International Student Scholarships](https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/about.html)
+- [MEXT Past Examination Questions](https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/examination.html)
+
+---
+
+## Related Articles
+
+- [How to Prepare for a Scholarship in 12 Months](/blog/prepare-scholarship-12-months)
+- [What to Do After a Scholarship Acceptance](/blog/what-to-do-after-scholarship-acceptance)
+- [Work Permit vs. Permanent Residency](/blog/work-permit-vs-permanent-residency)
+
+*Disclaimer: This guide is for informational purposes only. It is not an official application announcement or a guarantee of acceptance. Requirements, amounts and deadlines may change, and procedures may differ by scholarship route, university and embassy. Always check official sources before taking action or submitting an application.*`,
+    },
+  },
+},
   
 /*
   {
