@@ -7349,7 +7349,7 @@ For the latest requirements, deadlines and application forms, use the following 
 *Disclaimer: This guide is for informational purposes only. It is not an official application announcement or a guarantee of acceptance. Requirements, amounts and deadlines may change, and procedures may differ by scholarship route, university and embassy. Always check official sources before taking action or submitting an application.*`,
     },
   },
-
+];
  const author = {
   slug: "romany-ibrahim-aziz",
   name: {
