@@ -9802,7 +9802,7 @@ ${official('صفحة PGWP الرسمية', 'https://www.canada.ca/en/immigration
 لا تدفع مقابل وعد بالقبول، ولا تسلّم حسابك أو كلمة مرورك لوسيط. للمقارنة بين الدول والميزانيات، راجع ${internal('scholarships-malaysia-singapore', 'ماليزيا وسنغافورة')} و${internal('scholarships-azerbaijan-kazakhstan', 'آسيا الوسطى')}.`,
   },
   */
-];
+
 
 export function getArticleBySlug(slug: string | undefined) {
   return articles.find((article) => article.slug === slug);
