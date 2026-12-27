@@ -7350,7 +7350,7 @@ For the latest requirements, deadlines and application forms, use the following 
     },
   },
 },
-];
+
  const author = {
   slug: "romany-ibrahim-aziz",
   name: {
@@ -7363,7 +7363,6 @@ For the latest requirements, deadlines and application forms, use the following 
   },
 };
 
-export const articles = [
   {
     id: "9",
     slug: "sweden-scholarships-2027-2028-si-skovde-guide",
