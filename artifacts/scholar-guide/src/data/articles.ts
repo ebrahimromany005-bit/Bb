@@ -7350,7 +7350,7 @@ For the latest requirements, deadlines and application forms, use the following 
     },
   },
 },
-
+];
  const author = {
   slug: "romany-ibrahim-aziz",
   name: {
@@ -7362,7 +7362,8 @@ For the latest requirements, deadlines and application forms, use the following 
     en: "My name is Romany Ibrahim Aziz. I am the founder of this website, and my goal is to provide practical information and reliable sources to help readers understand study, scholarship, work and migration options.",
   },
 };
-
+const extraArticles = [
+  
   {
     id: "9",
     slug: "sweden-scholarships-2027-2028-si-skovde-guide",
