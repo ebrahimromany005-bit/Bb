@@ -39,7 +39,7 @@ function Router() {
           <Route path="/countries/:code" component={CountryDetail} />
           <Route path="/applications" component={Applications} />
           <Route path="/documents" component={Documents} />
-          <Route path="/learn" component={Learn} />
+          {/* <Route path="/learn" component={Learn} /> */}
           <Route path="/calendar" component={CalendarPage} />
           <Route path="/assistant" component={Assistant} />
           <Route path="/notifications" component={Notifications} />
