@@ -60,11 +60,11 @@ export function Layout({ children }: { children: React.ReactNode }) {
           </nav>
 
           <div className="flex items-center gap-2">
-            <Link href="/notifications" className="hidden sm:block">
+          {/*  <Link href="/notifications" className="hidden sm:block">
               <Button variant="ghost" size="icon">
                 <Bell className="h-5 w-5 text-muted-foreground" />
               </Button>
-            </Link>
+            </Link>*/}
             <Button variant="outline" size="sm" onClick={toggleLang} className="font-bold px-3">
               {lang === 'ar' ? 'EN' : 'عربي'}
             </Button>
