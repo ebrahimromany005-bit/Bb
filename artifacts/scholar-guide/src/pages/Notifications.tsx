@@ -23,7 +23,7 @@ const TYPE_COLOR: Record<string, string> = {
 
 export default function Notifications() {
   const { lang, t } = useLang();
-
+return null;
   return (
     <div className="container mx-auto px-4 py-8 max-w-3xl">
       <h1 className="text-3xl md:text-4xl font-extrabold mb-2 flex items-center gap-2">
