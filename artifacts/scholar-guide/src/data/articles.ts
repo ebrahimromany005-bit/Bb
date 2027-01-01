@@ -221,7 +221,6 @@ https://www.ets.org/toefl/institutions/ibt/score-scale-update.html
 
 ومن الأفضل إعداد نسخة أساسية من السيرة الذاتية، ثم تعديل ترتيب المعلومات وإبراز الخبرات المناسبة لكل فرصة تتقدم إليها.
 
-لمزيد من التفاصيل، اقرأ [دليل كتابة السيرة الذاتية الأكاديمية للمنح](/articles/academic-cv-guide).
 
 ### الشهر الرابع: البحث المنظم عن المنح المناسبة
 
@@ -686,11 +685,9 @@ It can include:
 
 Don't add experience or a certificate you haven't earned, and don't write a language level you can't prove.
 
-If you don't have much experience, you can start with a small project related to your major, join a volunteer activity, or learn a useful skill and document the results.
-
+If you don't have much experience, you can start with a small project related to your major, join a volunteer activity, or learn a useful skill and document the result
 It's best to prepare a base version of your CV, then adjust the order of information and highlight the experience that fits each opportunity you apply to.
 
-For more details, read our [guide to writing an academic CV for scholarships](/en/articles/academic-cv-guide).
 
 ### Month 4: Search Systematically for Suitable Scholarships
 
@@ -758,7 +755,6 @@ Before writing the letter, read the program description, its courses, and its re
 
 Avoid copying ready-made letters from the internet or using stories and experiences that aren't yours. The letter should reflect your real experience and follow the word limit and instructions set by the receiving body.
 
-For more detail, read our [guide to writing a motivation letter](/en/articles/motivation-letter-guide).
 
 ### Month 6: Get Your Recommendation Letters
 
