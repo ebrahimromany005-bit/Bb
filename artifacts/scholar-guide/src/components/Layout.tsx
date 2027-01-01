@@ -19,7 +19,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
     { href: '/blog', label: t('blog'), icon: Newspaper },
     { href: '/applications', label: t('tracker'), icon: LayoutList },
    // { href: '/documents', label: t('documents'), icon: FileText },
-    
+    { href: '/privacy-policy', label: lang === 'ar' ? 'سياسة الخصوصية' : 'Privacy Policy', icon: FileText },
    
    // { href: '/learn', label: t('academy'), icon: BookOpen },
   ];
