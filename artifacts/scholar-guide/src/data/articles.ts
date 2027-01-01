@@ -518,11 +518,6 @@ https://www.ets.org/toefl/
 مرجع لفهم مستويات الكفاءة اللغوية.
 https://www.coe.int/en/web/common-european-framework-reference-languages
 
-## مقالات ذات صلة
-
-- [كيف تكتب خطاب دافع قوي لمنحة دراسية](/articles/motivation-letter-guide)
-- [كيف تكتب سيرة ذاتية أكاديمية للمنح](/articles/academic-cv-guide)
-- [المنح الدراسية في ألمانيا: دليل البداية](/articles/scholarships-in-germany)
 
 ## الخلاصة: الاستعداد الجيد يبدأ قبل فتح باب التقديم
 
@@ -992,11 +987,6 @@ https://www.ets.org/toefl/
 A reference for understanding language proficiency levels.
 https://www.coe.int/en/web/common-european-framework-reference-languages
 
-## Related Articles
-
-- [How to Write a Strong Motivation Letter for a Scholarship](/en/articles/motivation-letter-guide)
-- [How to Write an Academic CV for Scholarships](/en/articles/academic-cv-guide)
-- [Scholarships in Germany: A Beginner's Guide](/en/articles/scholarships-in-germany)
 
 ## Conclusion: Good Preparation Starts Before Applications Open
 
