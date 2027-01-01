@@ -21,7 +21,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
    // { href: '/documents', label: t('documents'), icon: FileText },
     
    
-    { href: '/learn', label: t('academy'), icon: BookOpen },
+   // { href: '/learn', label: t('academy'), icon: BookOpen },
   ];
 
   return (
