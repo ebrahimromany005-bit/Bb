@@ -7,6 +7,7 @@ import { Globe, Mail, Shield, FileText, BookOpen, Users, Heart } from 'lucide-re
 export default function About() {
   const { lang } = useLang();
   const isAr = lang === 'ar';
+  const linkClass = 'text-primary underline';
 
   return (
     <div className="min-h-screen">
@@ -18,8 +19,8 @@ export default function About() {
           </h1>
           <p className="text-base opacity-90 max-w-xl mx-auto">
             {isAr
-              ? 'منصتك الموثوقة لاستكشاف الفرص الدراسية والهجرة حول العالم'
-              : 'Your trusted platform for discovering scholarships and migration opportunities worldwide'}
+              ? 'منصتك لاستكشاف الفرص الدراسية والهجرة حول العالم'
+              : 'Your platform for discovering scholarships and migration opportunities worldwide'}
           </p>
         </div>
       </section>
@@ -36,12 +37,12 @@ export default function About() {
             <CardContent className="pt-5 text-sm leading-relaxed text-foreground/90 space-y-3">
               <p>
                 {isAr
-                  ? 'نؤمن بأن التعليم حق لكل إنسان وليس امتيازاً لفئة معينة. لذلك أسّسنا دليل المنح والهجرة العالمي ليكون المرجع الأول للطلاب العرب الطامحين للدراسة والعيش في الخارج.'
-                  : 'We believe education is a right for everyone, not a privilege. We built this platform to be the primary reference for Arab students aspiring to study and live abroad.'}
+                  ? 'نؤمن بأن التعليم حق لكل إنسان وليس امتيازاً لفئة معينة. لذلك أسّسنا دليل المنح والهجرة العالمي ليكون مرجعاً للطلاب العرب الطامحين للدراسة والعيش في الخارج.'
+                  : 'We believe education is a right for everyone, not a privilege. We built this platform to be a reference for Arab students aspiring to study and live abroad.'}
               </p>
               <p>
                 {isAr
-                  ? 'نجمع في مكان واحد أكثر من 17 فرصة دراسية وهجرة في 10 دولة، ونُقدّم محتوى عربياً متخصصاً يُساعدك في اتخاذ أفضل القرارات.'
+                  ? 'نجمع في مكان واحد أكثر من 17 فرصة دراسية وهجرة في 10 دول، ونُقدّم محتوى عربياً متخصصاً يُساعدك في اتخاذ أفضل القرارات.'
                   : 'We aggregate over 17 study and migration opportunities across 10 countries, providing specialized Arabic content to help you make the best decisions.'}
               </p>
             </CardContent>
@@ -56,12 +57,10 @@ export default function About() {
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {[
-              { icon: Globe, ar: '10 دولة', en: '10 Countries', desc_ar: 'فرص دراسية وهجرة في كل دول العالم', desc_en: 'Study & migration opportunities worldwide' },
+              { icon: Globe, ar: '10 دول', en: '10 Countries', desc_ar: 'فرص دراسية وهجرة في 10 دول', desc_en: 'Study & migration opportunities in 10 countries' },
               { icon: FileText, ar: '+17 فرصة', en: '17+ Opportunities', desc_ar: 'منح دراسية وبرامج هجرة متنوعة', desc_en: 'Diverse scholarships and migration programs' },
-                         { icon: BookOpen, ar: '30 مقالاً', en: '30 Articles', desc_ar: 'محتوى متخصص عن المنح والدراسة', desc_en: 'Expert content on scholarships & study' },
-      { icon: Users, ar: 'مجتمع داعم', en: 'Supportive Community', desc_ar: 'مستعدون دائماً لمساعدتك في رحلتك', desc_en: 'Always ready to help you on your journey' },
-      
-      
+              { icon: BookOpen, ar: '30 مقالاً', en: '30 Articles', desc_ar: 'محتوى متخصص عن المنح والدراسة', desc_en: 'Specialized content on scholarships & study' },
+              { icon: Users, ar: 'نرحب برسائلك', en: 'We Welcome Your Messages', desc_ar: 'تواصل معنا للأسئلة والاقتراحات', desc_en: 'Contact us with questions and suggestions' },
             ].map((item, i) => (
               <Card key={i} className="p-4">
                 <div className="flex items-start gap-3">
@@ -89,16 +88,12 @@ export default function About() {
                   ? 'هل لديك سؤال أو اقتراح أو تريد الإبلاغ عن خطأ؟ يسعدنا سماعك.'
                   : 'Have a question, suggestion, or want to report an issue? We\'d love to hear from you.'}
               </p>
-              <div className="space-y-2 text-sm">
-                <div className="flex items-center gap-2">
-                  <Mail className="h-4 w-4 text-muted-foreground" />
-                  <span className="text-primary font-medium">romanye75@gmail.com</span>
-                </div>
+              <div className="flex items-center gap-2 text-sm">
+                <Mail className="h-4 w-4 text-muted-foreground" />
+                <a href="mailto:romanye75@gmail.com" className="text-primary font-medium">romanye75@gmail.com</a>
               </div>
               <p className="text-xs text-muted-foreground">
-                {isAr
-                  ? 'نسعى للرد على جميع الرسائل خلال 48 ساعة.'
-                  : 'We aim to respond to all messages within 48 hours.'}
+                {isAr ? 'نسعى للرد على جميع الرسائل خلال 48 ساعة.' : 'We aim to respond to all messages within 48 hours.'}
               </p>
             </CardContent>
           </Card>
@@ -116,44 +111,47 @@ export default function About() {
                 <h3 className="font-bold mb-1">{isAr ? 'المعلومات التي نجمعها' : 'Information We Collect'}</h3>
                 <p className="text-muted-foreground">
                   {isAr
-                    ? 'نحن نجمع فقط المعلومات الضرورية لتشغيل الخدمة: بيانات استخدام مجهولة الهوية (مثل الصفحات المزارة والبحثات)، وبيانات الطلبات التي تدخلها في أداة التتبع (المخزّنة محلياً فقط).'
-                    : 'We only collect information necessary to operate the service: anonymous usage data (pages visited, searches), and application data you enter in the tracker (stored locally only).'}
+                    ? 'قد نجمع بيانات استخدام مثل الصفحات المزارة وعمليات البحث. البيانات التي تدخلها في أداة التتبع تُخزّن محلياً على جهازك. وقد تجمع أطراف ثالثة، مثل Google، عنوان IP ومعرّفات الجهاز عند عرض الإعلانات.'
+                    : 'We may collect usage data such as pages visited and searches. Data you enter in the tracker is stored locally on your device. Third parties such as Google may collect your IP address and device identifiers when serving ads.'}
                 </p>
               </div>
               <div>
                 <h3 className="font-bold mb-1">{isAr ? 'كيف نستخدم البيانات' : 'How We Use Data'}</h3>
                 <p className="text-muted-foreground">
                   {isAr
-                    ? 'نستخدم البيانات المجمّعة فقط لتحسين المنصة وتخصيص المحتوى. لا نبيع بياناتك لأي طرف ثالث.'
-                    : 'We use aggregated data only to improve the platform and personalize content. We never sell your data to third parties.'}
+                    ? 'نستخدم البيانات لتشغيل المنصة وتحسينها وعرض الإعلانات. لا نبيع بياناتك الشخصية.'
+                    : 'We use data to operate and improve the platform and to show ads. We do not sell your personal data.'}
                 </p>
               </div>
               <div>
-                <h3 className="font-bold mb-1">{isAr ? 'ملفات تعريف الارتباط' : 'Cookies'}</h3>
+                <h3 className="font-bold mb-1">{isAr ? 'ملفات تعريف الارتباط والإعلانات' : 'Cookies and Advertising'}</h3>
                 <p className="text-muted-foreground">
                   {isAr
-                    ? 'نستخدم ملفات تعريف الارتباط الأساسية فقط لحفظ تفضيلاتك (اللغة، الوضع الليلي). لا نستخدم ملفات تتبع تجارية.'
-                    : 'We use only essential cookies to save your preferences (language, dark mode). We do not use commercial tracking cookies.'}
+                    ? 'نستخدم ملفات تعريف الارتباط والتخزين المحلي لحفظ تفضيلاتك. يستخدم موردو الطرف الثالث، ومنهم Google، ملفات تعريف الارتباط لعرض الإعلانات بناءً على زياراتك السابقة لموقعنا أو لمواقع أخرى. تتيح ملفات الإعلانات لـ Google وشركائها عرض إعلانات لك بناءً على زياراتك لموقعنا و/أو مواقع أخرى على الإنترنت.'
+                    : 'We use cookies and local storage to save your preferences. Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this or other websites. Google\'s advertising cookies enable it and its partners to serve ads to you based on your visits to our site and/or other sites on the Internet.'}
+                </p>
+                <p className="text-muted-foreground mt-2">
+                  {isAr ? 'يمكنك إيقاف الإعلانات المخصصة من ' : 'You can opt out of personalized ads in '}
+                  <a className={linkClass} href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer">
+                    {isAr ? 'إعدادات إعلانات Google' : 'Google Ads Settings'}
+                  </a>
+                  {isAr ? '، ومعرفة ' : ', and learn '}
+                  <a className={linkClass} href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">
+                    {isAr ? 'كيف تستخدم Google البيانات' : 'how Google uses data'}
+                  </a>
+                  .
                 </p>
               </div>
               <div>
                 <h3 className="font-bold mb-1">{isAr ? 'حقوقك' : 'Your Rights'}</h3>
                 <p className="text-muted-foreground">
                   {isAr
-                    ? 'يحق لك في أي وقت: طلب حذف بياناتك، الاطلاع على ما نجمعه، أو التواصل معنا لأي استفسار يتعلق بخصوصيتك.'
-                    : 'You have the right at any time to: request deletion of your data, see what we collect, or contact us for any privacy-related inquiry.'}
-                </p>
-              </div>
-              <div>
-                <h3 className="font-bold mb-1">{isAr ? 'الإعلانات' : 'Advertisements'}</h3>
-                <p className="text-muted-foreground">
-                  {isAr
-                    ? 'قد تظهر إعلانات في النسخة المجانية من الخدمة. الإعلانات لا تُؤثر على محتوى الفرص أو المعلومات المقدمة.'
-                    : 'Ads may appear in the free version. Advertisements do not influence the opportunities or information presented.'}
+                    ? 'يحق لك في أي وقت طلب حذف بياناتك، أو الاطلاع على ما نجمعه، أو التواصل معنا لأي استفسار يتعلق بخصوصيتك.'
+                    : 'You have the right at any time to request deletion of your data, see what we collect, or contact us for any privacy-related inquiry.'}
                 </p>
               </div>
               <p className="text-xs text-muted-foreground border-t pt-3">
-                {isAr ? 'آخر تحديث: مايو 2025' : 'Last updated: May 2025'}
+                {isAr ? 'آخر تحديث: يناير 2027' : 'Last updated: January 2027'}
               </p>
             </CardContent>
           </Card>
@@ -174,7 +172,7 @@ export default function About() {
                 <li>{isAr ? 'المحتوى قد يتغير وننصح بالتحقق دائماً من المصادر الرسمية.' : 'Content may change and we advise always verifying from official sources.'}</li>
                 <li>{isAr ? 'يُحظر استخدام المنصة لأغراض غير مشروعة أو ضارة.' : 'Using the platform for illegal or harmful purposes is prohibited.'}</li>
               </ul>
-              <p className="text-xs border-t pt-3">{isAr ? 'آخر تحديث: مايو 2025' : 'Last updated: May 2025'}</p>
+              <p className="text-xs border-t pt-3">{isAr ? 'آخر تحديث: يناير 2027' : 'Last updated: January 2027'}</p>
             </CardContent>
           </Card>
         </section>
