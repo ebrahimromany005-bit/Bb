@@ -83,7 +83,7 @@ export default function Profile() {
         </div>
       </Card>
 
-      {!isPremium && (
+      {false && (
         <Card className="p-6 bg-gradient-to-br from-accent/10 via-amber-50 to-orange-50 border-accent/30 dark:from-accent/15 dark:via-amber-950/40 dark:to-orange-950/40">
           <div className="flex items-start gap-3 mb-3">
             <div className="bg-accent text-accent-foreground w-12 h-12 rounded-xl flex items-center justify-center">
